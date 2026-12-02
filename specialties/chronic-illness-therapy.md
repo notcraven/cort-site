@@ -1,5 +1,5 @@
 ---
-title: Therapy for Living With Chronic Illness in Michigan
+title: Chronic Illness Therapy in Michigan
 h1: Living With Chronic Illness
 order: 5
 hero: ht-teal

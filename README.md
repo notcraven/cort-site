@@ -7,6 +7,11 @@ Personal clinician website. Static HTML, hosted on GitHub Pages.
 - Fill every `[BRACKETED]` placeholder (license number, supervisor, address, rates, links).
 - Remove `<meta name="robots" content="noindex, nofollow">` from every page so search engines can list the site.
 - Remove the "Coming February 2027" banner at the top of each page once the LLPC is active.
+- Run `python3 scripts/build_sitemap.py` (only after noindex is gone) to write sitemap.xml and robots.txt, then submit the sitemap in Google Search Console and request indexing.
+
+## SEO
+- Every page has a unique `<title>` ending in "· Creative Mode Counseling", a meta description, and a canonical link. Keep that pattern on new pages; the blog and specialty build scripts do it automatically.
+- index.html carries schema.org ProfessionalService structured data (JSON-LD in the head). Update it if the phone, prices or services change.
 
 - The site runs on https://creativemodecounseling.com (CNAME file in the repo root). The `og:` tags and BASE_URL in scripts/build_blog.py use that address.
 

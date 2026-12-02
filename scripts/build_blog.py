@@ -91,6 +91,8 @@ def page(head, tail, title, desc, url, main):
     h = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{e(title)}">', h, count=1)
     h = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{e(desc)}">', h, count=1)
     h = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', h, count=1)
+    h = re.sub(r'<link rel="canonical" href="[^"]*">\n?', "", h)
+    h = h.replace("</title>", f'</title>\n<link rel="canonical" href="{url}">', 1)
     h = h.replace("</style>", POST_CSS + "</style>", 1)
     return h + '<main id="main" tabindex="-1" style="outline: none">\n' + main + "\n</main>" + tail
 
@@ -124,7 +126,7 @@ def main():
     index_main = (hero + '\n<section style="background: #FFF8E7; border-bottom: 4px solid #141414">\n'
                   '<div style="max-width: 860px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 28px">\n'
                   + listing + '\n</div>\n</section>')
-    (ROOT / "blog.html").write_text(page(head, tail, f"{BLOG_NAME} · Cort Craven, LLPC", BLOG_TAGLINE, BASE_URL + "blog.html", index_main), encoding="utf-8")
+    (ROOT / "blog.html").write_text(page(head, tail, f"{BLOG_NAME} Blog for Therapists · Creative Mode Counseling", "Accessible Practice, a blog for therapists and counselors on making therapy accessible: telehealth, paperwork, websites, sensory needs, language, and trauma-informed care.", BASE_URL + "blog.html", index_main), encoding="utf-8")
 
     # remove pages for posts that no longer exist
     keep = {f"blog-{p['slug']}.html" for p in posts}

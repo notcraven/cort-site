@@ -1,5 +1,5 @@
 ---
-title: Neurodivergent-Affirming Therapy for Autistic and ADHD Adults in Michigan
+title: Neurodivergent-Affirming Therapy in Michigan
 h1: Neurodivergent-Affirming Therapy
 order: 3
 hero: ht-yellow

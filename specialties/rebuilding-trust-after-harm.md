@@ -1,5 +1,5 @@
 ---
-title: Rebuilding Trust After Harm From Men · Therapy in Michigan
+title: Rebuilding Trust After Harm From Men
 h1: Rebuilding Trust After Harm From Men
 order: 6
 hero: ht-purple
