@@ -30,7 +30,7 @@ BLOG_TAGLINE = "A blog for clinicians on making therapy accessible."
 B = "'Bangers', Impact, 'Arial Narrow', sans-serif"
 
 POST_CSS = """
-.post-body{font-size:19px;line-height:1.75}
+.post-body{font-size:19px;line-height:1.75;overflow-wrap:break-word}
 .post-body h2{font-family:'Bangers',Impact,'Arial Narrow',sans-serif;font-weight:400;font-size:36px;letter-spacing:1px;line-height:1.1;margin:44px 0 12px}
 .post-body h3{font-weight:900;font-size:22px;margin:32px 0 8px}
 .post-body h4{font-weight:900;font-size:17px;letter-spacing:1px;text-transform:uppercase;color:#5B2FC2;margin:26px 0 8px}

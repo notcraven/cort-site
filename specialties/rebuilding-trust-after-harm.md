@@ -16,7 +16,7 @@ As a trans man, I'm often a starting point for that work: a man in the room who 
 
 > You don't owe me trust on day one. We build it the same way you'll build it with anyone else: slowly, and on your terms.
 
-## [aside] In session, it might sound like
+## [aside] In session, it might sound like…
 
 - "What does your body tell you when he walks into the room?"
 - "What would someone need to do to earn the next step?"

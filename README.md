@@ -31,3 +31,15 @@ keeps its own hand-built page, game-informed-therapy.html.)
 To edit one, change its `.md` file and run `python3 scripts/build_specialties.py`.
 The file format is described at the top of that script. The page header, nav and
 footer are copied from game-informed-therapy.html, so rebuild after changing the nav.
+
+## Text pages (privacy notice)
+
+Simple text pages live in `pages/` as Markdown (currently `privacy.md`, the Notice of Privacy Practices). Run `python3 scripts/build_pages.py` to rebuild them. Write `{{EMAIL}}` where the email belongs; on the website it becomes a link to the contact page.
+
+## Local page
+
+`specialties/therapy-grand-blanc.md` builds `therapy-grand-blanc.html` with the specialty script. `list: no` keeps it out of the specialty cross-links.
+
+## Footer links
+
+The footer links (including Therapy in Grand Blanc, Notice of Privacy Practices and Good Faith Estimate) are hand-edited in the static pages. The blog, specialty and text pages copy them when rebuilt.

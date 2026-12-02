@@ -16,7 +16,7 @@ I draw on CBT, DBT skills, mindfulness, and narrative therapy, and I work from a
 
 > Humor is welcome here. So are long pauses, tangents, and days when you don't know where to start.
 
-## [aside] In session, it might sound like
+## [aside] In session, it might sound like…
 
 - "What would 'a little better' look like by next month?"
 - "Let's map what happened right before the spiral."

@@ -16,7 +16,7 @@ I'm a trans man, so I know a lot of this from the inside. I also know my experie
 
 > You don't need to have it figured out. Questioning is a perfectly good place to start.
 
-## [aside] In session, it might sound like
+## [aside] In session, it might sound like…
 
 - "What's felt like euphoria lately, even in small ways?"
 - "Who in your life is safe to tell, and who can wait?"

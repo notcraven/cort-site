@@ -16,7 +16,7 @@ I'm autistic, and I wrote *Decoding Emotion: A Pattern-Based Guide for Autistic 
 
 > Self-identified is valid. You don't need a formal diagnosis to work with me.
 
-## [aside] In session, it might sound like
+## [aside] In session, it might sound like…
 
 - "What does your body do right before a shutdown?"
 - "Let's build a routine around how your brain actually works."

@@ -16,7 +16,7 @@ I live with chronic illnesses myself. I won't tell you to think positive or sugg
 
 > Your symptoms are real. Therapy is a place to work on the weight of carrying them.
 
-## [aside] In session, it might sound like
+## [aside] In session, it might sound like…
 
 - "What did this flare cost you, and what helped even a little?"
 - "Let's budget your energy for the week before something else spends it."

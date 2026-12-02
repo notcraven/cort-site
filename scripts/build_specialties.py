@@ -1,7 +1,8 @@
 """Build one page per specialty from specialties/*.md.
 
 Each file starts with front matter (title, h1, order, hero, tagline,
-description, card, cta), then sections:
+description, card, cta, and optional "list: no" to leave a page out of the
+"other ways I can help" links), then sections:
 
     ## Heading                      plain text section (a "> quote" becomes a yellow callout)
     ## [aside] Heading              purple side panel next to the section above it
@@ -100,7 +101,7 @@ def render_text(sec, aside=None):
         lines = "\n".join(f'<p style="margin: 0; font-size: 18px; line-height: 1.6">{inline(i)}</p>' for i in items(aside["body"]))
         right = (f'\n<div style="flex: 1 1 320px; min-width: 0; background: #7B4AE2; color: #FFF8E7; border: 4px solid #141414; '
                  f'box-shadow: 8px 8px 0 #141414; padding: 28px; display: flex; flex-direction: column; gap: 16px; transform: rotate(1deg)">\n'
-                 f'<h2 style="margin: 0; font-family: {B}; font-weight: 400; font-size: 30px; letter-spacing: 1px; line-height: 1.1">{E(aside["heading"].upper())}…</h2>\n{lines}\n</div>')
+                 f'<h2 style="margin: 0; font-family: {B}; font-weight: 400; font-size: 30px; letter-spacing: 1px; line-height: 1.1">{E(aside["heading"].upper())}</h2>\n{lines}\n</div>')
     return (f'<section style="background: #FFF8E7; border-bottom: 4px solid #141414">\n'
             f'<div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px">\n'
             f'{left}{right}\n</div>\n</section>')
@@ -160,7 +161,7 @@ def render_faq(sec):
 def render_related(page, all_pages):
     links = []
     for p in sorted(all_pages, key=lambda p: p["order"]):
-        if p["slug"] == page["slug"]:
+        if p["slug"] == page["slug"] or p.get("list") == "no":
             continue
         links.append(f'<li><a href="{p["slug"]}.html" style="display: flex; flex-direction: column; gap: 6px; height: 100%; box-sizing: border-box; '
                      f'background: #FFFFFF; border: 3px solid #141414; box-shadow: 5px 5px 0 #141414; padding: 18px 20px; color: #141414; '
