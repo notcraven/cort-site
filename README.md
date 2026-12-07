@@ -47,3 +47,13 @@ The footer links (including Therapy in Grand Blanc, Notice of Privacy Practices 
 ## Quick exit
 
 Every page has a fixed Quick exit button (bottom right) and a double-Esc shortcut. Both open a Google weather search in a new tab and replace the current page, so the back button doesn't return to the site. The button and its script sit right after the skip link in each static page; the blog, specialty and text pages copy them when rebuilt. The Contact page has a Browsing Safely box explaining what it can and can't do.
+
+## Dark mode
+
+The site follows the visitor's device setting (light or dark). The sun/moon button in the nav overrides it for the rest of the visit; the choice is kept in sessionStorage, so nothing about the visit stays in the browser after the tab closes. On phones the button is a "Dark mode" row in the menu.
+
+- `theme.js` (loaded in `<head>` so the page never flashes the wrong theme) sets `data-theme` on `<html>`.
+- `theme-dark.css` holds the dark look: cream outlines and shadows, deepened section colors, bright links and buttons. Because the site styles almost everything inline, it overrides inline declarations by matching their text, e.g. `[style*="background: #FFF8E7"]`.
+- The `<head>` lines and the toggle button live in each static page; the blog, specialty and text pages copy them when rebuilt.
+- After adding a page or a new inline color, run `python3 scripts/check_dark.py`. It lists any inline color pairing with no dark-mode rule, and any page missing the theme files or toggle.
+- Run the axe-core check in both themes (emulate `prefers-color-scheme: dark`).
