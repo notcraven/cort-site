@@ -4,23 +4,21 @@
    them with !important. Every inline color pairing used on the site needs a
    rule here: run `python3 scripts/check_dark.py` after adding new styles.
 
-   Look: cream outlines and shadows, deepened section colors, links and
-   buttons keep their bright accent colors. */
+   Look: bright colors stay exactly as in light mode; cream and white areas
+   turn dark. Text and outline colors follow the background they sit on:
+   context rules set --ink (text) and --edge (outlines and shadows of child
+   elements), so a card on the dark page gets cream outlines and a card in a
+   yellow section keeps black ones. */
 
 :root { color-scheme: light; }
 html[data-theme="dark"] {
   color-scheme: dark;
   --dk-page: #1A1722;   /* was cream #FFF8E7 */
   --dk-card: #262130;   /* was white #FFFFFF */
-  --dk-deep: #0F0D14;   /* was ink #141414 as a background */
-  --dk-line: #FFF8E7;   /* outlines and offset shadows */
   --dk-text: #FFF8E7;
-  --dk-muted: #CFC8B8;
-  --dk-lav: #C3A6FF;    /* purple text and focus rings */
-  --dk-teal: #0F5A63;
-  --dk-purple: #3F2675;
-  --dk-yellow: #5C480B;
-  --dk-pink: #7A1F4F;
+  --dk-lav: #C3A6FF;    /* focus rings on dark */
+  /* defaults for the dark page; context rules below switch them */
+  --ink: #FFF8E7; --edge: #FFF8E7; --p5: #C3A6FF; --p7: #C3A6FF; --muted: #CFC8B8;
 }
 
 /* ---------- Theme toggle (both themes) ---------- */
@@ -49,102 +47,81 @@ html[data-theme="dark"] .theme-btn .ti-moon { display: none; }
 
 /* ---------- Page base ---------- */
 html[data-theme="dark"] body { background: var(--dk-page); }
-html[data-theme="dark"] a { color: var(--dk-text); }
-html[data-theme="dark"] a:hover { color: var(--dk-lav); }
+html[data-theme="dark"] a:hover { color: var(--p7); }
 
-/* ---------- Inline backgrounds ---------- */
+/* ---------- Backgrounds: only cream and white change ---------- */
 html[data-theme="dark"] [style*="background: #FFF8E7"] { background: var(--dk-page) !important; }
 html[data-theme="dark"] [style*="background: #FFFFFF"] { background: var(--dk-card) !important; }
-html[data-theme="dark"] [style*="background: #141414"] { background: var(--dk-deep) !important; }
-html[data-theme="dark"] [style*="background: #19B8C9"] { background: var(--dk-teal) !important; }
-html[data-theme="dark"] [style*="background: #7B4AE2"] { background: var(--dk-purple) !important; }
-html[data-theme="dark"] [style*="background: #FFD83B"] { background: var(--dk-yellow) !important; }
-html[data-theme="dark"] [style*="background: #FF4FA3"] { background: var(--dk-pink) !important; }
-/* Trans flag swatches keep their colors and dark text */
-html[data-theme="dark"] [style*="background: #5BCEFA"],
-html[data-theme="dark"] [style*="background: #F5A9B8"] { color: #141414 !important; }
+/* The white stripe of the trans flag stays white */
+html[data-theme="dark"] [style*="background: #F5A9B8"] + [style*="background: #FFFFFF"] { background: #FFFFFF !important; }
 
-/* Links and buttons keep their bright accent colors, with dark text */
-html[data-theme="dark"] :is(a, button)[style*="background: #19B8C9"] { background: #19B8C9 !important; color: #141414 !important; }
-html[data-theme="dark"] :is(a, button)[style*="background: #7B4AE2"] { background: #7B4AE2 !important; color: #FFF8E7 !important; }
-html[data-theme="dark"] :is(a, button)[style*="background: #FFD83B"] { background: #FFD83B !important; color: #141414 !important; }
-html[data-theme="dark"] :is(a, button)[style*="background: #FF4FA3"] { background: #FF4FA3 !important; color: #141414 !important; }
-html[data-theme="dark"] :is(a, button)[style*="background: #FFD83B"] [style*="color: #141414"],
-html[data-theme="dark"] :is(a, button)[style*="background: #19B8C9"] [style*="color: #141414"],
-html[data-theme="dark"] :is(a, button)[style*="background: #FF4FA3"] [style*="color: #141414"] { color: #141414 !important; }
+/* ---------- Contexts ---------- */
+/* Dark areas: cream text, cream outlines for what sits inside */
+html[data-theme="dark"] :is([style*="background: #FFF8E7"], [style*="background: #FFFFFF"], [style*="background: #141414"]) {
+  --ink: #FFF8E7; --p5: #C3A6FF; --p7: #C3A6FF; --muted: #CFC8B8; color: #FFF8E7;
+}
+html[data-theme="dark"] :is([style*="background: #FFF8E7"], [style*="background: #FFFFFF"], [style*="background: #141414"]) > * { --edge: #FFF8E7; }
+/* Bright areas: same as light mode, black text and black outlines inside */
+html[data-theme="dark"] :is([style*="background: #19B8C9"], [style*="background: #7B4AE2"], [style*="background: #FFD83B"], [style*="background: #FF4FA3"], [style*="background: #5BCEFA"], [style*="background: #F5A9B8"], .ht-teal, .ht-purple, .ht-yellow, .ht-pink, .burst) {
+  --ink: #141414; --p5: #5B2FC2; --p7: #7B4AE2; --muted: #4A4A4A; color: #141414;
+}
+html[data-theme="dark"] :is([style*="background: #19B8C9"], [style*="background: #7B4AE2"], [style*="background: #FFD83B"], [style*="background: #FF4FA3"], [style*="background: #5BCEFA"], [style*="background: #F5A9B8"], .ht-teal, .ht-purple, .ht-yellow, .ht-pink, .hero-burst) > * { --edge: #141414; }
+/* The white flag stripe keeps its black context */
+html[data-theme="dark"] [style*="background: #F5A9B8"] + [style*="background: #FFFFFF"] { --ink: #141414; }
 
-/* Comic starbursts: cream outline, bright yellow sticker */
-html[data-theme="dark"] .burst[style*="background: #141414"] { background: var(--dk-line) !important; }
-html[data-theme="dark"] .burst[style*="background: #FFD83B"] { background: #FFD83B !important; }
-html[data-theme="dark"] .hero-burst { color: #141414; }
-html[data-theme="dark"] .hero-burst [style*="color: #141414"] { color: #141414 !important; }
-
-/* ---------- Inline text colors ---------- */
-html[data-theme="dark"] [style*="color: #141414"] { color: var(--dk-text) !important; }
-html[data-theme="dark"] [style*="color: #4A4A4A"] { color: var(--dk-muted) !important; }
-html[data-theme="dark"] [style*="color: #5B2FC2"],
-html[data-theme="dark"] [style*="color: #7B4AE2"] { color: var(--dk-lav) !important; }
-/* #FFF8E7, #19B8C9, #FFD83B and #CFC8B8 text already sit on dark backgrounds */
-
-/* Restore dark text where the bright background survives (rules above win by order) */
-html[data-theme="dark"] :is(a, button)[style*="background: #19B8C9"],
-html[data-theme="dark"] :is(a, button)[style*="background: #FFD83B"],
-html[data-theme="dark"] :is(a, button)[style*="background: #FF4FA3"],
-html[data-theme="dark"] [style*="background: #5BCEFA"],
-html[data-theme="dark"] [style*="background: #F5A9B8"],
-html[data-theme="dark"] .hero-burst [style*="color: #141414"] { color: #141414 !important; }
+/* ---------- Text ---------- */
+html[data-theme="dark"] a { color: var(--ink); }
+html[data-theme="dark"] [style*="color: #141414"] { color: var(--ink) !important; }
+html[data-theme="dark"] [style*="color: #4A4A4A"] { color: var(--muted) !important; }
+html[data-theme="dark"] [style*="color: #5B2FC2"] { color: var(--p5) !important; }
+html[data-theme="dark"] [style*="color: #7B4AE2"] { color: var(--p7) !important; }
 
 /* ---------- Outlines and shadows ---------- */
 html[data-theme="dark"] [style*="solid #141414"],
-html[data-theme="dark"] [style*="dashed #141414"] { border-color: var(--dk-line) !important; }
+html[data-theme="dark"] [style*="dashed #141414"] { border-color: var(--edge) !important; }
 /* Bordered on some sides only: keep the other sides transparent */
-html[data-theme="dark"] [style*="border-bottom: 4px solid #141414"]:not([style*="border: "]) { border-color: transparent !important; border-bottom-color: var(--dk-line) !important; }
-html[data-theme="dark"] [style*="border-bottom: 2px dashed #141414"]:not([style*="border: "]) { border-color: transparent !important; border-bottom-color: var(--dk-line) !important; }
-html[data-theme="dark"] [style*="border-top: 2px solid #141414"]:not([style*="border: "]) { border-color: transparent !important; border-top-color: var(--dk-line) !important; }
-html[data-theme="dark"] [style*="border-right: 4px solid #141414"]:not([style*="border: "]) { border-color: transparent !important; border-right-color: var(--dk-line) !important; }
+html[data-theme="dark"] [style*="border-bottom: 4px solid #141414"]:not([style*="border: "]) { border-color: transparent !important; border-bottom-color: var(--edge) !important; }
+html[data-theme="dark"] [style*="border-bottom: 2px dashed #141414"]:not([style*="border: "]) { border-color: transparent !important; border-bottom-color: var(--edge) !important; }
+html[data-theme="dark"] [style*="border-top: 2px solid #141414"]:not([style*="border: "]) { border-color: transparent !important; border-top-color: var(--edge) !important; }
+html[data-theme="dark"] [style*="border-right: 4px solid #141414"]:not([style*="border: "]) { border-color: transparent !important; border-right-color: var(--edge) !important; }
 /* Speech-bubble tails (CSS triangles) */
 html[data-theme="dark"] [style*="border-top: 32px solid #141414"],
-html[data-theme="dark"] [style*="border-top: 34px solid #141414"] { border-color: transparent !important; border-top-color: var(--dk-line) !important; }
+html[data-theme="dark"] [style*="border-top: 34px solid #141414"] { border-color: transparent !important; border-top-color: var(--edge) !important; }
 
-html[data-theme="dark"] [style*="box-shadow: 4px 4px 0 #141414"] { box-shadow: 4px 4px 0 var(--dk-line) !important; }
-html[data-theme="dark"] [style*="box-shadow: 5px 5px 0 #141414"] { box-shadow: 5px 5px 0 var(--dk-line) !important; }
-html[data-theme="dark"] [style*="box-shadow: 6px 6px 0 #141414"] { box-shadow: 6px 6px 0 var(--dk-line) !important; }
-html[data-theme="dark"] [style*="box-shadow: 8px 8px 0 #141414"] { box-shadow: 8px 8px 0 var(--dk-line) !important; }
-html[data-theme="dark"] [style*="box-shadow: 10px 10px 0 #141414"] { box-shadow: 10px 10px 0 var(--dk-line) !important; }
-html[data-theme="dark"] [style*="text-shadow: 8px 8px 0 #141414"] { text-shadow: 8px 8px 0 var(--dk-line) !important; }
-html[data-theme="dark"] [style*="-webkit-text-stroke: 4px #141414"] { -webkit-text-stroke: 4px var(--dk-deep) !important; }
+html[data-theme="dark"] [style*="box-shadow: 4px 4px 0 #141414"] { box-shadow: 4px 4px 0 var(--edge) !important; }
+html[data-theme="dark"] [style*="box-shadow: 5px 5px 0 #141414"] { box-shadow: 5px 5px 0 var(--edge) !important; }
+html[data-theme="dark"] [style*="box-shadow: 6px 6px 0 #141414"] { box-shadow: 6px 6px 0 var(--edge) !important; }
+html[data-theme="dark"] [style*="box-shadow: 8px 8px 0 #141414"] { box-shadow: 8px 8px 0 var(--edge) !important; }
+html[data-theme="dark"] [style*="box-shadow: 10px 10px 0 #141414"] { box-shadow: 10px 10px 0 var(--edge) !important; }
+html[data-theme="dark"] [style*="text-shadow: 8px 8px 0 #141414"] { text-shadow: 8px 8px 0 var(--edge) !important; }
+/* The 404 numerals keep their black stroke, as in light mode */
+html[data-theme="dark"] [style*="-webkit-text-stroke: 4px #141414"] { -webkit-text-stroke: 4px #141414 !important; }
+
+/* Starburst outline follows the background around it */
+html[data-theme="dark"] .burst[style*="background: #141414"] { background: var(--edge) !important; }
 
 /* ---------- SVG drawings ---------- */
-html[data-theme="dark"] svg [stroke="#141414"] { stroke: var(--dk-line); }
-html[data-theme="dark"] svg [fill="#141414"] { fill: var(--dk-line); }
+html[data-theme="dark"] svg [stroke="#141414"] { stroke: var(--edge); }
+html[data-theme="dark"] svg [fill="#141414"] { fill: var(--edge); }
 html[data-theme="dark"] svg [fill="#FFF8E7"] { fill: var(--dk-card); }
 
-/* ---------- Halftone sections ---------- */
-html[data-theme="dark"] .ht-teal { background-color: var(--dk-teal); background-image: radial-gradient(rgba(255,248,231,.10) 1.7px, transparent 2px); }
-html[data-theme="dark"] .ht-purple { background-color: var(--dk-purple); background-image: radial-gradient(rgba(255,248,231,.12) 1.7px, transparent 2px); }
-html[data-theme="dark"] .ht-yellow { background-color: var(--dk-yellow); background-image: radial-gradient(rgba(255,248,231,.10) 1.5px, transparent 1.8px); }
-html[data-theme="dark"] .ht-pink { background-color: var(--dk-pink); background-image: radial-gradient(rgba(255,248,231,.10) 1.6px, transparent 1.9px); }
-
 /* ---------- Shared component classes ---------- */
-html[data-theme="dark"] .menu-btn { border-color: var(--dk-line) !important; box-shadow: 4px 4px 0 var(--dk-line) !important; }
-html[data-theme="dark"] .skip-link { border-color: var(--dk-line); }
-html[data-theme="dark"] .fld { background: var(--dk-card); color: var(--dk-text); border-color: var(--dk-line); }
-html[data-theme="dark"] .faq-btn { color: var(--dk-text); }
-html[data-theme="dark"] .chk { accent-color: var(--dk-lav); }
-html[data-theme="dark"] .post-body a { color: var(--dk-lav); }
-html[data-theme="dark"] .post-body a:hover { color: var(--dk-text); }
-html[data-theme="dark"] .post-body h4 { color: var(--dk-lav); }
-html[data-theme="dark"] .post-body blockquote { background: var(--dk-yellow); border-color: var(--dk-line); box-shadow: 6px 6px 0 var(--dk-line); }
+html[data-theme="dark"] .menu-btn { border-color: var(--dk-text) !important; box-shadow: 4px 4px 0 var(--dk-text) !important; }
+html[data-theme="dark"] .skip-link { border-color: var(--dk-text); }
+html[data-theme="dark"] .fld { background: var(--dk-card); color: var(--ink); border-color: var(--edge); }
+html[data-theme="dark"] .faq-btn { color: var(--ink); }
+html[data-theme="dark"] .chk { accent-color: var(--p7); }
+html[data-theme="dark"] .post-body a { color: var(--p5); }
+html[data-theme="dark"] .post-body a:hover { color: var(--ink); }
+html[data-theme="dark"] .post-body h4 { color: var(--p5); }
+html[data-theme="dark"] .post-body blockquote { --ink: #141414; --edge: #141414; color: #141414; border-color: var(--dk-text); box-shadow: 6px 6px 0 var(--dk-text); }
+html[data-theme="dark"] .post-body blockquote a { color: #5B2FC2; }
 html[data-theme="dark"] .post-body code,
-html[data-theme="dark"] .post-body table { background: var(--dk-card); border-color: var(--dk-line); }
+html[data-theme="dark"] .post-body table { background: var(--dk-card); border-color: var(--dk-text); }
 html[data-theme="dark"] .post-body th,
-html[data-theme="dark"] .post-body td { border-color: var(--dk-line); }
-html[data-theme="dark"] .post-body th { background: var(--dk-deep); }
-html[data-theme="dark"] .post-body img { border-color: var(--dk-line); }
+html[data-theme="dark"] .post-body td { border-color: var(--dk-text); }
+html[data-theme="dark"] .post-body img { border-color: var(--dk-text); }
 
 /* Focus rings: purple is too dim on dark backgrounds */
-html[data-theme="dark"] .theme-btn:focus-visible,
-html[data-theme="dark"] .menu-btn:focus-visible,
-html[data-theme="dark"] .faq-btn:focus-visible,
-html[data-theme="dark"] .fld:focus { outline-color: var(--dk-lav); }
 html[data-theme="dark"] :focus-visible { outline-color: var(--dk-lav); }
+html[data-theme="dark"] .fld:focus { outline-color: var(--dk-lav); }
