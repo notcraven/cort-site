@@ -43,3 +43,7 @@ Simple text pages live in `pages/` as Markdown (currently `privacy.md`, the Noti
 ## Footer links
 
 The footer links (including Therapy in Grand Blanc, Notice of Privacy Practices and Good Faith Estimate) are hand-edited in the static pages. The blog, specialty and text pages copy them when rebuilt.
+
+## Quick exit
+
+Every page has a fixed Quick exit button (bottom right) and a double-Esc shortcut. Both open a Google weather search in a new tab and replace the current page, so the back button doesn't return to the site. The button and its script sit right after the skip link in each static page; the blog, specialty and text pages copy them when rebuilt. The Contact page has a Browsing Safely box explaining what it can and can't do.

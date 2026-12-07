@@ -32,6 +32,7 @@ a{color:#141414}a:hover{color:#7B4AE2}
 .ht-pink{background-color:#FF4FA3;background-image:radial-gradient(rgba(20,20,20,.16) 1.6px,transparent 1.9px);background-size:12px 12px}
 .burst{clip-path:polygon(50.0% 0.0%, 58.2% 13.9%, 71.7% 5.0%, 74.9% 18.7%, 89.1% 18.8%, 83.3% 33.9%, 98.7% 38.9%, 90.0% 50.0%, 98.7% 61.1%, 83.3% 66.1%, 89.1% 81.2%, 74.9% 81.3%, 71.7% 95.0%, 58.2% 86.1%, 50.0% 100.0%, 41.1% 89.0%, 28.3% 95.0%, 26.9% 78.9%, 10.9% 81.2%, 14.0% 67.4%, 1.3% 61.1%, 13.0% 50.0%, 1.3% 38.9%, 14.0% 32.6%, 10.9% 18.8%, 26.9% 21.1%, 28.3% 5.0%, 41.1% 11.0%)}
 </style>
+<style>.quick-exit{font-family:'Nunito',system-ui,sans-serif;position:fixed;right:16px;bottom:16px;z-index:1000;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;background:#141414;color:#FFF8E7;border:3px solid #FFF8E7;box-shadow:0 0 0 3px #141414,5px 5px 0 3px #FF4FA3;font-weight:900;font-size:16px;letter-spacing:.5px;text-transform:uppercase;text-decoration:none;border-radius:999px}.quick-exit:hover{background:#FF4FA3;color:#141414}.quick-exit:focus-visible{outline:4px solid #FFD83B;outline-offset:3px}.quick-exit small{font-size:12px;font-weight:700;text-transform:none;letter-spacing:0;opacity:.85}footer{padding-bottom:72px}@media (max-width:600px){.quick-exit small{display:none}.quick-exit{right:12px;bottom:12px;padding:0 14px}}@media print{.quick-exit{display:none}}</style>
 <style>img{max-width:100%}[hidden]{display:none!important}
 .skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#FFD83B;color:#141414;border:3px solid #141414;padding:10px 16px;font:900 16px 'Nunito',system-ui,sans-serif;text-decoration:none}
 .skip-link:focus{top:12px}
@@ -59,6 +60,8 @@ header>div>a:first-child{gap:10px!important}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
+<a class="quick-exit" id="quick-exit" href="https://www.google.com/search?q=weather" rel="noreferrer">Quick exit <small>(or press Esc twice)</small></a>
+<script>(function(){var U='https://www.google.com/search?q=weather';function go(e){if(e)e.preventDefault();try{window.open(U,'_blank','noopener');}catch(x){}document.body.style.visibility='hidden';location.replace(U);}var b=document.getElementById('quick-exit');if(b)b.addEventListener('click',go);var t=0;document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var n=Date.now();if(n-t<1000){go(e);}t=n;});})();</script>
 <aside aria-label="Announcement" style="font-family: 'Nunito', system-ui, sans-serif; background: #141414; color: #FFD83B; text-align: center; padding: 10px 16px; font-weight: 800; font-size: 15px; letter-spacing: .5px">Coming February 2027 • Consult requests now go to an interest list</aside>
 <div style="font-family: 'Nunito', system-ui, sans-serif; color: #141414; background: #FFF8E7; min-width: 0">
 
