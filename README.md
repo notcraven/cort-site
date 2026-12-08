@@ -21,6 +21,19 @@ Personal clinician website. Static HTML, hosted on GitHub Pages.
 ## Accessible Practice blog
 Posts are Markdown files in `posts/` with front matter (`title`, `date` YYYY-MM-DD, `summary`). Run `python3 scripts/build_blog.py` to regenerate `blog.html`, each `blog-<slug>.html`, and the latest-posts box on `resources.html`. Page chrome is copied from `resources.html`.
 
+## Game World Therapy blog
+Moved here from Ghost (game-world-therapy.ghost.io) in December 2026. The same `python3 scripts/build_blog.py` run builds it.
+
+- Posts are Markdown files in `gwt-posts/` with the same front matter as above, plus:
+  - `guide: yes` puts the post under the "Game guides for therapists" filter and adds the GAME GUIDE badge.
+  - `image`, `image_alt` and `image_size` (e.g. `1600x900`) set the cover image. It shows at the top of the post, on the index card and in link previews.
+- Images live in `images/gwt/<slug>/` (`cover.jpg`, `01.jpg`, `02.jpg` …). Keep them at most 1600 px wide, saved as JPEG with photo metadata stripped. Every image needs real alt text.
+- In a post, an image is written as an HTML figure on its own lines: `<figure><img src="images/gwt/<slug>/01.jpg" alt="…" width="1600" height="900" loading="lazy"><figcaption>Optional caption</figcaption></figure>`.
+- Tables are HTML inside `<div class="table-wrap" role="region" tabindex="0" aria-label="…">` so they scroll sideways on phones instead of widening the page.
+- `gwt-posts/_about.md` and `gwt-posts/_guides.md` hold the About text and the game guides intro on the index page (files starting with `_` are not posts).
+- The script writes `game-world-therapy-blog.html`, each `gwt-<slug>.html`, and the three newest posts on `resources.html` between the POSTS:START / POSTS:END markers. The old daily Ghost feed Action is gone.
+- Post slugs match the old Ghost URLs, so `game-world-therapy.ghost.io/<slug>/` maps to `gwt-<slug>.html`.
+
 ## Specialty pages
 
 Each specialty has its own page, built from a Markdown file in `specialties/`:

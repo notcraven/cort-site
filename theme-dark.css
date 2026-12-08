@@ -125,3 +125,14 @@ html[data-theme="dark"] .post-body img { border-color: var(--dk-text); }
 /* Focus rings: purple is too dim on dark backgrounds */
 html[data-theme="dark"] :focus-visible { outline-color: var(--dk-lav); }
 html[data-theme="dark"] .fld:focus { outline-color: var(--dk-lav); }
+
+/* ---------- Game World Therapy blog (build_blog.py, GWT_CSS) ---------- */
+html[data-theme="dark"] .post-body figcaption { color: var(--muted); }
+html[data-theme="dark"] .post-body hr,
+html[data-theme="dark"] .gwt-intro hr { border-top-color: var(--edge); }
+html[data-theme="dark"] .gwt-thumb { border-bottom-color: var(--edge); }
+html[data-theme="dark"] .gwt-badge { border-color: var(--edge); }
+html[data-theme="dark"] .gwt-filter button { background: var(--dk-card); color: var(--dk-text); border-color: var(--dk-text); box-shadow: 4px 4px 0 var(--dk-text); }
+html[data-theme="dark"] .gwt-filter button[aria-pressed="true"] { background: #FFD83B; color: #141414; }
+html[data-theme="dark"] .gwt-filter button:focus-visible,
+html[data-theme="dark"] .table-wrap:focus-visible { outline-color: var(--dk-lav); }
