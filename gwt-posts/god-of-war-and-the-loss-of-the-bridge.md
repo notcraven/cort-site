@@ -15,7 +15,7 @@ My father and I are learning how to love each other without my mother. We always
 
 My mother softened his edges before they reached me. She helped him understand the parts of me that confused him—the big feelings, the sensitivity, the ways I moved through the world that didn't match his framework. She created the emotional space where our relationship could exist without the constant friction of two people who don't quite speak the same language trying to communicate directly.
 
-Testosterone changed some of this. I started gender affirming hormone therapy two and a half years ago, and my emotions are *much* more muted now. The intensity that used to overwhelm me has quieted to something more manageable. In some ways, I understand my father better now—what it's like to feel less, to have a more regulated internal experience. But that shift happened long after I'd goven up on trying to connect with my dad.
+Testosterone changed some of this. I started gender affirming hormone therapy two and a half years ago, and my emotions are *much* more muted now. The intensity that used to overwhelm me has quieted to something more manageable. In some ways, I understand my father better now—what it's like to feel less, to have a more regulated internal experience. But that shift happened long after I'd given up on trying to connect with my dad.
 
 I didn't fully see that labor until she was gone. Until my father and I were standing in a room together, both grieving, both reaching toward each other, and discovering that the person who made reaching easy was the one we'd lost.
 
