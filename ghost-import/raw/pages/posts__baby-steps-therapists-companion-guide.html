@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Baby Steps - Therapist’s Companion Guide</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=33sa4-qy5thAFPQH">
+    
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn" crossorigin="anonymous">
+<style>
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic-ext.woff2?v=_MypGP6kAInaytxw) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic.woff2?v=rr8qtKTOaBDXPBrH) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek-ext.woff2?v=ouLHg8pvnCBIboHn) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek.woff2?v=Rt1M3KWMJq6HzGkn) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-vietnamese.woff2?v=jbAP9Gxnsizai-2G) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-latin-ext.woff2?v=oo6208y1NK4MlMqZ) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic-ext.woff2?v=D5IgOjWLRmJpIiXf) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic.woff2?v=1ZfaGXn6ARdpNAHf) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek-ext.woff2?v=JiW-NaIRnSZh5fhU) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek.woff2?v=nx7U-5wjzi7dQU5X) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-vietnamese.woff2?v=Q8jOtMvDhTB3Zz2Q) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-latin-ext.woff2?v=4_lKbEshd2Q1E79e) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic.woff2?v=fd2WWKV9fFgRtPaq) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+</style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+
+    <style>
+        :root {
+            --background-color: #55ced0
+        }
+
+        @media (scripting: none) {
+            :root {
+                --background-color: #fff;
+            }
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+
+        if (accentColor.length === 3) {
+            accentColor = accentColor[0] + accentColor[0] + accentColor[1] + accentColor[1] + accentColor[2] + accentColor[2];
+        }
+
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png" type="image/png">
+    <link rel="canonical" href="https://game-world-therapy.ghost.io/baby-steps-therapists-companion-guide/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Game World Therapy">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Baby Steps - Therapist’s Companion Guide">
+    <meta property="og:description" content="Part I: Game Foundations
+
+
+Why Baby Steps?
+
+At first glance, Baby Steps is a joke. A 35-year-old man-child named Nate, unshaven, unemployed, and living in his parents’ basement, wakes up in a dreamworld and must learn to walk, one clumsy leg at a time. The game’s">
+    <meta property="og:url" content="https://game-world-therapy.ghost.io/baby-steps-therapists-companion-guide/">
+    <meta property="og:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/10/ar2cfl-1.webp">
+    <meta property="article:published_time" content="2025-10-31T14:35:07.000Z">
+    <meta property="article:modified_time" content="2025-10-31T14:35:07.000Z">
+    <meta property="article:tag" content="Game Guide">
+    <meta property="article:tag" content="Baby Steps">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Baby Steps - Therapist’s Companion Guide">
+    <meta name="twitter:description" content="Part I: Game Foundations
+
+
+Why Baby Steps?
+
+At first glance, Baby Steps is a joke. A 35-year-old man-child named Nate, unshaven, unemployed, and living in his parents’ basement, wakes up in a dreamworld and must learn to walk, one clumsy leg at a time. The game’s">
+    <meta name="twitter:url" content="https://game-world-therapy.ghost.io/baby-steps-therapists-companion-guide/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/10/ar2cfl-1.webp">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Cort">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Game Guide, Baby Steps">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="387">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Game World Therapy",
+        "url": "https://game-world-therapy.ghost.io/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Cort",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/08/Profile--1-.png",
+            "width": 1200,
+            "height": 1203
+        },
+        "url": "https://game-world-therapy.ghost.io/author/cort/",
+        "sameAs": []
+    },
+    "headline": "Baby Steps - Therapist’s Companion Guide",
+    "url": "https://game-world-therapy.ghost.io/baby-steps-therapists-companion-guide/",
+    "datePublished": "2025-10-31T14:35:07.000Z",
+    "dateModified": "2025-10-31T14:35:07.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/10/ar2cfl-1.webp",
+        "width": 1200,
+        "height": 387
+    },
+    "keywords": "Game Guide, Baby Steps",
+    "description": "Part I: Game Foundations\n\n\nWhy Baby Steps?\n\nAt first glance, Baby Steps is a joke. A 35-year-old man-child named Nate, unshaven, unemployed, and living in his parents’ basement, wakes up in a dreamworld and must learn to walk, one clumsy leg at a time. The game’s physics are deliberately awkward: each foot must be lifted, placed, and balanced with full attention. Most steps end in collapse. Yet over time, a rhythm forms. The laughter fades into focus. Movement becomes meditation.\n\nWhat begins as",
+    "mainEntityOfPage": "https://game-world-therapy.ghost.io/baby-steps-therapists-companion-guide/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.82">
+    <link rel="alternate" type="application/rss+xml" title="Game World Therapy" href="https://game-world-therapy.ghost.io/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://game-world-therapy.ghost.io/" data-key="a766da71d7e947c9f1de45944d" data-api="https://game-world-therapy.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="a766da71d7e947c9f1de45944d" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://game-world-therapy.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://game-world-therapy.ghost.io/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#ff19a0;}</style>
+    <link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=fira-sans:400,500,600"><style>:root {--gh-font-heading: Fira Sans;--gh-font-body: Fira Sans;}</style>
+
+</head>
+<body class="post-template tag-game-guide tag-baby-steps gh-font-heading-fira-sans gh-font-body-fira-sans has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-stacked gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://game-world-therapy.ghost.io">
+                    Game World Therapy
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-home"><a href="https://game-world-therapy.ghost.io/">Home</a></li>
+    <li class="nav-about"><a href="https://game-world-therapy.ghost.io/about/">About</a></li>
+    <li class="nav-games"><a href="https://game-world-therapy.ghost.io/game-series/">Games</a></li>
+    <li class="nav-game-guides-for-therapists"><a href="https://game-world-therapy.ghost.io/game-guides/">Game Guides for Therapists</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>                <div class="gh-navigation-members">
+                            <a href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                </div>
+        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-game-guide tag-baby-steps">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://game-world-therapy.ghost.io/tag/game-guide/">Game Guide</a>
+            <h1 class="gh-article-title is-title">Baby Steps - Therapist’s Companion Guide</h1>
+
+                <div class="gh-meta-share">
+                    <div class="gh-article-meta">
+                        <div class="gh-article-author-image instapaper_ignore">
+                                    <a href="/author/cort/">
+                                        <img class="author-profile-image" src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/08/Profile--1-.png" alt="Cort">
+                                    </a>
+                        </div>
+                        <div class="gh-article-meta-wrapper">
+                            <h4 class="gh-article-author-name"><a href="/author/cort/">Cort</a></h4>
+                            <div class="gh-article-meta-content">
+                                <time class="gh-article-meta-date" datetime="2025-10-31">31 Oct 2025</time>
+                                    <span class="gh-article-meta-length"><span class="bull">—</span> 15 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#/share" class="gh-button gh-button-share">
+                        Share
+                    </a>
+                </div>
+
+                <figure class="gh-article-image">
+        <img
+            class="gh-feature-image"
+            fetchpriority="high"
+            srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2025/10/ar2cfl-1.webp 320w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2025/10/ar2cfl-1.webp 600w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2025/10/ar2cfl-1.webp 960w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2025/10/ar2cfl-1.webp 1200w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2025/10/ar2cfl-1.webp 2000w"
+            sizes="(max-width: 1200px) 100vw, 1120px"
+            src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/10/ar2cfl-1.webp"
+            alt="Baby Steps - Therapist’s Companion Guide"
+        >
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body drop-cap">
+            <h2 id="part-i-game-foundations">Part I: Game Foundations</h2><h3 id="why-baby-steps">Why <em>Baby Steps</em>?</h3><p>At first glance, <em>Baby Steps</em> is a joke. A 35-year-old man-child named Nate, unshaven, unemployed, and living in his parents’ basement, wakes up in a dreamworld and must learn to walk, one clumsy leg at a time. The game’s physics are deliberately awkward: each foot must be lifted, placed, and balanced with full attention. Most steps end in collapse. Yet over time, a rhythm forms. The laughter fades into focus. Movement becomes meditation.</p><p>What begins as parody becomes a study in persistence, embodiment, and compassion. <em>Baby Steps</em> transforms the act of walking, an action so ordinary it is usually unconscious, into a deliberate, mindful practice. Every fall is feedback, not failure. Every wobble is an invitation to slow down and notice what it feels like to exist inside a body that does not yet obey you.</p><p>For therapists, <em>Baby Steps</em> offers a rare digital metaphor for trauma recovery and emotional regulation. Its humor and slowness invite clients to explore themes that often resist words: shame, control, presence, and the fear of looking foolish. The mountain Nate climbs is less a destination than a process, one built of repetition, frustration, and reluctant growth.</p><h3 id="the-world-of-baby-steps">The World of <em>Baby Steps</em></h3><p>The world Nate inhabits is absurdly serene. Pastel skies, soft textures, and ordinary terrain create a contrast to his clumsy, chaotic body. Nothing hunts him. No one praises him. The only real threat is gravity and his own incompetence. This environment functions as a form of containment, a world large enough to feel expansive but controlled enough to be safe.</p><p>The mountain is the game’s constant. It looms in the distance, both goal and mirror. Its changing terrain, mud, snow, grass, cliff, can be read as a metaphor for the shifting states of healing: traction, stagnation, overwhelm, and relief. As players climb, they learn the emotional geography of persistence.</p><p>In therapy, this world can represent the gradual rebuilding of trust in the self and the environment. The player’s movement is never efficient, but it is honest. The deliberate pace invites awareness of tension, rhythm, and release, the same elements central to somatic regulation.</p><h3 id="core-gameplay-loop">Core Gameplay Loop</h3><p>At its simplest, <em>Baby Steps</em> alternates between intention, failure, and adaptation. Players use individual buttons to lift and place each leg, coordinating balance and momentum. The difficulty is not in complexity but in precision: a single misjudged lean can send Nate tumbling dozens of feet.</p><p>Unlike most games, <em>Baby Steps</em> does not reward speed or skill. Progress requires presence. The act of moving becomes its own form of focus, an embodied mindfulness exercise where thought and action must align moment by moment.</p><p>Core activities include:</p><ul><li><strong>Walking Mechanics:</strong> Each leg’s movement is mapped to separate controls, demanding conscious attention and timing.</li><li><strong>Falling and Recovery:</strong> Frequent failure encourages resilience and curiosity about process rather than perfection.</li><li><strong>Environmental Observation:</strong> Players must read terrain, angles, surfaces, and friction, to plan each movement.</li><li><strong>Reflection and Humor:</strong> Intermittent dialogue and commentary create space for emotional release and self-awareness.</li></ul><p>The loop of “step, stumble, adjust” mirrors therapeutic practice: progress through repetition, feedback, and reflection. The body becomes both subject and teacher.</p><h3 id="character-study-nate">Character Study: Nate</h3><p>Nate begins the game as an unmotivated recluse, living in his parents’ basement and disengaged from life. When he is inexplicably transported to the mountain world, he must navigate an environment that provides no shortcuts and no validation. His every misstep is public, his every success fleeting.</p><p>This setup turns failure into narrative structure. The mountain does not judge Nate, it simply waits. Over time, his dialogue shifts from frustration and sarcasm toward moments of quiet awareness. He begins to talk less, to notice more, to laugh at himself.</p><p>Therapeutically, Nate’s arc parallels the movement from avoidance to engagement. His initial cynicism masks vulnerability and shame, while his growing persistence models resilience. The transformation is subtle but profound: self-consciousness gives way to self-acceptance.</p><p>Clients who struggle with perfectionism, dissociation, or shame may find resonance in Nate’s awkwardness. He fails not because he is unworthy but because learning requires effort. His slow progress normalizes imperfection as a condition of growth.</p><h3 id="game-systems-as-metaphor">Game Systems as Metaphor</h3><p><strong>1. The Walking Mechanic – Somatic Awareness</strong></p><p>Each leg’s movement requires timing and rhythm. The player must synchronize mind and body to progress.</p><p><strong>Therapeutic Parallel:</strong> This invites interoception, the awareness of internal bodily states. Clients can explore how attention, tension, and breath influence movement, much like grounding or sensorimotor therapy exercises.</p><p><strong>2. Falling – Exposure and Desensitization</strong></p><p>Falling is constant and without punishment. The only loss is momentum.</p><p><strong>Therapeutic Parallel:</strong> This repetition acts as graded exposure to failure. Clients who fear mistakes or embarrassment can practice resilience and emotional recovery in a safe, humorous context.</p><p><strong>3. Balance – Emotional Regulation</strong></p><p>Players must constantly adjust balance, making micro-corrections to stay upright.</p><p><strong>Therapeutic Parallel:</strong> This mirrors regulation work in therapy, finding equilibrium through awareness and adaptation rather than rigidity or control.</p><p><strong>4. The Mountain – Purpose and Persistence</strong></p><p>The mountain never changes, but the player does. It represents long-term meaning, values, and patience.</p><p><strong>Therapeutic Parallel:</strong> Acceptance and Commitment Therapy (ACT) frames this as “values-driven persistence.” The climb becomes a metaphor for commitment to change despite discomfort.</p><p><strong>5. Dialogue and Humor – Cognitive Reframing</strong></p><p>Nate’s self-deprecating commentary evolves into self-reflection.</p><p><strong>Therapeutic Parallel:</strong> Humor becomes reframing, transforming self-criticism into acceptance. Clients can use laughter to release shame and maintain perspective during difficulty.</p><h3 id="why-baby-steps-in-therapy">Why <em>Baby Steps</em> in Therapy</h3><p><em>Baby Steps</em> provides a lived experience of mindfulness and self-compassion disguised as comedy. It externalizes the invisible labor of healing, the slow, awkward relearning of how to be in one’s body and tolerate imperfection.</p><p>Its design aligns naturally with several therapeutic goals:</p><ul><li><strong>Mindfulness and Presence:</strong> Success depends on continuous awareness of movement and sensation.</li><li><strong>Somatic Grounding:</strong> The physical act of deliberate walking parallels body-based trauma recovery work.</li><li><strong>Shame Resilience:</strong> Repeated failure and absurdity normalize imperfection.</li><li><strong>Distress Tolerance:</strong> Players practice patience, emotional regulation, and self-talk during frustration.</li><li><strong>Values Clarification:</strong> The mountain offers a symbol of purpose beyond immediate gratification.</li></ul><p>For therapists, <em>Baby Steps</em> can be introduced as an experiential metaphor for clients learning to slow down, reconnect with their bodies, and approach healing as a process rather than an outcome. Its simplicity invites reflection: not <em>how far</em> did I go, but <em>how did I move through the moment?</em></p><h3 id="therapist-note">Therapist Note</h3><p>In contrast to games about control, <em>Baby Steps</em> is a game about surrender. Its design strips away mastery to reveal vulnerability as the site of growth. Clients who engage with it learn that progress can coexist with imperfection, and that humor can coexist with healing.</p><p>Therapists may find <em>Baby Steps</em> particularly valuable for clients working on:</p><ul><li>Somatic awareness and regulation after trauma</li><li>Perfectionism and shame</li><li>Avoidance and behavioral activation</li><li>Mindfulness practice</li><li>Acceptance of vulnerability</li></ul><p>By transforming the most basic human action, walking, into an act of courage and presence, <em>Baby Steps</em> turns the everyday struggle of being human into both therapy and art.</p><h2 id="part-ii-therapy-applications">Part II: Therapy Applications</h2><h3 id="section-4-grounding-and-somatic-awareness">Section 4. Grounding and Somatic Awareness</h3><p><strong>The Body as Ground</strong></p><p>In <em>Baby Steps</em>, progress is inseparable from the body. Every movement requires awareness of weight, gravity, and momentum. The game’s humor masks what is essentially a real-time somatic exercise. The player cannot move without sensing imbalance, and every fall provides immediate sensory feedback.</p><p>This makes <em>Baby Steps</em> a potent metaphor for body-based grounding. Instead of observing breath or heartbeat in stillness, clients experience regulation through purposeful motion. The player learns that attention stabilizes the system and that rushing guarantees collapse.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Interoceptive Tracking:</strong> Encourage clients to notice internal cues while walking in-game, breath, heart rate, or muscle tension. Ask how these sensations shift when they slow down, focus, or laugh.</li><li><strong>Rhythmic Regulation:</strong> The alternating steps function like bilateral stimulation or patterned breathing. Therapists can pair play with rhythmic breathing or counting to build synchronization between mind and body.</li><li><strong>Grounding through Environment:</strong> The mountain’s sound design, crunching snow, sliding mud, the echo of a fall, offers auditory anchors. Clients can describe what they hear and how it affects body tension, translating awareness back into the therapy space.</li></ol><p><strong>Practice Prompt</strong></p><p>“As you play, what happens in your body when you anticipate a fall? What changes when you accept the wobble and move anyway?”</p><h3 id="section-5-failure-shame-and-self-compassion">Section 5. Failure, Shame, and Self-Compassion</h3><p><strong>Falling as Curriculum</strong></p><p>Failure is not an obstacle in <em>Baby Steps</em>; it is the lesson plan. The game removes external punishment and replaces it with gentle repetition. Each fall provides information about balance and timing, inviting curiosity instead of self-critique.</p><p>For clients who equate mistakes with moral weakness, <em>Baby Steps</em> externalizes the learning process. Falling becomes data, not evidence of inadequacy. The absurdity of Nate’s flailing creates psychological distance that makes self-compassion possible.</p><p><strong>Therapy Use</strong></p><ul><li><strong>Shame Resilience Work:</strong> Ask clients to narrate their self-talk after each fall. Reflect on patterns of internal criticism versus humor. Discuss how laughter can soften shame without denying responsibility.</li><li><strong>Perfectionism Reframing:</strong> Use the gameplay loop to model “good-enough” effort. Progress requires acceptance of imperfection. Connect this to cognitive restructuring around rigid standards and all-or-nothing thinking.</li><li><strong>Exposure to Embarrassment:</strong> The visible awkwardness of Nate’s movements can help clients practice tolerating discomfort and perceived judgment, an experiential form of exposure therapy for social anxiety or performance fear.</li></ul><p><strong>Practice Prompt</strong></p><p>“After you fall, do you laugh, criticize, or freeze? What would it look like to treat each fall as proof that you are still trying?”</p><h3 id="section-6-attachment-autonomy-and-asking-for-help">Section 6. Attachment, Autonomy, and Asking for Help</h3><p><strong>The Refusal of Assistance</strong></p><p>Throughout <em>Baby Steps</em>, Nate resists help. Offers of support are met with sarcasm or avoidance. His reluctance mirrors many clients’ ambivalence toward dependence, especially those with attachment injuries or histories of inconsistent care.</p><p>In therapy, these moments become case studies in trust. Nate’s solitary climb invites reflection on what help feels like in the body: intrusive, relieving, or unsafe. His gradual willingness to accept guidance models secure attachment emerging from shame.</p><p><strong>Therapy Use</strong></p><ul><li><strong>Attachment Mapping:</strong> Invite clients to identify parallels between Nate’s resistance and their own experiences with asking for or receiving help.</li><li><strong>Boundaries and Self-Reliance:</strong> Discuss when autonomy protects and when it isolates. <em>Baby Steps</em> provides non-threatening imagery for exploring interdependence.</li><li><strong>Repair through Observation:</strong> If playing together in session, notice how the therapist’s supportive presence influences the client’s persistence. Co-regulation can occur even in silence.</li></ul><p><strong>Practice Prompt</strong></p><p>“When does help feel like loss of control, and when does it feel like care?”</p><h3 id="section-7-emotional-regulation-and-frustration-tolerance">Section 7. Emotional Regulation and Frustration Tolerance</h3><p><strong>Staying Upright in Chaos</strong></p><p><em>Baby Steps</em> is a prolonged lesson in frustration. Each slope undermines confidence; each success is temporary. Yet players who persist discover micro-moments of mastery. This rhythm mirrors affect regulation, activation, collapse, repair, and renewed effort.</p><p>Therapists can use this pattern to teach clients that emotional stability is dynamic, not static. Regulation is not the absence of falling but the ability to recover balance repeatedly.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Distress Tolerance:</strong> Encourage clients to pause mid-climb, breathe, and resume slowly. Reflect on how patience alters performance and mood.</li><li><strong>Humor as Regulation:</strong> Laughter releases tension. Have clients identify the physical sensations that accompany humor and how those sensations shift their emotional state.</li><li><strong>Frustration Tracking:</strong> Ask clients to rate frustration on a scale before and after short play segments. Use this data to discuss triggers, thresholds, and recovery time.</li></ol><p><strong>Practice Prompt</strong></p><p>“Notice what happens between the fall and the restart. What allows you to try again instead of quitting?”</p><h3 id="section-8-meaning-persistence-and-existential-growth">Section 8. Meaning, Persistence, and Existential Growth</h3><p><strong>The Absurd Climb</strong></p><p>At the narrative level, <em>Baby Steps</em> flirts with absurdity. The mountain has no promised reward. The act of climbing is both meaningless and profoundly meaningful. This duality aligns with existential therapy, where clients confront the absence of inherent purpose and choose to create their own.</p><p>The game’s quiet persistence models what Viktor Frankl described as “defiant meaning”: continuing to act despite uncertainty. Nate’s journey transforms futility into agency, each step an act of defiance against despair.</p><p><strong>Therapy Use</strong></p><ul><li><strong>Values Clarification:</strong> Ask clients what keeps them climbing. Identify personal values that sustain persistence when outcomes are unclear.</li><li><strong>Acceptance and Commitment Therapy (ACT):</strong> Use the climb as metaphor for committed action. Explore how willingness to feel discomfort enables value-aligned behavior.</li><li><strong>Existential Reflection:</strong> Discuss how humor, effort, and futility coexist. Clients can learn that meaning emerges from participation, not achievement.</li></ul><p><strong>Practice Prompt</strong></p><p>“If there is no summit, what still makes the climb worth it?”</p><p><strong>Therapist Note</strong></p><p><em>Baby Steps</em> turns psychological abstraction into lived experiment. It offers an experiential vocabulary for topics that often remain theoretical, presence, humility, frustration, and perseverance.</p>
+<!--kg-card-begin: html-->
+<table style="border:none;border-collapse:collapse;"><colgroup><col width="118"><col width="185"><col width="220"></colgroup><tbody><tr style="height:24.75pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Therapeutic Focus</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">In-Game Expression</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Clinical Application</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Somatic Awareness</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Deliberate movement, balance</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Grounding, interoception</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Shame Resilience</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Repeated failure without penalty</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Compassion practice, perfectionism work</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Attachment Themes</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Resistance to help</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Exploration of trust and autonomy</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Distress Tolerance</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Frequent setbacks, slow progress</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Emotion regulation, patience</span></p></td></tr><tr style="height:19.5pt"><td style="border-right:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Meaning-Making</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Endless climb, absurd humor</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ACT, existential growth</span></p></td></tr></tbody></table>
+<!--kg-card-end: html-->
+<p>For clients who struggle to slow down, tolerate imperfection, or believe that progress must be visible to be real, <em>Baby Steps</em> becomes a safe training ground. It reminds both client and therapist that healing is not measured in distance climbed but in the willingness to continue moving.</p><h2 id="part-iii-practical-tools">Part III: Practical Tools</h2><h3 id="section-9-session-outlines-use-cases">Section 9. Session Outlines &amp; Use Cases</h3><p>The following outlines are designed to help therapists integrate <em>Baby Steps</em> into structured sessions. Each may be adapted for individual or group settings, in-person or telehealth. The aim is not to improve gameplay skill, but to use the experience as metaphor and mirror.</p><p>Every session includes:</p><ul><li><strong>Objective:</strong> The therapeutic goal.</li><li><strong>Setup:</strong> Preparation or in-game context.</li><li><strong>In-Game Task:</strong> What the client does.</li><li><strong>Reflection:</strong> Key processing points and questions.</li></ul><p><strong>1. Learning to Fall – Shame Resilience and Self-Compassion</strong></p><p><strong>Objective:</strong> To normalize failure and practice compassionate self-talk.</p><p><strong>Setup:</strong> Ask the client to begin a new climb or section known for difficulty.</p><p><strong>In-Game Task:</strong> Encourage several intentional attempts where the focus is noticing thoughts and bodily sensations after falling, rather than avoiding failure.</p><p><strong>Reflection:</strong></p><ul><li>What did you notice immediately after each fall?</li><li>What tone did your inner voice take?</li><li>How does it feel to keep trying after falling repeatedly?</li><li>How might you apply that same patience outside the game?</li></ul><p><strong>2. The First Step – Overcoming Avoidance</strong></p><p><strong>Objective:</strong> To explore the anxiety of beginning and practice behavioral activation.</p><p><strong>Setup:</strong> Invite the client to sit at the game’s starting point and notice hesitation before moving.</p><p><strong>In-Game Task:</strong> Have them name aloud what thoughts or fears arise before pressing any buttons, then take a single step with intention.</p><p><strong>Reflection:</strong></p><ul><li>What did it feel like to begin?</li><li>What obstacles existed before movement even started?</li><li>Where else in your life do you wait for readiness that never comes?</li></ul><p><strong>3. The Wobble Zone – Grounding through Body Awareness</strong></p><p><strong>Objective:</strong> To enhance interoception and body-based mindfulness.</p><p><strong>Setup:</strong> Ask the client to focus on maintaining balance for as long as possible.</p><p><strong>In-Game Task:</strong> They should describe what it feels like in their body to stabilize Nate, breath, muscle tension, heart rate.</p><p><strong>Reflection:</strong></p><ul><li>What bodily signals tell you when you are losing balance?</li><li>How does awareness of tension help you regain control?</li><li>Where in your real life do you notice similar physical cues before emotional collapse?</li></ul><p><strong>4. When Help Feels Dangerous – Attachment and Trust</strong></p><p><strong>Objective:</strong> To examine patterns of autonomy and vulnerability.</p><p><strong>Setup:</strong> Discuss Nate’s resistance to assistance or guidance. Identify parallels in the client’s life.</p><p><strong>In-Game Task:</strong> Pause gameplay during a moment of failure and imagine what it would mean to accept help instead of restarting alone.</p><p><strong>Reflection:</strong></p><ul><li>How do you decide when to ask for help?</li><li>What makes dependence feel unsafe?</li><li>How do you distinguish between control and self-protection?</li></ul><p><strong>5. The Plateau – Frustration Tolerance</strong></p><p><strong>Objective:</strong> To develop patience and regulation when progress stalls.</p><p><strong>Setup:</strong> Ask the client to play an area where movement is especially slow or repetitive.</p><p><strong>In-Game Task:</strong> They will continue climbing until frustration rises, then pause, breathe, and re-engage mindfully.</p><p><strong>Reflection:</strong></p><ul><li>How do you know when you are reaching your frustration limit?</li><li>What strategies help you reset without giving up?</li><li>How do humor or curiosity shift your tolerance?</li></ul><p><strong>6. The Mountain of Meaning – Values Clarification</strong></p><p><strong>Objective:</strong> To connect persistence with purpose.</p><p><strong>Setup:</strong> Have the client reflect on what motivates them to keep climbing even when the summit remains unseen.</p><p><strong>In-Game Task:</strong> Ask them to name a personal value or intention before each new segment of the climb.</p><p><strong>Reflection:</strong></p><ul><li>What personal values sustain you when progress feels impossible?</li><li>How does reconnecting to those values affect your effort?</li><li>What might your “mountain” symbolize in therapy or life?</li></ul><p><strong>7. Step, Pause, Breathe – Mindfulness and Regulation</strong></p><p><strong>Objective:</strong> To practice paced breathing and awareness through movement.</p><p><strong>Setup:</strong> Guide the client to synchronize their breath with Nate’s steps.</p><p><strong>In-Game Task:</strong> Inhale while lifting a leg, exhale while grounding it. Continue for several minutes.</p><p><strong>Reflection:</strong></p><ul><li>What changes when you match breath to movement?</li><li>Did attention to breath alter your control or calm?</li><li>How can this pattern serve as a grounding exercise outside the game?</li></ul><p><strong>8. Laughing at the Fall – Humor and Reframing</strong></p><p><strong>Objective:</strong> To use humor to regulate shame and reduce emotional rigidity.</p><p><strong>Setup:</strong> Encourage the client to intentionally exaggerate mistakes or watch Nate’s dramatic tumbles.</p><p><strong>In-Game Task:</strong> Each time they laugh, pause and identify what the laughter releases, tension, frustration, embarrassment.</p><p><strong>Reflection:</strong></p><ul><li>How does humor change your emotional state?</li><li>When does laughter help you connect, and when does it distance you?</li><li>How can you invite playfulness into moments of difficulty?</li></ul><p><strong>9. The Climb Continues – Acceptance and Commitment</strong></p><p><strong>Objective:</strong> To integrate acceptance and persistence in the face of uncertainty.</p><p><strong>Setup:</strong> Use a longer play segment where the summit is not visible.</p><p><strong>In-Game Task:</strong> Invite the client to focus less on reaching the top and more on rhythm, noticing internal dialogue as they walk.</p><p><strong>Reflection:</strong></p><ul><li>What makes continued effort meaningful when success is uncertain?</li><li>How does willingness to feel discomfort change the experience?</li><li>What values or hopes keep you moving in your own life?</li></ul><p><strong>Therapist Note</strong></p><p>These sessions emphasize experience before interpretation. Allow the client’s natural frustration, humor, or silence to emerge. Debrief gently, focusing on body awareness and emotional patterns rather than performance.</p>
+<!--kg-card-begin: html-->
+<table style="border:none;border-collapse:collapse;"><colgroup><col width="161"><col width="121"><col width="160"></colgroup><tbody><tr style="height:24.75pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Session Focus</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Core Skill</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Applicable Themes</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Learning to Fall</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Shame resilience</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Compassion, growth mindset</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The First Step</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Behavioral activation</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Avoidance, anxiety</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Wobble Zone</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Interoception</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Grounding, regulation</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">When Help Feels Dangerous</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Trust and autonomy</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Attachment repair</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Plateau</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Patience</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Distress tolerance</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Mountain of Meaning</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Values orientation</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Purpose, persistence</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Step, Pause, Breathe</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Mindfulness</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Embodied awareness</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Laughing at the Fall</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Cognitive flexibility</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Humor, self-compassion</span></p></td></tr><tr style="height:19.5pt"><td style="border-right:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Climb Continues</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Acceptance</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ACT, existential growth</span></p></td></tr></tbody></table>
+<!--kg-card-end: html-->
+<h3 id="section-10-prompts-worksheets">Section 10. Prompts &amp; Worksheets</h3><p>The following worksheets help clients translate their <em>Baby Steps</em> experience into tangible reflection. Each includes a <strong>prompt</strong>, a <strong>task</strong>, and <strong>reflection questions</strong>.</p><p><strong>1. The Fall Journal</strong></p><p><strong>Prompt:</strong> Falling is the most consistent event in <em>Baby Steps</em> and a metaphor for error and learning.</p><p><strong>Task:</strong> After each gameplay session, record a “fall moment.” Describe what happened, how it felt, and how you recovered.</p><p><strong>Reflection Questions:</strong></p><ul><li>What did this fall teach you about patience?</li><li>How did your reaction shift over time?</li><li>How might falling safely in-game prepare you for failure elsewhere?</li></ul><p><strong>2. The Step Log</strong></p><p><strong>Prompt:</strong> Every movement in <em>Baby Steps</em> is a conscious decision.</p><p><strong>Task:</strong> Draw a path of small boxes or footprints. In each, write one small daily step you have taken toward wellness, connection, or meaning.</p><p><strong>Reflection Questions:</strong></p><ul><li>Which steps felt easiest? Which required courage?</li><li>How do small, consistent efforts accumulate over time?</li><li>What helps you continue when change feels slow?</li></ul><p><strong>3. The Balance Map</strong></p><p><strong>Prompt:</strong> Balance is never perfect, it is a series of corrections.</p><p><strong>Task:</strong> Sketch a line representing your balance throughout a typical week. Mark where you felt steady or unstable.</p><p><strong>Reflection Questions:</strong></p><ul><li>What events throw you off balance most easily?</li><li>How do you notice imbalance early?</li><li>What supports help you regain footing?</li></ul><p><strong>4. The Mountain Drawing</strong></p><p><strong>Prompt:</strong> The mountain represents long-term purpose and growth.</p><p><strong>Task:</strong> Draw your own mountain with labeled “sections” representing challenges, lessons, or milestones.</p><p><strong>Reflection Questions:</strong></p><ul><li>Where are you currently on this mountain?</li><li>What parts of the climb feel hardest or most rewarding?</li><li>Who or what helps you keep moving?</li></ul><p><strong>5. The Humor Inventory</strong></p><p><strong>Prompt:</strong> Nate’s absurdity invites laughter, even during struggle.</p><p><strong>Task:</strong> List five recent moments where humor shifted your mood or perspective.</p><p><strong>Reflection Questions:</strong></p><ul><li>What type of humor helps you relax?</li><li>When does humor serve as protection, and when as healing?</li><li>How can playfulness help you stay engaged with hard emotions?</li></ul><p><strong>6. The Help Map</strong></p><p><strong>Prompt:</strong> Asking for help can feel riskier than falling.</p><p><strong>Task:</strong> Draw concentric circles labeled “Safe to Ask,” “Sometimes Safe,” and “Not Yet Safe.” Place people or supports in each circle.</p><p><strong>Reflection Questions:</strong></p><ul><li>What makes someone feel safe to ask for help?</li><li>How do you test whether help will be respected?</li><li>What steps could make asking easier over time?</li></ul><p><strong>7. The Patience Scale</strong></p><p><strong>Prompt:</strong> Every climb tests patience differently.</p><p><strong>Task:</strong> Rate your patience from 1–10 before, during, and after playing. Note what helped it rise or fall.</p><p><strong>Reflection Questions:</strong></p><ul><li>What internal signals tell you when patience is thinning?</li><li>How can slowing down feel less like failure and more like choice?</li><li>What rituals help you restore patience in life?</li></ul><p><strong>8. The Step and Breath Exercise</strong></p><p><strong>Prompt:</strong> Mindful movement builds awareness of the present moment.</p><p><strong>Task:</strong> Record a short sequence of gameplay while breathing in on each lift and out on each step. Reflect on sensations of rhythm and control.</p><p><strong>Reflection Questions:</strong></p><ul><li>What physical cues helped maintain rhythm?</li><li>How does breath influence your focus or balance?</li><li>Where else can you use this breathing pattern as grounding?</li></ul><p><strong>9. The Persistence Ledger</strong></p><p><strong>Prompt:</strong> Progress in <em>Baby Steps</em> is measured by returning after each fall.</p><p><strong>Task:</strong> Make two columns: “Reasons I Quit” and “Reasons I Return.” Fill them after difficult days or sessions.</p><p><strong>Reflection Questions:</strong></p><ul><li>What draws you back to effort despite frustration?</li><li>How do values outweigh discouragement?</li><li>Which reminders keep you engaged with long-term growth?</li></ul><p><strong>10. The Meaning Compass</strong></p><p><strong>Prompt:</strong> Without a clear summit, direction must come from within.</p><p><strong>Task:</strong> Draw a compass with four cardinal points representing your core values (for example: honesty, connection, creativity, rest).</p><p><strong>Reflection Questions:</strong></p><ul><li>When do you feel aligned with your compass?</li><li>What causes you to lose direction?</li><li>What single value can guide your next small step?</li></ul><p><strong>Therapist Note</strong></p><p>These worksheets provide concrete metaphors for abstract experiences, failure, effort, humor, and persistence. They are well-suited for narrative therapy, ACT, and mindfulness-based approaches.</p>
+<!--kg-card-begin: html-->
+<table style="border:none;border-collapse:collapse;"><colgroup><col width="167"><col width="122"><col width="175"></colgroup><tbody><tr style="height:24.75pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Worksheet</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Theme</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;vertical-align:top;padding:6pt 6pt 6pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Therapeutic Focus</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Fall Journal</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Failure as feedback</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Shame resilience, compassion</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Step Log</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Incremental progress</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Behavioral activation</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Balance Map</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Regulation</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Interoceptive awareness</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Mountain Drawing</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Purpose</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Values exploration</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Humor Inventory</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Cognitive flexibility</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Emotional regulation</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Help Map</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Attachment</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Trust and autonomy</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Patience Scale</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Distress tolerance</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Emotional pacing</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Step and Breath Exercise</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Mindfulness</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Grounding and body awareness</span></p></td></tr><tr style="height:20.25pt"><td style="border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Persistence Ledger</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Commitment</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-bottom:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Motivation, resilience</span></p></td></tr><tr style="height:19.5pt"><td style="border-right:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The Meaning Compass</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-right:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Direction</span></p></td><td style="border-left:solid #c4c7c5 0.75pt;border-top:solid #c4c7c5 0.75pt;vertical-align:top;padding:4pt 6pt 4pt 6pt;overflow:hidden;overflow-wrap:break-word;"><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:10.5pt;font-family:Roboto,sans-serif;color:#1f1f1f;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ACT, existential therapy</span></p></td></tr></tbody></table>
+<!--kg-card-end: html-->
+<h3 id="closing-summary-the-mountain-you-climb">Closing Summary: The Mountain You Climb</h3><p><em>Baby Steps</em> begins as a farce about incompetence and ends as a meditation on persistence. It asks nothing heroic from the player, only attention, patience, and the courage to look foolish in pursuit of movement. This humility makes it a profound therapeutic tool.</p><p>Healing often looks like this: awkward, repetitive, without obvious progress. The client, like Nate, must rebuild trust in a body and world that once betrayed them. They must learn to move again, slowly, deliberately, with compassion for their own imbalance.</p><p>In therapy, <em>Baby Steps</em> can remind both client and counselor that growth is not measured by elegance or speed but by willingness to continue. The climb is absurd and sacred in equal measure. Each fall is proof of effort; each laugh a breath of release. To walk, to fall, to rise again, these are the quiet heroics of healing.</p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid gh-outer" data-nosnippet>
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png"
+                    alt="Grand Theft Auto VI: Therapist&#x27;s Companion Guide"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/grand-theft-auto-vi-therapists-companion-guide/">Grand Theft Auto VI: Therapist&#x27;s Companion Guide</a></h3>
+                    <p class="gh-card-excerpt is-body">How to use GTA VI&#39;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png"
+                    alt="Rockstar Accidentally Wrote a Therapy Homework Assignment"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/gta-vi-therapy-homework/">Rockstar Accidentally Wrote a Therapy Homework Assignment</a></h3>
+                    <p class="gh-card-excerpt is-body">GTA VI asks players to shower, breathe, and pick up groceries for someone they love. The community meltdown over it says a lot about how hard maintenance gets when nobody shows you the payoff.
+
+
+The Self-Own of the Year
+
+Grand Theft Auto VI came out on November 19. Within</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/1a1d14f947785-screenshotUrl.jpeg"
+                    alt="You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/you-cant-save-everyone/">You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions</a></h3>
+                    <p class="gh-card-excerpt is-body">The designer&#39;s trap
+
+Eight friends go up a mountain for a winter weekend. In Until Dawn, every one of them can make it to sunrise, and every one of them can die. Supermassive Games put the perfect night in the code and then made it nearly impossible to</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-12">12 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/mmi9v5kwlfi81.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/mmi9v5kwlfi81.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/mmi9v5kwlfi81.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/mmi9v5kwlfi81.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/mmi9v5kwlfi81.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/mmi9v5kwlfi81.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/mmi9v5kwlfi81.png"
+                    alt="What the Save File Knows: Reading Strength in the Games Clients Choose"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/what-the-save-file-knows/">What the Save File Knows: Reading Strength in the Games Clients Choose</a></h3>
+                    <p class="gh-card-excerpt is-body">Somewhere on your caseload there&#39;s a client who has died to the same boss four hundred times, with the same sword at the same fog gate, under a YOU DIED screen in letters the size of their hope. Every time, they picked the controller back up and walked</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-06">06 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+                <section class="gh-footer-signup">
+                    <h2 class="gh-footer-signup-header is-title">
+                        Subscribe to Game World Therapy
+                    </h2>
+                    <p class="gh-footer-signup-subhead is-body">
+                        Game World Therapy explores how video games can support mental health, grounding, and self-understanding. 
+                    </p>
+                    <form class="gh-form" data-members-form>
+    <input class="gh-form-input" id="footer-email" name="email" type="email" placeholder="jamie@example.com" required data-members-email>
+    <button class="gh-button" type="submit" aria-label="Subscribe">
+        <span><span>Subscribe</span> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg></span>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24">
+    <g stroke-linecap="round" stroke-width="2" fill="currentColor" stroke="none" stroke-linejoin="round" class="nc-icon-wrapper">
+        <g class="nc-loop-dots-4-24-icon-o">
+            <circle cx="4" cy="12" r="3"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <circle cx="20" cy="12" r="3"></circle>
+        </g>
+        <style data-cap="butt">
+            .nc-loop-dots-4-24-icon-o{--animation-duration:0.8s}
+            .nc-loop-dots-4-24-icon-o *{opacity:.4;transform:scale(.75);animation:nc-loop-dots-4-anim var(--animation-duration) infinite}
+            .nc-loop-dots-4-24-icon-o :nth-child(1){transform-origin:4px 12px;animation-delay:-.3s;animation-delay:calc(var(--animation-duration)/-2.666)}
+            .nc-loop-dots-4-24-icon-o :nth-child(2){transform-origin:12px 12px;animation-delay:-.15s;animation-delay:calc(var(--animation-duration)/-5.333)}
+            .nc-loop-dots-4-24-icon-o :nth-child(3){transform-origin:20px 12px}
+            @keyframes nc-loop-dots-4-anim{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+        </style>
+    </g>
+</svg>        <span>Email sent</span>
+    </button>
+    <p data-members-error></p>
+</form>
+                </section>
+
+        <div class="gh-social-links">
+        </div>
+
+        <div class="gh-footer-bar">
+            <span class="gh-footer-logo is-title">
+                    Game World Therapy
+            </span>
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-sign-up"><a href="#/portal/">Sign up</a></li>
+</ul>
+
+            </nav>
+            <div class="gh-footer-copyright">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=33sa4-qy5thAFPQH"></script>
+
+
+
+</body>
+</html>

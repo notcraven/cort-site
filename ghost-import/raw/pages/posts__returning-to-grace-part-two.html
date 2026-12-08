@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Returning to Grace, Part Two: Building a Resource Kit in the Lands Between</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=33sa4-qy5thAFPQH">
+    
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn" crossorigin="anonymous">
+<style>
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic-ext.woff2?v=_MypGP6kAInaytxw) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic.woff2?v=rr8qtKTOaBDXPBrH) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek-ext.woff2?v=ouLHg8pvnCBIboHn) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek.woff2?v=Rt1M3KWMJq6HzGkn) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-vietnamese.woff2?v=jbAP9Gxnsizai-2G) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-latin-ext.woff2?v=oo6208y1NK4MlMqZ) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic-ext.woff2?v=D5IgOjWLRmJpIiXf) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic.woff2?v=1ZfaGXn6ARdpNAHf) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek-ext.woff2?v=JiW-NaIRnSZh5fhU) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek.woff2?v=nx7U-5wjzi7dQU5X) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-vietnamese.woff2?v=Q8jOtMvDhTB3Zz2Q) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-latin-ext.woff2?v=4_lKbEshd2Q1E79e) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic.woff2?v=fd2WWKV9fFgRtPaq) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+</style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+
+    <style>
+        :root {
+            --background-color: #55ced0
+        }
+
+        @media (scripting: none) {
+            :root {
+                --background-color: #fff;
+            }
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+
+        if (accentColor.length === 3) {
+            accentColor = accentColor[0] + accentColor[0] + accentColor[1] + accentColor[1] + accentColor[2] + accentColor[2];
+        }
+
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png" type="image/png">
+    <link rel="canonical" href="https://game-world-therapy.ghost.io/returning-to-grace-part-two/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Game World Therapy">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Returning to Grace, Part Two: Building a Resource Kit in the Lands Between">
+    <meta property="og:description" content="In Part One, we explored the clinical concept of resourcing onto Elden Ring&#x27;s core design: the nervous system landscape of the Lands Between, Sites of Grace as externalized anchors, and the game&#x27;s reframe of death as data rather than failure. That piece built the lens. This one puts">
+    <meta property="og:url" content="https://game-world-therapy.ghost.io/returning-to-grace-part-two/">
+    <meta property="og:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png">
+    <meta property="article:published_time" content="2026-04-25T09:56:35.000Z">
+    <meta property="article:modified_time" content="2026-04-25T14:46:47.000Z">
+    <meta property="article:tag" content="Resourcing">
+    <meta property="article:tag" content="Trauma">
+    <meta property="article:tag" content="Coping Styles">
+    <meta property="article:tag" content="Elden Ring">
+    <meta property="article:tag" content="Emotional Regulation">
+    <meta property="article:tag" content="Games as Therapy">
+    <meta property="article:tag" content="Mental Health">
+    <meta property="article:tag" content="Sensory Regulation">
+    <meta property="article:tag" content="Window of Tolerance">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Returning to Grace, Part Two: Building a Resource Kit in the Lands Between">
+    <meta name="twitter:description" content="In Part One, we explored the clinical concept of resourcing onto Elden Ring&#x27;s core design: the nervous system landscape of the Lands Between, Sites of Grace as externalized anchors, and the game&#x27;s reframe of death as data rather than failure. That piece built the lens. This one puts">
+    <meta name="twitter:url" content="https://game-world-therapy.ghost.io/returning-to-grace-part-two/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Cort">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Resourcing, Trauma, Coping Styles, Elden Ring, Emotional Regulation, Games as Therapy, Mental Health, Sensory Regulation, Window of Tolerance">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="674">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Game World Therapy",
+        "url": "https://game-world-therapy.ghost.io/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Cort",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/08/Profile--1-.png",
+            "width": 1200,
+            "height": 1203
+        },
+        "url": "https://game-world-therapy.ghost.io/author/cort/",
+        "sameAs": []
+    },
+    "headline": "Returning to Grace, Part Two: Building a Resource Kit in the Lands Between",
+    "url": "https://game-world-therapy.ghost.io/returning-to-grace-part-two/",
+    "datePublished": "2026-04-25T09:56:35.000Z",
+    "dateModified": "2026-04-25T14:46:47.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png",
+        "width": 1200,
+        "height": 674
+    },
+    "keywords": "Resourcing, Trauma, Coping Styles, Elden Ring, Emotional Regulation, Games as Therapy, Mental Health, Sensory Regulation, Window of Tolerance",
+    "description": "In Part One, we explored the clinical concept of resourcing onto Elden Ring's core design: the nervous system landscape of the Lands Between, Sites of Grace as externalized anchors, and the game's reframe of death as data rather than failure. That piece built the lens. This one puts it to work.\n\nPart Two is a translation of Elden Ring's mechanics into practical therapeutic language—how the game's systems mirror specific resourcing skills, where its design teaches the body things the mind alone c",
+    "mainEntityOfPage": "https://game-world-therapy.ghost.io/returning-to-grace-part-two/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.82">
+    <link rel="alternate" type="application/rss+xml" title="Game World Therapy" href="https://game-world-therapy.ghost.io/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://game-world-therapy.ghost.io/" data-key="a766da71d7e947c9f1de45944d" data-api="https://game-world-therapy.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="a766da71d7e947c9f1de45944d" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://game-world-therapy.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://game-world-therapy.ghost.io/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#ff19a0;}</style>
+    <link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=fira-sans:400,500,600"><style>:root {--gh-font-heading: Fira Sans;--gh-font-body: Fira Sans;}</style>
+
+</head>
+<body class="post-template tag-resourcing tag-trauma tag-coping-styles tag-elden-ring tag-emotional-regulation tag-games-as-therapy tag-mental-health tag-sensory-regulation tag-window-of-tolerance gh-font-heading-fira-sans gh-font-body-fira-sans has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-stacked gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://game-world-therapy.ghost.io">
+                    Game World Therapy
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-home"><a href="https://game-world-therapy.ghost.io/">Home</a></li>
+    <li class="nav-about"><a href="https://game-world-therapy.ghost.io/about/">About</a></li>
+    <li class="nav-games"><a href="https://game-world-therapy.ghost.io/game-series/">Games</a></li>
+    <li class="nav-game-guides-for-therapists"><a href="https://game-world-therapy.ghost.io/game-guides/">Game Guides for Therapists</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>                <div class="gh-navigation-members">
+                            <a href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                </div>
+        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-resourcing tag-trauma tag-coping-styles tag-elden-ring tag-emotional-regulation tag-games-as-therapy tag-mental-health tag-sensory-regulation tag-window-of-tolerance">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://game-world-therapy.ghost.io/tag/resourcing/">Resourcing</a>
+            <h1 class="gh-article-title is-title">Returning to Grace, Part Two: Building a Resource Kit in the Lands Between</h1>
+
+                <div class="gh-meta-share">
+                    <div class="gh-article-meta">
+                        <div class="gh-article-author-image instapaper_ignore">
+                                    <a href="/author/cort/">
+                                        <img class="author-profile-image" src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/08/Profile--1-.png" alt="Cort">
+                                    </a>
+                        </div>
+                        <div class="gh-article-meta-wrapper">
+                            <h4 class="gh-article-author-name"><a href="/author/cort/">Cort</a></h4>
+                            <div class="gh-article-meta-content">
+                                <time class="gh-article-meta-date" datetime="2026-04-25">25 Apr 2026</time>
+                                    <span class="gh-article-meta-length"><span class="bull">—</span> 10 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#/share" class="gh-button gh-button-share">
+                        Share
+                    </a>
+                </div>
+
+                <figure class="gh-article-image">
+        <img
+            class="gh-feature-image"
+            fetchpriority="high"
+            srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png 320w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png 600w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png 960w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png 1200w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png 2000w"
+            sizes="(max-width: 1200px) 100vw, 1120px"
+            src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/04/Screenshot-2026-04-25-at-4.57.32---AM.png"
+            alt="Returning to Grace, Part Two: Building a Resource Kit in the Lands Between"
+        >
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body drop-cap">
+            <p>In <a href="https://game-world-therapy.ghost.io/how-elden-ring-teaches-resourcing/" rel="noreferrer">Part One</a>, we explored the clinical concept of resourcing onto <em>Elden Ring's</em> core design: the nervous system landscape of the Lands Between, Sites of Grace as externalized anchors, and the game's reframe of death as data rather than failure. That piece built the lens. This one puts it to work.</p><p>Part Two is a translation of <em>Elden Ring's</em> mechanics into practical therapeutic language—how the game's systems mirror specific resourcing skills, where its design teaches the body things the mind alone cannot learn, and where the framework reaches its limits.</p><h2 id="building-an-internal-resource-kit-through-gameplay">Building an Internal Resource Kit Through Gameplay</h2><p>One of the strengths of <em>Elden Ring</em> as a therapeutic playground is that its mechanics don't just <em>symbolize</em> coping skills in the abstract. They require the player to practice them in real time, under pressure, with consequences for getting them wrong. The translation from gameplay to clinical skill make it uniquely suited to help clients practice these skills in a low-stakes environment.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/04/IMG_2031.jpeg" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/04/IMG_2031.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/04/IMG_2031.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/04/IMG_2031.jpeg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/04/IMG_2031.jpeg 2400w" sizes="(min-width: 720px) 720px"></figure><p><strong>Flask management → Energy pacing.</strong> The player carries a limited number of flasks into every encounter, and the game splits them into two kinds. Crimson flasks restore health—the visible, immediate damage you've already taken. Cerulean flasks restore focus points, the resource that fuels spells, weapon arts, and active abilities. Before resting at a Site of Grace, the player allocates how many of each to carry. Too many crimson and you'll run dry on the abilities that prevent damage in the first place; too many cerulean and you'll have the tools to fight but no way to recover when those tools fail.</p><p>The skill is assessment in motion. How badly am I hurt? How much is left in each reserve? Am I taking damage because I'm out of position, or because I'm not using the abilities that would let me stay safe? Can I afford to push forward or do I need to recover now?</p><p>This is also energy pacing, and the two-flask system makes a distinction that one-resource games miss. Clients managing trauma recovery, chronic illness, grief, or burnout don't operate on a single energy reserve. There is the reserve for visible repair—rest, food, sleep, recovery from the activation that has already happened. And there is the reserve for active capacity—the energy required to do the work that prevents accumulation in the first place: the boundaries, the regulation skills, the difficult conversations, the appointments kept. Burning through one does not replenish the other. A weekend spent recovering from depletion is not the same as a weekend spent building capacity, and clients who cannot tell the difference often mistake one for the other.</p><p>The therapeutic work is learning to read both reserves accurately rather than defaulting to either overcaution or reckless expenditure—and learning that allocation is a choice made in advance, not an emergency response made under fire.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/04/IMG_2033.jpeg" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/04/IMG_2033.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/04/IMG_2033.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/04/IMG_2033.jpeg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/04/IMG_2033.jpeg 2400w" sizes="(min-width: 720px) 720px"></figure><p><strong>Spirit summons → Co-regulation.</strong> <em>Elden Ring</em> allows the player to summon allies—AI-controlled spirits or other players—to help with difficult encounters. The game does not penalize this. It's a built-in mechanic, available by design.</p><p>For clients who equate self-sufficiency with strength, this is worth exploring. Summoning help is not a concession. It doesn't invalidate the effort or erase the accomplishment. Co-regulation—the use of another person's nervous system to help stabilize your own—is one of the most well-supported mechanisms in trauma recovery. The game builds it into the system and treats it as legitimate strategy, not as a lesser form of success.</p><p><strong>Leveling → Capacity building.</strong> When a boss feels impossible, the game offers an alternative to repeated head-on assault: leave, explore, accumulate runes, level up, and return with greater capacity. The boss doesn't change. You do.</p><p>This is the opposite of brute-forcing recovery. You don't overcome trauma by simply trying harder against the same overwhelming material. You build capacity—through stabilization, skill development, and strengthening the resources available to you—and then re-engage from a different position. Leveling in <em>Elden Ring</em> makes this process visible and concrete: the numbers go up, the damage becomes survivable, the window of tolerance expands.</p><p><strong>Loadout choices → Personalized coping.</strong> Not every build works for every player. A strength-based greatsword approach and a dexterity-based dual-wielding approach can both defeat the same boss; they require entirely different timing, spacing, and risk tolerance. Players learn through experimentation what fits their reflexes, their preferences, their tolerance for specific kinds of pressure.</p><p>Not every coping skill works for every client. Breathwork regulates one person and triggers another. Journaling clarifies one person's thinking and floods another. The skill is not finding the <em>right</em> tool in some universal sense—it is learning which tools fit your specific needs, your specific history, your specific patterns of activation and recovery.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/04/IMG_2030.jpeg" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/04/IMG_2030.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/04/IMG_2030.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/04/IMG_2030.jpeg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/04/IMG_2030.jpeg 2400w" sizes="(min-width: 720px) 720px"></figure><p><strong>Titration → Dosed engagement.</strong> This one is subtle and clinically significant. In <em>Elden Ring</em>, you can walk through a boss fog gate, observe the arena, watch the opening attack pattern, and then die or retreat—without committing to the full fight. You can enter, gather information, and leave. "Just looking" is a legitimate strategy.</p><p>In trauma work, this mirrors titration: engaging with difficult material in small, survivable doses rather than flooding the system with the full weight of the experience at once. You don't have to process the entire trauma narrative in one session. You can approach the edge, notice what activates, and pull back to resource before going further. <em>Elden Ring</em> mechanizes this. The fog gate is always there. You decide how far through it you go.</p><h2 id="practicing-return-instead-of-avoidance">Practicing Return Instead of Avoidance</h2><p>There are two ways to fail at a boss fight that don't involve dying.</p><p>The first is avoidance: never going back. The boss remains in its arena, untouched, while the player routes around it permanently. The challenge is managed by refusing to engage with it. In life, this is experiential avoidance—the systematic elimination of situations, feelings, or memories that might trigger activation. It works in the short term and it shrinks the world over time.</p><p>The second is flooding: charging through the fog gate over and over without adjusting, without resourcing, without learning from the data each death provides. The exposure is unmodulated, and the activation is unprocessed. This isn't persistence. It is repetition compulsion wearing persistence as a costume.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/04/Screenshot-2026-04-25-at-5.46.38---AM.png" class="kg-image" alt="" loading="lazy" width="2000" height="1123" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/04/Screenshot-2026-04-25-at-5.46.38---AM.png 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/04/Screenshot-2026-04-25-at-5.46.38---AM.png 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/04/Screenshot-2026-04-25-at-5.46.38---AM.png 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/04/Screenshot-2026-04-25-at-5.46.38---AM.png 2148w" sizes="(min-width: 720px) 720px"></figure><p>The middle path—the one <em>Elden Ring</em> rewards—moves through a cycle: engage, get overwhelmed, return to grace, resource, re-engage with new information. Each attempt is informed by the last. Each return is deliberate rather than reactive.</p><p>What makes this more than cognitive strategy is the somatic dimension. Elden Ring teaches boss patterns not only through observation but through the body. Dodge timing becomes reflexive. Attack windows register as felt sense before they register as conscious thought. The player develops physical recognition—muscle memory, anticipatory readiness—built through repetition rather than instruction.</p><p>This is exactly how players describe their eventual success. Talk to anyone who has cleared a boss they'd been stuck on for days, and the language is almost never about strategy. It's about the moment the fight stopped requiring conscious thought—when the dodge happened before the decision to dodge, when the attack window registered as opening before they could have named what they were seeing. "It just clicked." "My hands knew what to do." "I stopped thinking about it." This is muscle memory described from the inside: the nervous system having rehearsed the sequence enough times that it no longer needs the cognitive layer to execute. The mastery is in the body before it is in the mind.</p><p>This is bottom-up learning. The nervous system internalizing safety through experience rather than understanding it intellectually. Trauma recovery works the same way. Insight matters, but it is not sufficient. The body has to rehearse the return—has to practice moving toward difficulty, tolerating the activation, and arriving back at safety enough times that the sequence becomes something the nervous system <em>knows</em> rather than something the mind <em>believes</em>.</p><p><em>Elden Ring</em> rewards adaptive persistence: the willingness to return differently, not just to return again.</p><h2 id="tolerance-for-uncertainty-and-lack-of-control">Tolerance for Uncertainty and Lack of Control</h2><p><em>Elden Ring</em> does not explain itself.</p><p>There's no codex entry telling you what an enemy's weaknesses are. No tooltip confirming that your weapon choice is optimal. Hidden mechanics govern damage calculation, poise, status buildup, and scaling in ways the game never actually explains. Entire areas, bosses, and questlines can be missed without any indication that they existed. NPC questlines progress on obscure triggers and fail permanently on decisions you didn't know you were making.</p><p>For players accustomed to games that provide clarity, this is disorienting. For players who live with anxiety, the impulse to look everything up—to consult the wiki, to follow the optimal path, to eliminate the possibility of making a wrong choice—is powerful and immediate.</p><p>The game doesn't punish that impulse, but it also does not require it. You can play <em>Elden Ring</em> without understanding its hidden systems. You can make suboptimal choices and still progress. You can miss things and the world continues.</p><p>The therapeutic resonance here is with the broader project of rebuilding a sense of safety after trauma. Safety, in recovery, doesn't mean controlling everything. It can't. The world remains unpredictable; other people remain opaque; the future remains unwritten. What changes in recovery is the internal stance toward that uncertainty. The shift is from "I must know everything in order to be safe" toward "I can handle not knowing" and "I can recover when things go wrong."</p><p><em>Elden Ring</em> practices this tolerance at a mechanical level. You will encounter things you don't understand. You will make choices with incomplete information. You will be ambushed by threats you could not have predicted—including, as discussed in Part One, invasions that arrive without consent or warning. None of this destroys you. The game continues. You try again.</p><h2 id="identity-and-the-tarnished-self">Identity and the Tarnished Self</h2><p>The player character in <em>Elden Ring</em> is called a Tarnished. The lore is layered and deliberately ambiguous, but the core identity is clear: you are someone who was broken, exiled, stripped of grace, and called back.</p><p>For clients navigating trauma recovery, that identity carries weight. The Tarnished isn't pristine. They aren't starting from a position of wholeness or advantage. They have been marked by what happened to them, and the world they move through knows it. And yet the game's entire premise is that this marked, exiled figure is capable of something extraordinary—not despite what happened, but through the process of moving forward <em>with</em> it.</p><p>This is not a redemption arc in the traditional sense. The Tarnished doesn't overcome their brokenness by becoming unbroken. They become someone who can move through a hostile, beautiful, incomprehensible world and engage with it meaningfully. The identity evolves not through erasure of damage but through accumulation of experience, skill, and choice.</p><p>The resourcing tie-in is this: you aren't just surviving the Lands Between. You are becoming someone who can navigate it. Each Site of Grace rested at, each boss returned to, each new region explored builds not only mechanical capacity but a sense of identity grounded in action rather than injury. The Tarnished is always in process. So is the person healing from trauma. The question is not "am I fixed?" The question is "what am I becoming capable of?"</p><h2 id="when-this-framework-doesnt-work">When This Framework Doesn't Work</h2><p>This framework is not universally appropriate and clinical credibility requires naming the boundaries explicitly.</p><p><strong>Clients with gaming disorder.</strong> For clients whose relationship with gaming already functions as avoidance—where play has become compulsive, where the game replaces rather than supports engagement with life—adding a clinical frame to gameplay can reinforce the pattern rather than interrupt it. The therapist's role in that case is to assess the function of play before integrating it into treatment.</p><p><strong>Clients who use gaming primarily to dissociate.</strong> The goal of resourcing is increased presence, not further disconnection. If a client's primary mode of engagement with <em>Elden Ring</em> (or any game) is dissociative—if they play to disappear rather than to experience—then the game is functioning in opposition to the therapeutic aim. This does not mean the client cannot eventually use games therapeutically, but the dissociative pattern needs to be addressed first.</p><p><strong>Clients for whom <em>Elden Ring</em> specifically triggers shame or dysregulation around failure.</strong> The frustration tolerance argument in Part One assumes a client who can, with support, tolerate the activation that repeated failure produces. For some clients, "YOU DIED" doesn't land as data. It lands as confirmation of a deeply held belief about their own inadequacy. The frustration response has to be assessed before the game is introduced as a therapeutic tool, not discovered mid-session.</p><p><strong>Trauma associated with gaming environments.</strong> This is rare but clinically relevant. Clients whose trauma history involves online harassment, gaming-adjacent abuse, or harmful dynamics within gaming communities may experience the game environment itself as activating regardless of its content.</p><p><strong>Acute crisis or early stabilization phase.</strong> Resourcing metaphors require enough existing window of tolerance to hold them. A client in active crisis or early stabilization doesn't yet have the internal scaffolding to engage with a complex framework. The metaphor assumes a baseline of stability that is not yet present in early-phase work. This framework belongs in the stabilization-to-processing transition, not in acute intervention.</p><p>None of these contraindications invalidate the framework. They define its boundaries—which is what makes it usable rather than aspirational.</p><h2 id="reflection-prompts">Reflection Prompts</h2><p>These can be used individually, in session, or as journaling anchors.</p><ul><li>Where are your Sites of Grace in real life? The places—physical, relational, internal—where you can rest and restore capacity?</li><li>What does "returning" look like for you after overwhelm? Do you return, or do you avoid? What would returning differently look like?</li><li>What's a boss fight you've been either avoiding entirely or charging into without adjusting your approach?</li><li>Where in your life might leveling up serve you better than pushing harder?</li><li>Who are your summons? Who helps regulate your nervous system, and do you let them?</li><li>Where are you walking through the fog gate without titrating—engaging with the full weight of something before you've gathered enough information to know what you're facing?</li></ul><h2 id="the-grace-you-keep-returning-to">The Grace You Keep Returning To</h2><p>You don't have to defeat everything in one attempt. This is true in <em>Elden Ring</em> and it is true in recovery and it is true in the quiet, ongoing work of learning to live in a nervous system that has been shaped by things it did not choose.</p><p>Progress in trauma recovery is cyclical, not linear. You will return to Sites of Grace you thought you'd outgrown. You will face bosses that felt manageable last week and feel impossible today. You will lose runes. You will get invaded. The world will not pause to let you catch up.</p><p>But the ability to return is the skill. Not the ability to win. Not the ability to endure without flinching. The ability to get overwhelmed, to rest, to gather yourself, and to walk back through the fog gate one more time—different than you were the last time you tried.</p><p>In <em>Elden Ring</em>, grace is something you follow.</p><p>In healing, grace is something you learn to offer yourself.</p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid gh-outer" data-nosnippet>
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png"
+                    alt="Grand Theft Auto VI: Therapist&#x27;s Companion Guide"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/grand-theft-auto-vi-therapists-companion-guide/">Grand Theft Auto VI: Therapist&#x27;s Companion Guide</a></h3>
+                    <p class="gh-card-excerpt is-body">How to use GTA VI&#39;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png"
+                    alt="Rockstar Accidentally Wrote a Therapy Homework Assignment"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/gta-vi-therapy-homework/">Rockstar Accidentally Wrote a Therapy Homework Assignment</a></h3>
+                    <p class="gh-card-excerpt is-body">GTA VI asks players to shower, breathe, and pick up groceries for someone they love. The community meltdown over it says a lot about how hard maintenance gets when nobody shows you the payoff.
+
+
+The Self-Own of the Year
+
+Grand Theft Auto VI came out on November 19. Within</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/1a1d14f947785-screenshotUrl.jpeg"
+                    alt="You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/you-cant-save-everyone/">You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions</a></h3>
+                    <p class="gh-card-excerpt is-body">The designer&#39;s trap
+
+Eight friends go up a mountain for a winter weekend. In Until Dawn, every one of them can make it to sunrise, and every one of them can die. Supermassive Games put the perfect night in the code and then made it nearly impossible to</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-12">12 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/mmi9v5kwlfi81.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/mmi9v5kwlfi81.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/mmi9v5kwlfi81.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/mmi9v5kwlfi81.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/mmi9v5kwlfi81.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/mmi9v5kwlfi81.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/mmi9v5kwlfi81.png"
+                    alt="What the Save File Knows: Reading Strength in the Games Clients Choose"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/what-the-save-file-knows/">What the Save File Knows: Reading Strength in the Games Clients Choose</a></h3>
+                    <p class="gh-card-excerpt is-body">Somewhere on your caseload there&#39;s a client who has died to the same boss four hundred times, with the same sword at the same fog gate, under a YOU DIED screen in letters the size of their hope. Every time, they picked the controller back up and walked</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-06">06 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+                <section class="gh-footer-signup">
+                    <h2 class="gh-footer-signup-header is-title">
+                        Subscribe to Game World Therapy
+                    </h2>
+                    <p class="gh-footer-signup-subhead is-body">
+                        Game World Therapy explores how video games can support mental health, grounding, and self-understanding. 
+                    </p>
+                    <form class="gh-form" data-members-form>
+    <input class="gh-form-input" id="footer-email" name="email" type="email" placeholder="jamie@example.com" required data-members-email>
+    <button class="gh-button" type="submit" aria-label="Subscribe">
+        <span><span>Subscribe</span> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg></span>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24">
+    <g stroke-linecap="round" stroke-width="2" fill="currentColor" stroke="none" stroke-linejoin="round" class="nc-icon-wrapper">
+        <g class="nc-loop-dots-4-24-icon-o">
+            <circle cx="4" cy="12" r="3"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <circle cx="20" cy="12" r="3"></circle>
+        </g>
+        <style data-cap="butt">
+            .nc-loop-dots-4-24-icon-o{--animation-duration:0.8s}
+            .nc-loop-dots-4-24-icon-o *{opacity:.4;transform:scale(.75);animation:nc-loop-dots-4-anim var(--animation-duration) infinite}
+            .nc-loop-dots-4-24-icon-o :nth-child(1){transform-origin:4px 12px;animation-delay:-.3s;animation-delay:calc(var(--animation-duration)/-2.666)}
+            .nc-loop-dots-4-24-icon-o :nth-child(2){transform-origin:12px 12px;animation-delay:-.15s;animation-delay:calc(var(--animation-duration)/-5.333)}
+            .nc-loop-dots-4-24-icon-o :nth-child(3){transform-origin:20px 12px}
+            @keyframes nc-loop-dots-4-anim{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+        </style>
+    </g>
+</svg>        <span>Email sent</span>
+    </button>
+    <p data-members-error></p>
+</form>
+                </section>
+
+        <div class="gh-social-links">
+        </div>
+
+        <div class="gh-footer-bar">
+            <span class="gh-footer-logo is-title">
+                    Game World Therapy
+            </span>
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-sign-up"><a href="#/portal/">Sign up</a></li>
+</ul>
+
+            </nav>
+            <div class="gh-footer-copyright">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=33sa4-qy5thAFPQH"></script>
+
+
+
+</body>
+</html>

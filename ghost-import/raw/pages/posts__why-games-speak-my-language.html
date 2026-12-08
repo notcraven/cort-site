@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Why Games Speak My Language</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=33sa4-qy5thAFPQH">
+    
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn" crossorigin="anonymous">
+<style>
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic-ext.woff2?v=_MypGP6kAInaytxw) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic.woff2?v=rr8qtKTOaBDXPBrH) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek-ext.woff2?v=ouLHg8pvnCBIboHn) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek.woff2?v=Rt1M3KWMJq6HzGkn) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-vietnamese.woff2?v=jbAP9Gxnsizai-2G) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-latin-ext.woff2?v=oo6208y1NK4MlMqZ) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic-ext.woff2?v=D5IgOjWLRmJpIiXf) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic.woff2?v=1ZfaGXn6ARdpNAHf) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek-ext.woff2?v=JiW-NaIRnSZh5fhU) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek.woff2?v=nx7U-5wjzi7dQU5X) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-vietnamese.woff2?v=Q8jOtMvDhTB3Zz2Q) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-latin-ext.woff2?v=4_lKbEshd2Q1E79e) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic.woff2?v=fd2WWKV9fFgRtPaq) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+</style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+
+    <style>
+        :root {
+            --background-color: #55ced0
+        }
+
+        @media (scripting: none) {
+            :root {
+                --background-color: #fff;
+            }
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+
+        if (accentColor.length === 3) {
+            accentColor = accentColor[0] + accentColor[0] + accentColor[1] + accentColor[1] + accentColor[2] + accentColor[2];
+        }
+
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png" type="image/png">
+    <link rel="canonical" href="https://game-world-therapy.ghost.io/why-games-speak-my-language/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Game World Therapy">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Why Games Speak My Language">
+    <meta property="og:description" content="Understanding How Autistic Brains Process Emotion Through Play
+
+After my mother died, I couldn&#x27;t name what I was feeling.
+
+I knew something was happening inside me—something large and complicated and painful. But when I tried to identify it, to put words to it, I found only static. Grief,">
+    <meta property="og:url" content="https://game-world-therapy.ghost.io/why-games-speak-my-language/">
+    <meta property="og:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/IMG_1465.jpeg">
+    <meta property="article:published_time" content="2026-02-02T20:15:24.000Z">
+    <meta property="article:modified_time" content="2026-02-02T20:15:24.000Z">
+    <meta property="article:tag" content="God of War">
+    <meta property="article:tag" content="Kingdom Come Deliverance">
+    <meta property="article:tag" content="Grief">
+    <meta property="article:tag" content="Autism">
+    <meta property="article:tag" content="Alexithymia">
+    <meta property="article:tag" content="Loss">
+    <meta property="article:tag" content="Games as Therapy">
+    <meta property="article:tag" content="Mental Health">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Why Games Speak My Language">
+    <meta name="twitter:description" content="Understanding How Autistic Brains Process Emotion Through Play
+
+After my mother died, I couldn&#x27;t name what I was feeling.
+
+I knew something was happening inside me—something large and complicated and painful. But when I tried to identify it, to put words to it, I found only static. Grief,">
+    <meta name="twitter:url" content="https://game-world-therapy.ghost.io/why-games-speak-my-language/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/IMG_1465.jpeg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Cort">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="God of War, Kingdom Come Deliverance, Grief, Autism, Alexithymia, Loss, Games as Therapy, Mental Health">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Game World Therapy",
+        "url": "https://game-world-therapy.ghost.io/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Cort",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/08/Profile--1-.png",
+            "width": 1200,
+            "height": 1203
+        },
+        "url": "https://game-world-therapy.ghost.io/author/cort/",
+        "sameAs": []
+    },
+    "headline": "Why Games Speak My Language",
+    "url": "https://game-world-therapy.ghost.io/why-games-speak-my-language/",
+    "datePublished": "2026-02-02T20:15:24.000Z",
+    "dateModified": "2026-02-02T20:15:24.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/02/IMG_1465.jpeg",
+        "width": 1200,
+        "height": 675
+    },
+    "keywords": "God of War, Kingdom Come Deliverance, Grief, Autism, Alexithymia, Loss, Games as Therapy, Mental Health",
+    "description": "Understanding How Autistic Brains Process Emotion Through Play\n\nAfter my mother died, I couldn't name what I was feeling.\n\nI knew something was happening inside me—something large and complicated and painful. But when I tried to identify it, to put words to it, I found only static. Grief, obviously. But grief didn't capture the texture of it, the layers, the way it seemed to be multiple things at once that I couldn't pull apart.\n\nForty-three years. That's how long my mother had been part of the ",
+    "mainEntityOfPage": "https://game-world-therapy.ghost.io/why-games-speak-my-language/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.82">
+    <link rel="alternate" type="application/rss+xml" title="Game World Therapy" href="https://game-world-therapy.ghost.io/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://game-world-therapy.ghost.io/" data-key="a766da71d7e947c9f1de45944d" data-api="https://game-world-therapy.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="a766da71d7e947c9f1de45944d" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://game-world-therapy.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://game-world-therapy.ghost.io/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#ff19a0;}</style>
+    <link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=fira-sans:400,500,600"><style>:root {--gh-font-heading: Fira Sans;--gh-font-body: Fira Sans;}</style>
+
+</head>
+<body class="post-template tag-god-of-war tag-kingdom-come-deliverance tag-grief tag-autism tag-alexithymia tag-loss tag-games-as-therapy tag-mental-health gh-font-heading-fira-sans gh-font-body-fira-sans has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-stacked gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://game-world-therapy.ghost.io">
+                    Game World Therapy
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-home"><a href="https://game-world-therapy.ghost.io/">Home</a></li>
+    <li class="nav-about"><a href="https://game-world-therapy.ghost.io/about/">About</a></li>
+    <li class="nav-games"><a href="https://game-world-therapy.ghost.io/game-series/">Games</a></li>
+    <li class="nav-game-guides-for-therapists"><a href="https://game-world-therapy.ghost.io/game-guides/">Game Guides for Therapists</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>                <div class="gh-navigation-members">
+                            <a href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                </div>
+        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-god-of-war tag-kingdom-come-deliverance tag-grief tag-autism tag-alexithymia tag-loss tag-games-as-therapy tag-mental-health">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://game-world-therapy.ghost.io/tag/god-of-war/">God of War</a>
+            <h1 class="gh-article-title is-title">Why Games Speak My Language</h1>
+
+                <div class="gh-meta-share">
+                    <div class="gh-article-meta">
+                        <div class="gh-article-author-image instapaper_ignore">
+                                    <a href="/author/cort/">
+                                        <img class="author-profile-image" src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/08/Profile--1-.png" alt="Cort">
+                                    </a>
+                        </div>
+                        <div class="gh-article-meta-wrapper">
+                            <h4 class="gh-article-author-name"><a href="/author/cort/">Cort</a></h4>
+                            <div class="gh-article-meta-content">
+                                <time class="gh-article-meta-date" datetime="2026-02-02">02 Feb 2026</time>
+                                    <span class="gh-article-meta-length"><span class="bull">—</span> 10 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#/share" class="gh-button gh-button-share">
+                        Share
+                    </a>
+                </div>
+
+                <figure class="gh-article-image">
+        <img
+            class="gh-feature-image"
+            fetchpriority="high"
+            srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/02/IMG_1465.jpeg 320w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/02/IMG_1465.jpeg 600w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/02/IMG_1465.jpeg 960w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/02/IMG_1465.jpeg 1200w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/02/IMG_1465.jpeg 2000w"
+            sizes="(max-width: 1200px) 100vw, 1120px"
+            src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/02/IMG_1465.jpeg"
+            alt="Why Games Speak My Language"
+        >
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body drop-cap">
+            <h2 id="understanding-how-autistic-brains-process-emotion-through-play"><em>Understanding How Autistic Brains Process Emotion Through Play</em></h2><p>After my mother died, I couldn't name what I was feeling.</p><p>I knew something was happening inside me—something large and complicated and painful. But when I tried to identify it, to put words to it, I found only static. Grief, obviously. But grief didn't capture the texture of it, the layers, the way it seemed to be multiple things at once that I couldn't pull apart.</p><p>Forty-three years. That's how long my mother had been part of the fabric of my existence. The question wasn't just "how do I grieve her"—it was "who am I without her as part of the context I exist in?" And tangled up in that was another question: who is my dad to me now, without the person who always bridged us?</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/IMG_1460.jpeg" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/02/IMG_1460.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/02/IMG_1460.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/02/IMG_1460.jpeg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/02/IMG_1460.jpeg 2400w" sizes="(min-width: 720px) 720px"></figure><p>My mom was that bridge. She softened my dad's edges before they reached me. She helped him understand things about me that didn't come naturally to him. She translated between two people who loved each other but didn't quite speak the same language. I didn't fully see that labor until it was gone—until my dad and I were standing there without the person who facilitated our connection.</p><p>So I was carrying two griefs at once: the solitary work of learning to exist in a world that had fundamentally changed, and the relational work of reaching toward someone who was still here, without the person who used to make that reaching easier.</p><p>I couldn't name any of this. Not clearly. Not in a way that let me work with it.</p><p>Then I returned to <em>God of War</em>.</p><h2 id="finding-the-shape-of-it"><strong>Finding the Shape of It</strong></h2><p>When <em>God of War</em> released in 2018, I saw my relationship with my father mirrored immediately in Kratos's relationship with Atreus. The emotional distance, the struggle to connect, the way love existed but couldn't quite find its expression—I recognized all of it. I played through the entire game feeling that resonance, that sense of <em>this is us, this is what we're like</em>.</p><p>I never imagined I'd be living the story.</p><p>But here I am—my father and I left without my mother, trying to figure out how to talk to each other. The game I once observed from the outside has become the narrative I'm inside of now.</p><p>The entire premise of <em>God of War</em> is a grief ritual. Kratos and Atreus are on a pilgrimage to scatter Faye's ashes—Kratos's wife, Atreus's mother. She was the one who softened Kratos, who taught Atreus their language, who held the family's emotional center. Her absence doesn't just leave a hole; it changes the geometry of every remaining relationship.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/IMG_1462.jpeg" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/02/IMG_1462.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/02/IMG_1462.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/02/IMG_1462.jpeg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/02/IMG_1462.jpeg 2400w" sizes="(min-width: 720px) 720px"></figure><p>Returning to the game after my mother's death, watching Kratos struggle to put his hand on his son's shoulder, I felt something click into place with new force. <em>That</em>. That was the shape of what I was experiencing with my dad. Two people who love each other, trying to reach each other directly, without the person who used to make the connection flow.</p><p>The game gave me a visible, external representation of something I'd been carrying but couldn't articulate. Kratos's emotional unavailability isn't villainized—it's shown as the survival mechanism it is, and the cost of that mechanism is visible in real time through his relationship with Atreus. I could see the pattern: grief that isn't processed doesn't disappear; it shapes everything around it.</p><p>Around the same time, I was playing <em>Kingdom Come: Deliverance</em>. Henry's loss is different—total and sudden. Both parents, his home, his entire known world, in a single act of violence. He starts with nothing. No skills, no status, no idea who he's supposed to become. He's just a blacksmith's son who can barely swing a sword.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/skalitz-burning.jpg" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/02/skalitz-burning.jpg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/02/skalitz-burning.jpg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/02/skalitz-burning.jpg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/skalitz-burning.jpg 1920w" sizes="(min-width: 720px) 720px"></figure><p>The game doesn't let you be competent in your grief. You stumble, fail, get beaten badly while learning the most basic things. That incompetence mirrors something true about early grief—the disorientation of not knowing how to do life anymore, of discovering how many things you didn't know you didn't know.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/thingofbeauty.jpg" class="kg-image" alt="" loading="lazy" width="1920" height="809" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/02/thingofbeauty.jpg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/02/thingofbeauty.jpg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/02/thingofbeauty.jpg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/02/thingofbeauty.jpg 1920w" sizes="(min-width: 720px) 720px"></figure><p>Henry's father was teaching him a trade, a way of being in the world, and that lesson was interrupted. The unfinished sword becomes a tangible symbol of everything left incomplete—lessons not yet learned, conversations not yet had, the person Henry was supposed to become under his father's guidance. Playing it, I could feel that thread of my own grief: figuring out who I am with my mother gone.</p><p>Two games, two different threads of the same grief. <em>God of War</em> for the relational work—reaching toward someone who's still here, building a bridge without the person who used to make it easy. <em>Kingdom Come</em> for the solitary work—the messy, hard, stumbling process of learning to be in the world without the person who helped steady you for so long.</p><p>Through these games, I could finally name what I was feeling. I could point to Kratos and say: <em>that's the relational grief, the reaching across a gap that didn't used to be there</em>. I could point to Henry and say: <em>that's the becoming grief, having to figure it out when it's hard and messy in the absence of the person you turned to</em>.</p><p>For years I thought this way of processing—through games, through characters, through external narrative—was a quirk. A workaround. A detour around the "real" work of emotional processing. But I've come to understand that for my autistic brain, this <em>is</em> the real work. And there's neuroscience behind why.</p><h2 id="the-inside-is-unclear-interoception-differences"><strong>The Inside is Unclear: Interoception Differences</strong></h2><p>Interoception is the sense that tells you what's happening inside your body—hunger, fatigue, your heart rate, the physical signatures of emotions. It's how you know you're anxious before you've consciously labeled the feeling as anxiety.</p><p>Research consistently shows that autistic people experience interoception differently. A 2024 meta-analysis found that autistic people showed reduced accuracy in detecting their own heartbeat while simultaneously reporting <em>higher</em> confidence in their interoceptive abilities—a mismatch between what's actually happening inside and what we perceive. Other research describes this as "interoceptive confusion"—not necessarily that the signals aren't there, but that they're difficult to accurately perceive, interpret, and integrate.</p><p>Dr. Emma Goodall, an autistic researcher, describes three patterns: hyposensitivity (not noticing internal signals unless they're intense), hypersensitivity (perceiving signals quickly and intensely), and poor discrimination (feeling <em>something</em> but being unable to identify what it is). Many of us experience all three in different domains.</p><p>This is exactly what I experienced after my mother's death. I knew something large was happening inside me. I could feel the weight of it, the way it colored everything. But when I tried to read the signal directly—to identify what specific emotions I was feeling and what they meant—I found only noise. The internal channel was too unclear.</p><p>When you can't clearly read the signal from the inside, external representations become essential. When I watched Kratos struggle to reach his son, I wasn't just observing his experience—I was seeing a visible, concrete externalization of internal states that my brain could actually parse. The murky, undifferentiated "something is happening inside me" became: <em>oh, that's what this is. That's the shape of what I'm experiencing.</em></p><h2 id="no-words-for-feelings-the-alexithymia-connection"><strong>No Words for Feelings: The Alexithymia Connection</strong></h2><p>Alexithymia—literally "no words for emotions"—is a subclinical trait characterized by difficulty identifying, distinguishing, and describing one's emotional states. You might know something is happening emotionally, but struggle to name whether it's sadness, anger, fear, or frustration.</p><p>While alexithymia occurs in roughly 10% of the general population, research suggests that approximately 50% of autistic individuals experience clinically significant alexithymia—a striking overlap that has led some researchers to argue that emotional processing difficulties traditionally attributed to autism may actually stem from co-occurring alexithymia.</p><p>This is where narrative becomes powerful. Games don't just show emotions—they <em>contextualize</em> them. They provide cause and effect, visible triggers and consequences, character arcs that unfold emotional states over time.</p><p>I couldn't name "the specific grief of losing the person who translated between me and my dad." That's too abstract, too internal. But I could watch Kratos and Atreus learn to communicate without Faye, and suddenly I had a framework. The game showed me what that kind of grief <em>looks like</em>—how it manifests in awkward silences, in halting attempts at connection, in the slow work of building a new bridge. Once I could see it externally, I could name it in myself.</p><p>Similarly, I couldn't articulate "the disorientation of figuring out who I am without my mother's presence." But I could feel it resonate when Henry stumbled through learning to fight, to survive, to become someone without his father's guidance. The game gave form to something formless.</p><h2 id="finding-the-pattern-systematizing-as-primary-mode"><strong>Finding the Pattern: Systematizing as Primary Mode</strong></h2><p>Simon Baron-Cohen's research on the "systemizing mechanism" proposes that autistic brains are often calibrated toward pattern recognition—identifying the if-then rules that govern how systems work. This isn't limited to mechanical or technical systems; it applies to any domain with identifiable rules and patterns.</p><p>Raw, unmediated emotion doesn't come with a schema. It's high-variance, unpredictable, resistant to the kind of systematic analysis that many autistic brains naturally gravitate toward. But emotion embedded in narrative <em>does</em> have structure: character arcs, cause and effect, recognizable patterns that repeat across stories and can be analyzed, compared, and integrated.</p><p>Playing <em>God of War</em>, I was essentially systematizing grief. I was identifying patterns: <em>if</em> a character avoids emotional expression, <em>then</em> their relationships suffer in these specific ways. <em>If</em> someone loses the person who bridged their relationships, <em>then</em> the remaining connections have to find new ground. These patterns became frameworks I could apply to my own experience.</p><p>Games offer something particularly valuable here: <em>interactive</em> systematizing. You're not just observing patterns—you're testing them. You make choices, see consequences, replay scenarios, and experiment with different approaches. The emotional content becomes something you can engage with systematically, which may be exactly the mode of engagement your brain is optimized for.</p><h2 id="containment-and-control-managing-overwhelm"><strong>Containment and Control: Managing Overwhelm</strong></h2><p>Emotion dysregulation is well-documented in autism research. Dr. Carla Mazefsky's work describes how autistic individuals may be "physiologically hyper-aroused" and more reactive to emotional stimuli, with differences in the neural structures involved in emotion regulation. Unmediated emotional content can flood the system in ways that don't happen for neurotypical people.</p><p>Grief after forty-three years with someone is not a small thing to process. There were times the weight of it threatened to overwhelm me entirely. But games provided edges. I could pause. I could walk away and return. I could approach Kratos's grief in one session and Henry's in another, metabolizing different aspects at different times.</p><p>This isn't avoidance, it's <em>titration</em>, the therapeutic concept of approaching difficult material at a pace that allows for integration rather than overwhelm. Research on Video Game Therapy supports this, describing how games allow people to "externalize what is happening in their minds, eventually distancing themselves from the content of their inner world and seeing it as something external to themselves." The distance isn't a disconnection; it's the buffer that makes processing <em>possible</em>.</p><h2 id="special-interests-as-emotional-processing"><strong>Special Interests as Emotional Processing</strong></h2><p>There's another piece to this: for many autistic people, special interests aren't separate from emotional life; they're central to it.</p><p>Research on coping strategies in autism consistently identifies "engaging in special interests" as a primary mechanism for managing stress and emotional distress. This isn't escapism. The deep engagement, the ability to return to something familiar and absorbing, the sense of competence and flow, these provide real regulatory function.</p><p>Games have been a special interest for most of my life. When I turned to <em>God of War</em> and <em>Kingdom Come</em> in my grief, I wasn't taking a detour around emotional processing. I was working through the medium my brain knows best, the language it's most fluent in. The analysis, the pattern recognition, the ability to revisit and make meaning through something that genuinely captivates me, that's not a workaround. That's working in my native language.</p><h2 id="what-this-means-in-practice"><strong>What This Means in Practice</strong></h2><p>If you're autistic and you find that games help you process difficult emotions, whether that's grief, anxiety, relationship struggles, or identity questions, you're not doing therapy wrong. You're doing it in a way that fits your neurology.</p><p>Some practical implications:</p><p><em>Trust the process.</em> If a game is helping you feel something, understand something, or sit with something difficult, that's real therapeutic work. It doesn't need to look like what works for neurotypical people.</p><p><em>Choose intentionally.</em> Different games offer different things. I found <em>God of War</em> helpful for processing relational grief—learning to reach someone when the person who connected us is gone. <em>Kingdom Come: Deliverance</em> spoke to the solitary work of figuring out who I'm becoming without the people who shaped me. Know what you need, and let that guide your choices.</p><p><em>Name it to yourself.</em> When a game moment hits you, try to articulate what it's reflecting. "Kratos can't tell Atreus he loves him, and that's how I feel with my dad right now." "Henry is stumbling through becoming someone new, and that's where I am too." The translation back to your own experience is part of the work.</p><p><em>Don't rush.</em> Play at your own pace. Pause. Replay. Let things settle. The containment that games offer is a feature, not a limitation.</p><p><em>Let it be for you first.</em> Before games become content or analysis or something to share, let them be a private space for genuine processing. The integration happens in the playing, not just in the writing about it afterward.</p><h2 id="your-native-language"><strong>Your Native Language</strong></h2><p>My mother is gone. That fact sits at the center of my life now, reshaping everything around it. I'm learning to exist in a world where she isn't, and I'm learning to know my father without her as the bridge between us. Both of those are ongoing work, not tasks to complete, but ways of living I'm growing into.</p><p>In 2018, I played <em>God of War</em> and saw my father and myself reflected back. I understood something about us through that game. I never thought I'd return to it years later, living inside the story rather than observing it—my father and I alone now, trying to find our way to each other.</p><p>Games gave me language for that work when my internal channels were too noisy to read. They externalized what my interoception couldn't clarify. They named what my alexithymia left wordless. They offered patterns for a brain that processes through systematizing. They provided containment when the grief threatened to flood.</p><p>For a long time, I thought this way of processing was a substitute for "real" emotional work—a detour for a brain that couldn't do it the normal way. I don't believe that anymore. This <em>is</em> how emotional processing works for this kind of mind. Games aren't a translation away from my feelings; they're a translation <em>into</em> a language my brain can actually speak.</p><p>If games speak to you in ways other tools don't, trust that. You're not avoiding the work. You're not doing it wrong. You're doing it in your native language.</p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid gh-outer" data-nosnippet>
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png"
+                    alt="Grand Theft Auto VI: Therapist&#x27;s Companion Guide"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/grand-theft-auto-vi-therapists-companion-guide/">Grand Theft Auto VI: Therapist&#x27;s Companion Guide</a></h3>
+                    <p class="gh-card-excerpt is-body">How to use GTA VI&#39;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png"
+                    alt="Rockstar Accidentally Wrote a Therapy Homework Assignment"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/gta-vi-therapy-homework/">Rockstar Accidentally Wrote a Therapy Homework Assignment</a></h3>
+                    <p class="gh-card-excerpt is-body">GTA VI asks players to shower, breathe, and pick up groceries for someone they love. The community meltdown over it says a lot about how hard maintenance gets when nobody shows you the payoff.
+
+
+The Self-Own of the Year
+
+Grand Theft Auto VI came out on November 19. Within</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/1a1d14f947785-screenshotUrl.jpeg"
+                    alt="You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/you-cant-save-everyone/">You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions</a></h3>
+                    <p class="gh-card-excerpt is-body">The designer&#39;s trap
+
+Eight friends go up a mountain for a winter weekend. In Until Dawn, every one of them can make it to sunrise, and every one of them can die. Supermassive Games put the perfect night in the code and then made it nearly impossible to</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-12">12 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/mmi9v5kwlfi81.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/mmi9v5kwlfi81.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/mmi9v5kwlfi81.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/mmi9v5kwlfi81.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/mmi9v5kwlfi81.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/mmi9v5kwlfi81.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/mmi9v5kwlfi81.png"
+                    alt="What the Save File Knows: Reading Strength in the Games Clients Choose"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/what-the-save-file-knows/">What the Save File Knows: Reading Strength in the Games Clients Choose</a></h3>
+                    <p class="gh-card-excerpt is-body">Somewhere on your caseload there&#39;s a client who has died to the same boss four hundred times, with the same sword at the same fog gate, under a YOU DIED screen in letters the size of their hope. Every time, they picked the controller back up and walked</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-06">06 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+                <section class="gh-footer-signup">
+                    <h2 class="gh-footer-signup-header is-title">
+                        Subscribe to Game World Therapy
+                    </h2>
+                    <p class="gh-footer-signup-subhead is-body">
+                        Game World Therapy explores how video games can support mental health, grounding, and self-understanding. 
+                    </p>
+                    <form class="gh-form" data-members-form>
+    <input class="gh-form-input" id="footer-email" name="email" type="email" placeholder="jamie@example.com" required data-members-email>
+    <button class="gh-button" type="submit" aria-label="Subscribe">
+        <span><span>Subscribe</span> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg></span>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24">
+    <g stroke-linecap="round" stroke-width="2" fill="currentColor" stroke="none" stroke-linejoin="round" class="nc-icon-wrapper">
+        <g class="nc-loop-dots-4-24-icon-o">
+            <circle cx="4" cy="12" r="3"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <circle cx="20" cy="12" r="3"></circle>
+        </g>
+        <style data-cap="butt">
+            .nc-loop-dots-4-24-icon-o{--animation-duration:0.8s}
+            .nc-loop-dots-4-24-icon-o *{opacity:.4;transform:scale(.75);animation:nc-loop-dots-4-anim var(--animation-duration) infinite}
+            .nc-loop-dots-4-24-icon-o :nth-child(1){transform-origin:4px 12px;animation-delay:-.3s;animation-delay:calc(var(--animation-duration)/-2.666)}
+            .nc-loop-dots-4-24-icon-o :nth-child(2){transform-origin:12px 12px;animation-delay:-.15s;animation-delay:calc(var(--animation-duration)/-5.333)}
+            .nc-loop-dots-4-24-icon-o :nth-child(3){transform-origin:20px 12px}
+            @keyframes nc-loop-dots-4-anim{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+        </style>
+    </g>
+</svg>        <span>Email sent</span>
+    </button>
+    <p data-members-error></p>
+</form>
+                </section>
+
+        <div class="gh-social-links">
+        </div>
+
+        <div class="gh-footer-bar">
+            <span class="gh-footer-logo is-title">
+                    Game World Therapy
+            </span>
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-sign-up"><a href="#/portal/">Sign up</a></li>
+</ul>
+
+            </nav>
+            <div class="gh-footer-copyright">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=33sa4-qy5thAFPQH"></script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>What Clients Tell You When They Tell You About Games</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=33sa4-qy5thAFPQH">
+    
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn" crossorigin="anonymous">
+<style>
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic-ext.woff2?v=_MypGP6kAInaytxw) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic.woff2?v=rr8qtKTOaBDXPBrH) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek-ext.woff2?v=ouLHg8pvnCBIboHn) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek.woff2?v=Rt1M3KWMJq6HzGkn) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-vietnamese.woff2?v=jbAP9Gxnsizai-2G) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-latin-ext.woff2?v=oo6208y1NK4MlMqZ) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic-ext.woff2?v=D5IgOjWLRmJpIiXf) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic.woff2?v=1ZfaGXn6ARdpNAHf) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek-ext.woff2?v=JiW-NaIRnSZh5fhU) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek.woff2?v=nx7U-5wjzi7dQU5X) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-vietnamese.woff2?v=Q8jOtMvDhTB3Zz2Q) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-latin-ext.woff2?v=4_lKbEshd2Q1E79e) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic.woff2?v=fd2WWKV9fFgRtPaq) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+</style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+
+    <style>
+        :root {
+            --background-color: #55ced0
+        }
+
+        @media (scripting: none) {
+            :root {
+                --background-color: #fff;
+            }
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+
+        if (accentColor.length === 3) {
+            accentColor = accentColor[0] + accentColor[0] + accentColor[1] + accentColor[1] + accentColor[2] + accentColor[2];
+        }
+
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png" type="image/png">
+    <link rel="canonical" href="https://game-world-therapy.ghost.io/what-clients-tell-you-when-they-tell-you-about-games/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Game World Therapy">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="What Clients Tell You When They Tell You About Games">
+    <meta property="og:description" content="Some weeks a client comes in and says they barely did anything. Worked, came home, played a little, slept. The temptation, when caseload is heavy and the hour is short, is to redirect toward whatever you&#x27;ve flagged as clinically relevant: sleep, mood, the relationship, the medication change. Gaming becomes">
+    <meta property="og:url" content="https://game-world-therapy.ghost.io/what-clients-tell-you-when-they-tell-you-about-games/">
+    <meta property="og:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/05/IMG_3983.jpeg">
+    <meta property="article:published_time" content="2026-05-03T17:39:59.000Z">
+    <meta property="article:modified_time" content="2026-05-03T17:39:59.000Z">
+    <meta property="article:tag" content="Games as Therapy">
+    <meta property="article:tag" content="Counseling Skills">
+    <meta property="article:tag" content="Rapport Building">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What Clients Tell You When They Tell You About Games">
+    <meta name="twitter:description" content="Some weeks a client comes in and says they barely did anything. Worked, came home, played a little, slept. The temptation, when caseload is heavy and the hour is short, is to redirect toward whatever you&#x27;ve flagged as clinically relevant: sleep, mood, the relationship, the medication change. Gaming becomes">
+    <meta name="twitter:url" content="https://game-world-therapy.ghost.io/what-clients-tell-you-when-they-tell-you-about-games/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/05/IMG_3983.jpeg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Cort">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Games as Therapy, Counseling Skills, Rapport Building">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Game World Therapy",
+        "url": "https://game-world-therapy.ghost.io/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Cort",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/08/Profile--1-.png",
+            "width": 1200,
+            "height": 1203
+        },
+        "url": "https://game-world-therapy.ghost.io/author/cort/",
+        "sameAs": []
+    },
+    "headline": "What Clients Tell You When They Tell You About Games",
+    "url": "https://game-world-therapy.ghost.io/what-clients-tell-you-when-they-tell-you-about-games/",
+    "datePublished": "2026-05-03T17:39:59.000Z",
+    "dateModified": "2026-05-03T17:39:59.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/05/IMG_3983.jpeg",
+        "width": 1200,
+        "height": 675
+    },
+    "keywords": "Games as Therapy, Counseling Skills, Rapport Building",
+    "description": "Some weeks a client comes in and says they barely did anything. Worked, came home, played a little, slept. The temptation, when caseload is heavy and the hour is short, is to redirect toward whatever you've flagged as clinically relevant: sleep, mood, the relationship, the medication change. Gaming becomes filler. We move past it.\n\nThis is a mistake. When clients talk about what they chose to play, what they couldn't tolerate, who they got angry at, and what they refused to do, they're giving us",
+    "mainEntityOfPage": "https://game-world-therapy.ghost.io/what-clients-tell-you-when-they-tell-you-about-games/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.82">
+    <link rel="alternate" type="application/rss+xml" title="Game World Therapy" href="https://game-world-therapy.ghost.io/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://game-world-therapy.ghost.io/" data-key="a766da71d7e947c9f1de45944d" data-api="https://game-world-therapy.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="a766da71d7e947c9f1de45944d" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://game-world-therapy.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://game-world-therapy.ghost.io/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#ff19a0;}</style>
+    <link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=fira-sans:400,500,600"><style>:root {--gh-font-heading: Fira Sans;--gh-font-body: Fira Sans;}</style>
+
+</head>
+<body class="post-template tag-games-as-therapy tag-counseling-skills tag-rapport-building gh-font-heading-fira-sans gh-font-body-fira-sans has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-stacked gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://game-world-therapy.ghost.io">
+                    Game World Therapy
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-home"><a href="https://game-world-therapy.ghost.io/">Home</a></li>
+    <li class="nav-about"><a href="https://game-world-therapy.ghost.io/about/">About</a></li>
+    <li class="nav-games"><a href="https://game-world-therapy.ghost.io/game-series/">Games</a></li>
+    <li class="nav-game-guides-for-therapists"><a href="https://game-world-therapy.ghost.io/game-guides/">Game Guides for Therapists</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>                <div class="gh-navigation-members">
+                            <a href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                </div>
+        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-games-as-therapy tag-counseling-skills tag-rapport-building">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://game-world-therapy.ghost.io/tag/games-as-therapy/">Games as Therapy</a>
+            <h1 class="gh-article-title is-title">What Clients Tell You When They Tell You About Games</h1>
+
+                <div class="gh-meta-share">
+                    <div class="gh-article-meta">
+                        <div class="gh-article-author-image instapaper_ignore">
+                                    <a href="/author/cort/">
+                                        <img class="author-profile-image" src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/08/Profile--1-.png" alt="Cort">
+                                    </a>
+                        </div>
+                        <div class="gh-article-meta-wrapper">
+                            <h4 class="gh-article-author-name"><a href="/author/cort/">Cort</a></h4>
+                            <div class="gh-article-meta-content">
+                                <time class="gh-article-meta-date" datetime="2026-05-03">03 May 2026</time>
+                                    <span class="gh-article-meta-length"><span class="bull">—</span> 10 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#/share" class="gh-button gh-button-share">
+                        Share
+                    </a>
+                </div>
+
+                <figure class="gh-article-image">
+        <img
+            class="gh-feature-image"
+            fetchpriority="high"
+            srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/05/IMG_3983.jpeg 320w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/05/IMG_3983.jpeg 600w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/05/IMG_3983.jpeg 960w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/05/IMG_3983.jpeg 1200w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/05/IMG_3983.jpeg 2000w"
+            sizes="(max-width: 1200px) 100vw, 1120px"
+            src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/05/IMG_3983.jpeg"
+            alt="What Clients Tell You When They Tell You About Games"
+        >
+            <figcaption><span style="white-space:pre-wrap">Maff Effect</span></figcaption>
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body drop-cap">
+            <p>Some weeks a client comes in and says they barely did anything. Worked, came home, played a little, slept. The temptation, when caseload is heavy and the hour is short, is to redirect toward whatever you've flagged as clinically relevant: sleep, mood, the relationship, the medication change. Gaming becomes filler. We move past it.</p><p>This is a mistake. When clients talk about what they chose to play, what they couldn't tolerate, who they got angry at, and what they refused to do, they're giving us clinical data we'd struggle to elicit through direct questioning. The conversation looks like small talk. It isn't.</p><p>Part of what makes gaming talk easy to dismiss is that the medium itself feels unserious to clinicians who don't engage with it. Games sit in the same conceptual bin as social media or television, lumped together as recreation. But unlike passive media, games require the player to make continuous decisions inside a system, and those decisions surface preferences, tolerances, moral commitments, and regulatory strategies the client may not be able to articulate any other way. The game is a structured environment for self-disclosure that the client has been using for years before walking into your office.</p><p>Below are four registers of material I find consistently embedded in gaming talk, with examples drawn from the kind of session most of us have had many of:</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/b9d3471b-560f-4690-b079-92a3b6bc7718.png" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/05/b9d3471b-560f-4690-b079-92a3b6bc7718.png 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/05/b9d3471b-560f-4690-b079-92a3b6bc7718.png 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/05/b9d3471b-560f-4690-b079-92a3b6bc7718.png 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/05/b9d3471b-560f-4690-b079-92a3b6bc7718.png 2400w" sizes="(min-width: 720px) 720px"><figcaption><span style="white-space: pre-wrap;">Power Wash Simulator</span></figcaption></figure><h2 id="affect-regulation-watched-in-motion">Affect regulation, watched in motion</h2><p>A client says they picked one game over another because they "needed something different that night." Push gently and you'll often get a well-articulated regulation strategy: choosing slower-paced single-player when overwhelmed, avoiding competitive multiplayer when already activated, reaching for a punishing Souls-like when the felt sense they're after is <em>patient defiance</em> rather than ease. Some clients may compare the process to choosing music for a mood, and that comparison is worth taking seriously. They're describing intentional emotion regulation, often more sophisticated than what they'd produce if we asked them to list their coping skills.</p><p>That last move is the one I want clinicians to catch. Clients with limited interoceptive access or alexithymia can sometimes name feeling-states they're seeking when those states are bound to a specific game's affordances, even when they can't name the same states in answer to "how are you feeling right now." The game becomes a referent. The vocabulary works because it's anchored to something concrete: a specific set of mechanics, a specific pace, a specific kind of effort. <em>I needed to feel like I could keep going even though it was hard</em> is hard to produce in the abstract. It's much easier to produce after saying <em>I played four hours of [Souls-like] last night.</em></p><p>This matters disproportionately for autistic clients, ADHD clients, and clients with trauma histories that have disrupted interoceptive accuracy. Direct affect questions ask the client to do something their nervous system may not currently be set up to do. Game-mediated affect questions ask them to describe a system whose properties they know intimately and then notice which properties they were drawn to. The cognitive route is different and often more accessible.</p><p>The follow-up questions are simple and worth practicing:</p><ul><li>What about that game made it the right one for last night?</li><li>Was there a game you considered and put down? What didn't fit?</li><li>Is there a game you reach for when you need to come down? When you need to feel competent? When you need to disappear for a while?</li></ul><p>Each of those questions produces a different slice of the client's regulatory repertoire and over a few sessions you can map it.</p><p>This is assessment data and intervention data at once. You can map a client's regulatory repertoire by asking what they reach for when. You can also borrow their language back later: when we're working on capacity-building, you already know what <em>patient defiance</em> feels like to them, because they told you which game produces it. The vocabulary is theirs, not yours, which is part of why it sticks.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/IMG_1050.jpeg" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/05/IMG_1050.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/05/IMG_1050.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/05/IMG_1050.jpeg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/05/IMG_1050.jpeg 2400w" sizes="(min-width: 720px) 720px"><figcaption><span style="white-space: pre-wrap;">Spider-Man</span></figcaption></figure><h2 id="history-that-wouldnt-have-come-up-otherwise">History that wouldn't have come up otherwise</h2><p>A client mentions, in the middle of describing a game, that they used to play it constantly during a specific period. Maybe the early pandemic. Maybe a job loss. Maybe a stretch of taking care of a sick parent. The game functions as a time stamp for a window of time the client wouldn't have volunteered if you'd asked, "tell me about your stress history."</p><p>Often what comes with the time stamp is detail you wouldn't get otherwise. <em>I played Stardew Valley most nights after my divorce, usually with a drink, until I couldn't keep my eyes open.</em> That's a substance use pattern, a coping behavior, a description of social context, and an admission, all in one sentence, offered casually because the game made it easy to get there. If you'd asked about drinking history directly you may have gotten a tidier and less honest answer.</p><p>The mechanism is important. Direct history questions ask the client to perform self-disclosure as a deliberate act, with all the defenses that implies. Game-anchored history asks them to describe a thing they did, and the surrounding context comes along almost as a byproduct. The disclosure is incidental, which makes it less defended. Clients tell you things while describing their gaming habits that they would not tell me if you'd asked. This isn't a trick. It's an artifact of how the conversation is framed, and once you notice it you can use it.</p><p>A few specific patterns to watch for:</p><ul><li>A game associated with a single life period and not played since. Often the period was hard, and the game was a container.</li><li>A game played intensively at night, alone, often paired with other behaviors (drinking, eating, scrolling). Often a coping cluster worth mapping.</li><li>A return to a childhood game during adult stress. Often a regression worth treating with curiosity rather than alarm.</li><li>A game the client keeps trying to enjoy and can't. Often a marker of changed capacity, sometimes a marker of changed values.</li></ul><p>The lesson is to hear the game's timestamp. When did you start playing this. When did you stop. What else was happening then. The questions sound like gaming friend questions. They're history-taking.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/89362282-bf2a-45ef-9267-dc8dcfd01038.png" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/05/89362282-bf2a-45ef-9267-dc8dcfd01038.png 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/05/89362282-bf2a-45ef-9267-dc8dcfd01038.png 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/05/89362282-bf2a-45ef-9267-dc8dcfd01038.png 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2026/05/89362282-bf2a-45ef-9267-dc8dcfd01038.png 2400w" sizes="(min-width: 720px) 720px"><figcaption><span style="white-space: pre-wrap;">The Sims 4</span></figcaption></figure><h2 id="values-and-moral-self-concept">Values and moral self-concept</h2><p>What a client refuses to do in a game with no real-world consequences is value data. A client who tells you they cannot finish a "bad" playthrough (a playthrough of making immoral or unkind choices), or who feels guilty for stealing in a game where stealing has no in-world cost, is showing you a moral floor that operates even when stakes are zero. Worth knowing, especially when the same client is convinced they are a bad person, or when they're navigating a real-world decision and unsure of their own values.</p><p>A short list of moral data points I find embedded in gaming talk:</p><ul><li>What the client refuses to do even when the game permits it. Stealing, lying to NPCs, killing surrendered enemies, romancing characters they find manipulative.</li><li>Which characters the client protects, sometimes against the game's own incentive structure. Companion characters, animal companions, NPCs the player has decided to care about.</li><li>Where the client locates blame when something goes wrong inside a game. Themselves for poor planning, the game for unfair design, the character for poor choices. The pattern of attribution often matches the pattern they bring to their own life.</li><li>The kinds of stories that move them and the kinds that leave them cold. A client who is reliably moved by stories of estranged family reconciliation and unmoved by stories of romantic love is telling you something about what they're working on.</li></ul><p>So is who they get angry at. A client who talks at length about their fury at a fictional character, and who, when you slow it down, locates the heat of that anger in <em>betrayal by someone who was supposed to be trustworthy</em> rather than in any specific act of villainy, is handing you a relational template. The character is incidental. The template will show up in the transference, in their other relationships, in the way they describe their parents. You now have it named, in their language, before it walks into the room.</p><p>Months later, when the client comes in furious about a coworker or a sibling, you can reach for the template they gave you. <em>This sounds like the kind of betrayal you were describing with [character]. Is it the same feeling?</em> The framing lets you examine the pattern without putting the client on the defensive about whether their current anger is justified. We can hold the template up next to the situation and look at both. The client did most of the work months ago by getting angry at someone who couldn't be hurt by it.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/IMG_3633.jpeg" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/05/IMG_3633.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/05/IMG_3633.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/05/IMG_3633.jpeg 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/IMG_3633.jpeg 1920w" sizes="(min-width: 720px) 720px"><figcaption><span style="white-space: pre-wrap;">No Man's Sky</span></figcaption></figure><h2 id="patterns-the-client-already-half-names">Patterns the client already half-names</h2><p>The most useful gaming material is sometimes the part the client knows is a problem and can't quite shift. A client who describes scouring YouTube for game clips to catch missed dialogue, who watches lore videos before sequels even though they hate doing so, who can't bring themselves to skip narrative content, and who, in saying all this, uses the word <em>conflicted</em>, is giving you something you would have to work much harder to access through symptom inventory.</p><p>Other ego-dystonic patterns that show up routinely in gaming talk:</p><ul><li>Inability to leave a game unfinished even after stopping enjoying it.</li><li>Compulsive optimization of builds, loadouts, or character stats long past the point where it matters for the actual play experience.</li><li>Resetting an entire run because of a small mistake the client knows is recoverable.</li><li>Inability to play casually with friends because the client cannot tolerate playing badly in front of others.</li><li>Returning to the same game during the same kind of mood for years and feeling unsure whether that's a coping skill or a rut.</li></ul><p>Each of these maps onto patterns that show up in the rest of the client's life: perfectionism, sunk-cost commitment, intolerance of self-perceived inadequacy, narrow regulatory range. The client often sees the gaming version clearly and the life version not at all. </p><p>Ego-dystonic patterns are often easier for clients to discuss in the third register of "this thing I do in games" before they're ready to discuss them as features of how they move through life. The bridge from there to the rest of their life is short, and I usually let the client build it. My job is to notice the pattern and hold the thread until they're ready to make the connection. Sometimes the bridge looks like a question: <em>Does this show up anywhere else?</em> Sometimes the client finds it on their own, mid-sentence, and arrives at their job or their marriage without my needing to say anything. Either is fine. The pattern is the point.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/IMG_6160.jpeg" class="kg-image" alt="" loading="lazy" width="1280" height="720" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/05/IMG_6160.jpeg 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/05/IMG_6160.jpeg 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/IMG_6160.jpeg 1280w" sizes="(min-width: 720px) 720px"><figcaption><span style="white-space: pre-wrap;">Animal Crossing New Horizons</span></figcaption></figure><h2 id="the-cost-of-moving-past-it">The cost of moving past it</h2><p>When clinicians treat gaming talk as filler, as content to be tolerated until the client gets to the real material, we lose three things at once.</p><p>We lose assessment data we'd have to work hard to elicit any other way. We lose rapport, because the client has just shown us something they care about and we declined to engage with it. We lose a vocabulary the client has already built, in their own language, for talking about emotional and relational material that direct questioning often flattens.</p><p>The rapport piece deserves its own attention. Many of our clients, particularly younger clients, neurodivergent clients, and clients whose primary social worlds have been online for years, have had the experience of professionals dismissing gaming as childish, addictive, or evidence of avoidance. When we redirect, we're often replicating that dismissal. The client may not say so, but they feel it. The next time they have material that lives in gaming territory, they'll route around it, which means we won't get it at all.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/IMG_0372.png" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/05/IMG_0372.png 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2026/05/IMG_0372.png 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2026/05/IMG_0372.png 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/05/IMG_0372.png 2208w" sizes="(min-width: 720px) 720px"><figcaption><span style="white-space: pre-wrap;">Horizon Zero Dawn</span></figcaption></figure><h2 id="engaging-without-playing">Engaging without playing</h2><p>The most common objection I hear from clinicians is that they don't play games and don't know how to ask useful questions about them. This is solvable, and the bar is lower than people assume.</p><p>You don't need to know what a Souls-like is, or who Dutch van der Linde is, or how Stardew Valley plays. You need to be able to ask the client to teach you, briefly, what kind of game it is and what they do in it, and then listen for the four registers above. The client almost always enjoys explaining. Many of our clients have been told their interests are too niche or silly or childish to share, and being asked sincere questions about something they care about is itself therapeutic. Not because we're using rapport-building as a technique, but because we are doing what good clinicians do: paying attention to what the client cares about because the client cares about it.</p><p>A few practical moves:</p><ul><li>When the client mentions a game, ask one genuine question about it before moving on. <em>What kind of game is it? What do you do in it?</em> The answer is usually short, and it tells you whether to slow down or keep going.</li><li>If the client describes how they're playing or what they're choosing, treat it as content. Ask why that game, why now, why this way.</li><li>If you don't recognize a reference, say so and ask. Faking recognition signals that you're performing engagement rather than offering it. Clients clock the difference.</li><li>If you find yourself bored, get curious about your boredom. It's often signal, not noise. Sometimes the client is using gaming talk defensively to fill time, which is itself worth noting and bringing into the room.</li></ul><p>If the discomfort is unfamiliarity with the medium, that's solvable. Listening well doesn't require playing the games. It requires hearing them as the client's tools for self-narration, the same way we'd hear a client describe a song they keep returning to or a film they can't stop thinking about. The game doesn't have to mean anything to us. It already means something to them. That's the only requirement.</p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid gh-outer" data-nosnippet>
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png"
+                    alt="Grand Theft Auto VI: Therapist&#x27;s Companion Guide"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/grand-theft-auto-vi-therapists-companion-guide/">Grand Theft Auto VI: Therapist&#x27;s Companion Guide</a></h3>
+                    <p class="gh-card-excerpt is-body">How to use GTA VI&#39;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png"
+                    alt="Rockstar Accidentally Wrote a Therapy Homework Assignment"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/gta-vi-therapy-homework/">Rockstar Accidentally Wrote a Therapy Homework Assignment</a></h3>
+                    <p class="gh-card-excerpt is-body">GTA VI asks players to shower, breathe, and pick up groceries for someone they love. The community meltdown over it says a lot about how hard maintenance gets when nobody shows you the payoff.
+
+
+The Self-Own of the Year
+
+Grand Theft Auto VI came out on November 19. Within</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/1a1d14f947785-screenshotUrl.jpeg"
+                    alt="You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/you-cant-save-everyone/">You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions</a></h3>
+                    <p class="gh-card-excerpt is-body">The designer&#39;s trap
+
+Eight friends go up a mountain for a winter weekend. In Until Dawn, every one of them can make it to sunrise, and every one of them can die. Supermassive Games put the perfect night in the code and then made it nearly impossible to</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-12">12 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/mmi9v5kwlfi81.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/mmi9v5kwlfi81.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/mmi9v5kwlfi81.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/mmi9v5kwlfi81.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/mmi9v5kwlfi81.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/mmi9v5kwlfi81.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/mmi9v5kwlfi81.png"
+                    alt="What the Save File Knows: Reading Strength in the Games Clients Choose"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/what-the-save-file-knows/">What the Save File Knows: Reading Strength in the Games Clients Choose</a></h3>
+                    <p class="gh-card-excerpt is-body">Somewhere on your caseload there&#39;s a client who has died to the same boss four hundred times, with the same sword at the same fog gate, under a YOU DIED screen in letters the size of their hope. Every time, they picked the controller back up and walked</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-06">06 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+                <section class="gh-footer-signup">
+                    <h2 class="gh-footer-signup-header is-title">
+                        Subscribe to Game World Therapy
+                    </h2>
+                    <p class="gh-footer-signup-subhead is-body">
+                        Game World Therapy explores how video games can support mental health, grounding, and self-understanding. 
+                    </p>
+                    <form class="gh-form" data-members-form>
+    <input class="gh-form-input" id="footer-email" name="email" type="email" placeholder="jamie@example.com" required data-members-email>
+    <button class="gh-button" type="submit" aria-label="Subscribe">
+        <span><span>Subscribe</span> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg></span>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24">
+    <g stroke-linecap="round" stroke-width="2" fill="currentColor" stroke="none" stroke-linejoin="round" class="nc-icon-wrapper">
+        <g class="nc-loop-dots-4-24-icon-o">
+            <circle cx="4" cy="12" r="3"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <circle cx="20" cy="12" r="3"></circle>
+        </g>
+        <style data-cap="butt">
+            .nc-loop-dots-4-24-icon-o{--animation-duration:0.8s}
+            .nc-loop-dots-4-24-icon-o *{opacity:.4;transform:scale(.75);animation:nc-loop-dots-4-anim var(--animation-duration) infinite}
+            .nc-loop-dots-4-24-icon-o :nth-child(1){transform-origin:4px 12px;animation-delay:-.3s;animation-delay:calc(var(--animation-duration)/-2.666)}
+            .nc-loop-dots-4-24-icon-o :nth-child(2){transform-origin:12px 12px;animation-delay:-.15s;animation-delay:calc(var(--animation-duration)/-5.333)}
+            .nc-loop-dots-4-24-icon-o :nth-child(3){transform-origin:20px 12px}
+            @keyframes nc-loop-dots-4-anim{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+        </style>
+    </g>
+</svg>        <span>Email sent</span>
+    </button>
+    <p data-members-error></p>
+</form>
+                </section>
+
+        <div class="gh-social-links">
+        </div>
+
+        <div class="gh-footer-bar">
+            <span class="gh-footer-logo is-title">
+                    Game World Therapy
+            </span>
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-sign-up"><a href="#/portal/">Sign up</a></li>
+</ul>
+
+            </nav>
+            <div class="gh-footer-copyright">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=33sa4-qy5thAFPQH"></script>
+
+
+
+</body>
+</html>

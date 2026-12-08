@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>When the Scout is Watching — Using College Football 26 to Practice Imperfection</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=33sa4-qy5thAFPQH">
+    
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn" crossorigin="anonymous">
+<style>
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic-ext.woff2?v=_MypGP6kAInaytxw) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic.woff2?v=rr8qtKTOaBDXPBrH) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek-ext.woff2?v=ouLHg8pvnCBIboHn) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek.woff2?v=Rt1M3KWMJq6HzGkn) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-vietnamese.woff2?v=jbAP9Gxnsizai-2G) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-latin-ext.woff2?v=oo6208y1NK4MlMqZ) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic-ext.woff2?v=D5IgOjWLRmJpIiXf) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic.woff2?v=1ZfaGXn6ARdpNAHf) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek-ext.woff2?v=JiW-NaIRnSZh5fhU) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek.woff2?v=nx7U-5wjzi7dQU5X) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-vietnamese.woff2?v=Q8jOtMvDhTB3Zz2Q) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-latin-ext.woff2?v=4_lKbEshd2Q1E79e) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic.woff2?v=fd2WWKV9fFgRtPaq) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+</style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+
+    <style>
+        :root {
+            --background-color: #55ced0
+        }
+
+        @media (scripting: none) {
+            :root {
+                --background-color: #fff;
+            }
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+
+        if (accentColor.length === 3) {
+            accentColor = accentColor[0] + accentColor[0] + accentColor[1] + accentColor[1] + accentColor[2] + accentColor[2];
+        }
+
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png" type="image/png">
+    <link rel="canonical" href="https://game-world-therapy.ghost.io/when-the-scout-is-watching-using-college-football-26-to-practice-imperfection/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Game World Therapy">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="When the Scout is Watching — Using College Football 26 to Practice Imperfection">
+    <meta property="og:description" content="How a video game recruiting visit activated real perfectionism—and became an unexpected lesson in sitting with discomfort.
+
+I know my pattern with perfectionism.
+
+Something appears—an opportunity, a challenge, a situation where I could fail—and my brain immediately jumps to the worst possible outcome. I might fail, and">
+    <meta property="og:url" content="https://game-world-therapy.ghost.io/when-the-scout-is-watching-using-college-football-26-to-practice-imperfection/">
+    <meta property="og:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png">
+    <meta property="article:published_time" content="2025-12-27T15:14:45.000Z">
+    <meta property="article:modified_time" content="2025-12-28T13:37:02.000Z">
+    <meta property="article:tag" content="Football">
+    <meta property="article:tag" content="EA Sports College Football 26">
+    <meta property="article:tag" content="Perfectionism">
+    <meta property="article:tag" content="Window of Tolerance">
+    <meta property="article:tag" content="Games as Therapy">
+    <meta property="article:tag" content="Fear of Rejection">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="When the Scout is Watching — Using College Football 26 to Practice Imperfection">
+    <meta name="twitter:description" content="How a video game recruiting visit activated real perfectionism—and became an unexpected lesson in sitting with discomfort.
+
+I know my pattern with perfectionism.
+
+Something appears—an opportunity, a challenge, a situation where I could fail—and my brain immediately jumps to the worst possible outcome. I might fail, and">
+    <meta name="twitter:url" content="https://game-world-therapy.ghost.io/when-the-scout-is-watching-using-college-football-26-to-practice-imperfection/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Cort">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Football, EA Sports College Football 26, Perfectionism, Window of Tolerance, Games as Therapy, Fear of Rejection">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Game World Therapy",
+        "url": "https://game-world-therapy.ghost.io/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Cort",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/08/Profile--1-.png",
+            "width": 1200,
+            "height": 1203
+        },
+        "url": "https://game-world-therapy.ghost.io/author/cort/",
+        "sameAs": []
+    },
+    "headline": "When the Scout is Watching — Using College Football 26 to Practice Imperfection",
+    "url": "https://game-world-therapy.ghost.io/when-the-scout-is-watching-using-college-football-26-to-practice-imperfection/",
+    "datePublished": "2025-12-27T15:14:45.000Z",
+    "dateModified": "2025-12-28T13:37:02.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png",
+        "width": 1200,
+        "height": 675
+    },
+    "keywords": "Football, EA Sports College Football 26, Perfectionism, Window of Tolerance, Games as Therapy, Fear of Rejection",
+    "description": "How a video game recruiting visit activated real perfectionism—and became an unexpected lesson in sitting with discomfort.\n\nI know my pattern with perfectionism.\n\nSomething appears—an opportunity, a challenge, a situation where I could fail—and my brain immediately jumps to the worst possible outcome. I might fail, and that failure will be catastrophic and permanent. The panic rises. And then, almost protectively, my mind offers a solution: Just don't do it. If you don't try, you can't fail. The",
+    "mainEntityOfPage": "https://game-world-therapy.ghost.io/when-the-scout-is-watching-using-college-football-26-to-practice-imperfection/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.82">
+    <link rel="alternate" type="application/rss+xml" title="Game World Therapy" href="https://game-world-therapy.ghost.io/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://game-world-therapy.ghost.io/" data-key="a766da71d7e947c9f1de45944d" data-api="https://game-world-therapy.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="a766da71d7e947c9f1de45944d" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://game-world-therapy.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://game-world-therapy.ghost.io/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#ff19a0;}</style>
+    <link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=fira-sans:400,500,600"><style>:root {--gh-font-heading: Fira Sans;--gh-font-body: Fira Sans;}</style>
+
+</head>
+<body class="post-template tag-football tag-ea-sports-college-football-26 tag-perfectionism tag-window-of-tolerance tag-games-as-therapy tag-fear-of-rejection gh-font-heading-fira-sans gh-font-body-fira-sans has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-stacked gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://game-world-therapy.ghost.io">
+                    Game World Therapy
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-home"><a href="https://game-world-therapy.ghost.io/">Home</a></li>
+    <li class="nav-about"><a href="https://game-world-therapy.ghost.io/about/">About</a></li>
+    <li class="nav-games"><a href="https://game-world-therapy.ghost.io/game-series/">Games</a></li>
+    <li class="nav-game-guides-for-therapists"><a href="https://game-world-therapy.ghost.io/game-guides/">Game Guides for Therapists</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>                <div class="gh-navigation-members">
+                            <a href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                </div>
+        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-football tag-ea-sports-college-football-26 tag-perfectionism tag-window-of-tolerance tag-games-as-therapy tag-fear-of-rejection">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://game-world-therapy.ghost.io/tag/football/">Football</a>
+            <h1 class="gh-article-title is-title">When the Scout is Watching — Using College Football 26 to Practice Imperfection</h1>
+
+                <div class="gh-meta-share">
+                    <div class="gh-article-meta">
+                        <div class="gh-article-author-image instapaper_ignore">
+                                    <a href="/author/cort/">
+                                        <img class="author-profile-image" src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/08/Profile--1-.png" alt="Cort">
+                                    </a>
+                        </div>
+                        <div class="gh-article-meta-wrapper">
+                            <h4 class="gh-article-author-name"><a href="/author/cort/">Cort</a></h4>
+                            <div class="gh-article-meta-content">
+                                <time class="gh-article-meta-date" datetime="2025-12-27">27 Dec 2025</time>
+                                    <span class="gh-article-meta-length"><span class="bull">—</span> 8 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#/share" class="gh-button gh-button-share">
+                        Share
+                    </a>
+                </div>
+
+                <figure class="gh-article-image">
+        <img
+            class="gh-feature-image"
+            fetchpriority="high"
+            srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png 320w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png 600w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png 960w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png 1200w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png 2000w"
+            sizes="(max-width: 1200px) 100vw, 1120px"
+            src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/12/10f839c7-31ad-4771-a014-b311f46dbdf8.png"
+            alt="When the Scout is Watching — Using College Football 26 to Practice Imperfection"
+        >
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body drop-cap">
+            <p><em>How a video game recruiting visit activated real perfectionism—and became an unexpected lesson in sitting with discomfort.</em></p><hr><p>I know my pattern with perfectionism.</p><p>Something appears—an opportunity, a challenge, a situation where I could fail—and my brain immediately jumps to the worst possible outcome. I might fail, and that failure will be catastrophic and permanent. The panic rises. And then, almost protectively, my mind offers a solution: <em>Just don't do it. If you don't try, you can't fail. The potential cost is too great.</em></p><p>It's a pattern rooted in something much deeper than fear of failure. Somewhere along the way, I learned that perfection was the price of admission—that being flawless was how I might finally earn the love I'd been striving for my whole life. And the inverse carved itself just as deep: if I fail at this thing, even one thing, then <em>they were right all along</em>. I'm not worthy. I never was.</p><p>This is the engine running beneath what might look, from the outside, like simple procrastination or avoidance. It's not laziness. It's a desperate, exhausting calculation: <em>Is the possibility of success worth the risk of confirming my deepest fear about myself?</em></p><p>Most of the time, the answer comes back <em>no</em>. So I don't do the thing.</p><p>I share this because of what happened when I sat down to play EA's College Football 26.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/be3b2a6d-992b-4cde-b0fb-3e54d51edc6e.png" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/be3b2a6d-992b-4cde-b0fb-3e54d51edc6e.png 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/be3b2a6d-992b-4cde-b0fb-3e54d51edc6e.png 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/be3b2a6d-992b-4cde-b0fb-3e54d51edc6e.png 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2025/12/be3b2a6d-992b-4cde-b0fb-3e54d51edc6e.png 2400w" sizes="(min-width: 720px) 720px"></figure><p>During the "High School Experience" career mode, you're working to earn scholarship offers from your top ten schools. The mode puts you in the helmet of a high school athlete trying to prove yourself—grinding through games, building stats, hoping the right programs notice. I'd ranked the University of Michigan first. My dream program, even in a fictional career. Then the game notified me: <em>Michigan is sending a scout to your next game. They'll be watching.</em></p><p>And there it was. The pattern.</p><p>My chest tightened. My grip on the controller shifted. The thoughts came fast and familiar: <em>If I throw an interception, that's it. They'll pull the offer. I'll have ruined everything. My whole game experience will change. I'll have to go to a terrible school and then when I play Madden, that experience will be impacted too. Now there's too much pressure.</em></p><p>I felt the urge I always feel: <em>Just don't do it. Turn off the game. You don't have to play this mode. You don't have to risk failing at this.</em></p><p>But here's the thing about a video game: it's a playground. A "what if" space. The stakes felt real—my nervous system was certainly convinced—but the consequences weren't. Not really. No actual scholarship hung in the balance. No real future would be derailed by a virtual interception. I had a chance to face the pattern and ask: <em>What if I don't avoid it this time? What if I play through the panic and see what actually happens?</em></p><p>So I did.</p><p>This is exactly why I believe games are underutilized in therapeutic work. Not because they're escapism, but because they're the opposite—they're mirrors. And sometimes, they're practice arenas for the very patterns we're too afraid to confront in real life.</p><h3 id="the-scout-in-the-stands-externalizing-the-inner-critic"><strong>The Scout in the Stands: Externalizing the Inner Critic</strong></h3><p>What College Football 26 did, without intending to, was externalize something most of us carry invisibly: the sense that we're being evaluated, and that anything less than perfection means failure.</p><p>In cognitive-behavioral terms, this is <em>catastrophic thinking</em>—jumping to the worst possible outcome and treating it as inevitable. The cognitive distortion doesn't just predict failure; it treats failure as both certain and unsurvivable. It often rides alongside <em>all-or-nothing thinking</em>, where performance exists only as "perfect" or "disaster," with no middle ground. A single interception wouldn't just be a mistake; it would be <em>the</em> mistake—the one that defines everything.</p><p>Aaron Beck's cognitive model suggests that these automatic thoughts often operate below conscious awareness, shaping our emotional responses before we've had a chance to evaluate them. We don't <em>decide</em> to catastrophize; the thought arrives fully formed, presenting itself as fact rather than interpretation.</p><p>The game literalized my internal critic by putting an actual evaluator in the stands. Suddenly, the cognitive distortion wasn't just a thought pattern—it was a character with a clipboard. The scout became a visible stand-in for every internal voice that has ever whispered <em>they're watching, don't mess this up, you only get one chance.</em></p><p>For anyone who's experienced performance anxiety, perfectionism, or the chronic sense of being watched and judged, this moment might feel familiar. The game didn't create these patterns; it revealed them. And there's something uniquely valuable about seeing our internal experiences reflected in external, concrete form. It creates distance—just enough to notice what's happening rather than being completely fused with it.</p><h3 id="playing-through-distress-tolerance-in-action"><strong>Playing Through: Distress Tolerance in Action</strong></h3><p>Here's what games offer that pure imagination or talk therapy sometimes can't: <em>you have to keep going.</em></p><p>I couldn't pause indefinitely to process my feelings. I couldn't reframe my thoughts for twenty minutes before acting. I couldn't journal about my anxiety or call a friend to talk it through. The play clock was running. The defense was shifting. I had to throw the ball while my nervous system was activated and my brain was screaming about consequences.</p><p>This maps onto a core principle in Dialectical Behavior Therapy's distress tolerance skills: sometimes the goal isn't to eliminate discomfort, but to <em>act effectively while experiencing it</em>. Marsha Linehan developed these skills for individuals who experience emotions so intensely that they can become overwhelming, but the underlying principle applies broadly. Life regularly asks us to function before we feel ready—to make decisions while uncertain, to perform while anxious, to move forward while afraid.</p><p>The DBT framework distinguishes between <em>changing</em> painful emotions and <em>tolerating</em> them when change isn't immediately possible. The acronym TIPP (Temperature, Intense exercise, Paced breathing, Paired muscle relaxation) addresses acute physiological distress, but the broader skill set—what Linehan calls "radical acceptance" and "willingness"—involves acknowledging reality as it is and choosing to participate in life anyway.</p><p>College Football 26 forced me into that practice without giving me time to intellectualize it. Each snap was a small act of willingness: <em>I don't know if this will go well, and I'm doing it anyway.</em> Each completed pass was evidence that I could function under pressure. Each decision made while anxious was a repetition, building the experiential knowledge that discomfort doesn't have to mean paralysis.</p><p>The game created what I'd call "structured imperfection practice." I couldn't wait until I felt confident. I had to act while uncertain—and discover that action was still possible.</p><h3 id="exposure-to-good-enough"><strong>Exposure to "Good Enough"</strong></h3><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/ade86f9c-c51d-4afa-8d13-f0a4f0be630a.png" class="kg-image" alt="" loading="lazy" width="2000" height="1125" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/ade86f9c-c51d-4afa-8d13-f0a4f0be630a.png 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/ade86f9c-c51d-4afa-8d13-f0a4f0be630a.png 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/ade86f9c-c51d-4afa-8d13-f0a4f0be630a.png 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2400/2025/12/ade86f9c-c51d-4afa-8d13-f0a4f0be630a.png 2400w" sizes="(min-width: 720px) 720px"></figure><p>Perhaps the most valuable element was what happened after.</p><p>Michigan made the offer. Full athletic scholarship. Verbal commitment accepted. Despite my imperfect game, despite being sacked once, the outcome I catastrophized never materialized.</p><p>This is the engine of exposure therapy: approaching feared situations and collecting evidence that disconfirms our worst predictions . The theory behind exposure isn't simply habituation—getting used to something through repeated contact—but <em>inhibitory learning</em>. Each exposure creates new associations that compete with the old fear-based learning. We don't erase the original fear; we build new learning that says <em>this situation can also mean safety</em>.</p><p>Each exposure is a data point. Over time, the nervous system learns that the feared outcome either doesn't happen or, more importantly, is survivable if it does. The goal isn't to guarantee success; it's to build tolerance for uncertainty and confidence in our ability to cope with whatever happens.</p><p>Games offer a unique exposure environment because the stakes are real enough to activate our patterns but consequence-limited enough to make experimentation safe. I couldn't actually lose a college scholarship. My actual future wasn't riding on a virtual quarterback's arm. But my brain didn't fully know that in the moment—the emotional and physiological response was genuine, which meant the corrective experience still landed.</p><p>This is what makes games potentially powerful for anxiety work: they exist in a middle space between pure imagination (which often doesn't activate the nervous system enough to create change) and real-world exposure (which can often feel too risky to attempt). The virtual scout in the stands created real anxiety. The successful outcome created real relief. And the learning—<em>I can perform imperfectly and still be enough</em>—has the potential to generalize beyond the game.</p><h3 id="the-meta-moment-knowing-and-feeling"><strong>The Meta-Moment: Knowing and Feeling</strong></h3><p>There's a strange experience that happens in moments like this—a split consciousness where part of you knows the truth while another part responds as if the threat is real.</p><p>I <em>knew</em> it was a game. I <em>knew</em> I could restart the career mode if everything went wrong. I <em>knew</em> that no actual university was evaluating my worth as a person based on my controller skills. And yet my palms were sweating anyway.</p><p>This gap between knowing and feeling is something many people experience with anxiety. The logical brain can recite all the reasons a fear is irrational or disproportionate, while the emotional brain and body continue responding to perceived threat. This isn't a failure of intelligence or insight—it's how our nervous systems are wired. The amygdala, which processes threat, operates faster than the prefrontal cortex's rational evaluation. We feel before we think.</p><p>Games make this split visible. They give us a container where we can observe ourselves having irrational responses to fictional stakes—and that observation itself can be therapeutic. It's harder to shame yourself for "overreacting" to real-life situations when you've watched yourself have the same response to a video game. The pattern becomes recognizable as a <em>pattern</em>, something the brain does, rather than evidence of personal failing.</p><h3 id="the-utility-of-the-virtual-arena"><strong>The Utility of the Virtual Arena</strong></h3><p>What strikes me about this experience isn't that a football game taught me something about myself. It's that the game created conditions I couldn't have manufactured alone:</p><ul><li><strong>An external representation of internal judgment.</strong> The scout made visible what usually stays invisible—the felt sense of being watched and evaluated. When we can see the critic, we can start to examine it.</li><li><strong>Forced action under emotional activation.</strong> Unlike journaling or meditation, the game demanded performance while my nervous system was activated. This is closer to how real life works—we rarely get to wait until we're calm to act.</li><li><strong>Immediate, concrete feedback on catastrophic predictions.</strong> I predicted disaster. Disaster didn't happen. The game gave me that corrective data point within minutes, not months.</li><li><strong>A bounded space for experimentation.</strong> The consequences were real enough to matter emotionally but limited enough that failure wouldn't be devastating. This is the sweet spot for learning.</li><li><strong>Repeatable practice.</strong> Unlike many real-life high-stakes situations, I can run this scenario again. Different games, different scouts, different pressure moments—each one an opportunity to practice tolerating uncertainty and acting anyway.</li></ul><p><strong>This isn't a replacement for therapy. It's not a substitute for professional support when anxiety becomes impairing or perfectionism turns self-destructive.</strong> But for those of us prone to perfectionism, avoidance, or anxiety-driven paralysis, games can serve as practice fields—places to experiment with imperfection and discover we survive it.</p><h3 id="an-invitation-to-notice"><strong>An Invitation to Notice</strong></h3><p>If you play games—any games—I'd offer this invitation: pay attention to the moments that activate you disproportionately to the actual stakes.</p><p>Notice when you restart a level because "good enough" felt intolerable. Notice when you avoid a challenge because the possibility of failure feels worse than the certainty of not trying. Notice when your body responds to fictional consequences as if they were real.</p><p>These moments aren't evidence that you're taking games too seriously. They're data about how your nervous system responds to pressure, judgment, and uncertainty. They're invitations to practice something different—to play imperfectly, to tolerate discomfort, to discover that you're still standing after the thing you feared.</p><p>The scout was watching. I wasn't perfect. And Michigan still wanted me.</p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid gh-outer" data-nosnippet>
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png"
+                    alt="Grand Theft Auto VI: Therapist&#x27;s Companion Guide"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/grand-theft-auto-vi-therapists-companion-guide/">Grand Theft Auto VI: Therapist&#x27;s Companion Guide</a></h3>
+                    <p class="gh-card-excerpt is-body">How to use GTA VI&#39;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png"
+                    alt="Rockstar Accidentally Wrote a Therapy Homework Assignment"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/gta-vi-therapy-homework/">Rockstar Accidentally Wrote a Therapy Homework Assignment</a></h3>
+                    <p class="gh-card-excerpt is-body">GTA VI asks players to shower, breathe, and pick up groceries for someone they love. The community meltdown over it says a lot about how hard maintenance gets when nobody shows you the payoff.
+
+
+The Self-Own of the Year
+
+Grand Theft Auto VI came out on November 19. Within</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/1a1d14f947785-screenshotUrl.jpeg"
+                    alt="You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/you-cant-save-everyone/">You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions</a></h3>
+                    <p class="gh-card-excerpt is-body">The designer&#39;s trap
+
+Eight friends go up a mountain for a winter weekend. In Until Dawn, every one of them can make it to sunrise, and every one of them can die. Supermassive Games put the perfect night in the code and then made it nearly impossible to</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-12">12 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/mmi9v5kwlfi81.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/mmi9v5kwlfi81.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/mmi9v5kwlfi81.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/mmi9v5kwlfi81.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/mmi9v5kwlfi81.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/mmi9v5kwlfi81.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/mmi9v5kwlfi81.png"
+                    alt="What the Save File Knows: Reading Strength in the Games Clients Choose"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/what-the-save-file-knows/">What the Save File Knows: Reading Strength in the Games Clients Choose</a></h3>
+                    <p class="gh-card-excerpt is-body">Somewhere on your caseload there&#39;s a client who has died to the same boss four hundred times, with the same sword at the same fog gate, under a YOU DIED screen in letters the size of their hope. Every time, they picked the controller back up and walked</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-06">06 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+                <section class="gh-footer-signup">
+                    <h2 class="gh-footer-signup-header is-title">
+                        Subscribe to Game World Therapy
+                    </h2>
+                    <p class="gh-footer-signup-subhead is-body">
+                        Game World Therapy explores how video games can support mental health, grounding, and self-understanding. 
+                    </p>
+                    <form class="gh-form" data-members-form>
+    <input class="gh-form-input" id="footer-email" name="email" type="email" placeholder="jamie@example.com" required data-members-email>
+    <button class="gh-button" type="submit" aria-label="Subscribe">
+        <span><span>Subscribe</span> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg></span>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24">
+    <g stroke-linecap="round" stroke-width="2" fill="currentColor" stroke="none" stroke-linejoin="round" class="nc-icon-wrapper">
+        <g class="nc-loop-dots-4-24-icon-o">
+            <circle cx="4" cy="12" r="3"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <circle cx="20" cy="12" r="3"></circle>
+        </g>
+        <style data-cap="butt">
+            .nc-loop-dots-4-24-icon-o{--animation-duration:0.8s}
+            .nc-loop-dots-4-24-icon-o *{opacity:.4;transform:scale(.75);animation:nc-loop-dots-4-anim var(--animation-duration) infinite}
+            .nc-loop-dots-4-24-icon-o :nth-child(1){transform-origin:4px 12px;animation-delay:-.3s;animation-delay:calc(var(--animation-duration)/-2.666)}
+            .nc-loop-dots-4-24-icon-o :nth-child(2){transform-origin:12px 12px;animation-delay:-.15s;animation-delay:calc(var(--animation-duration)/-5.333)}
+            .nc-loop-dots-4-24-icon-o :nth-child(3){transform-origin:20px 12px}
+            @keyframes nc-loop-dots-4-anim{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+        </style>
+    </g>
+</svg>        <span>Email sent</span>
+    </button>
+    <p data-members-error></p>
+</form>
+                </section>
+
+        <div class="gh-social-links">
+        </div>
+
+        <div class="gh-footer-bar">
+            <span class="gh-footer-logo is-title">
+                    Game World Therapy
+            </span>
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-sign-up"><a href="#/portal/">Sign up</a></li>
+</ul>
+
+            </nav>
+            <div class="gh-footer-copyright">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=33sa4-qy5thAFPQH"></script>
+
+
+
+</body>
+</html>

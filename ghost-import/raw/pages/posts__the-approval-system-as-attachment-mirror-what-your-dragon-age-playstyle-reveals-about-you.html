@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>The Approval System as Attachment Mirror: What Your Dragon Age Playstyle Reveals About You</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=33sa4-qy5thAFPQH">
+    
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn" crossorigin="anonymous">
+<style>
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic-ext.woff2?v=_MypGP6kAInaytxw) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic.woff2?v=rr8qtKTOaBDXPBrH) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek-ext.woff2?v=ouLHg8pvnCBIboHn) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek.woff2?v=Rt1M3KWMJq6HzGkn) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-vietnamese.woff2?v=jbAP9Gxnsizai-2G) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-latin-ext.woff2?v=oo6208y1NK4MlMqZ) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic-ext.woff2?v=D5IgOjWLRmJpIiXf) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic.woff2?v=1ZfaGXn6ARdpNAHf) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek-ext.woff2?v=JiW-NaIRnSZh5fhU) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek.woff2?v=nx7U-5wjzi7dQU5X) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-vietnamese.woff2?v=Q8jOtMvDhTB3Zz2Q) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-latin-ext.woff2?v=4_lKbEshd2Q1E79e) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic.woff2?v=fd2WWKV9fFgRtPaq) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+</style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+
+    <style>
+        :root {
+            --background-color: #55ced0
+        }
+
+        @media (scripting: none) {
+            :root {
+                --background-color: #fff;
+            }
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+
+        if (accentColor.length === 3) {
+            accentColor = accentColor[0] + accentColor[0] + accentColor[1] + accentColor[1] + accentColor[2] + accentColor[2];
+        }
+
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png" type="image/png">
+    <link rel="canonical" href="https://game-world-therapy.ghost.io/the-approval-system-as-attachment-mirror-what-your-dragon-age-playstyle-reveals-about-you/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Game World Therapy">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="The Approval System as Attachment Mirror: What Your Dragon Age Playstyle Reveals About You">
+    <meta property="og:description" content="How you respond to companion disapproval might say more about you than your actual choices do.
+
+
+The Notification
+
+You know the moment. You have just made a decision—sided with the mages, challenged someone&#x27;s worldview, or simply said the honest thing instead of the diplomatic one. The screen displays">
+    <meta property="og:url" content="https://game-world-therapy.ghost.io/the-approval-system-as-attachment-mirror-what-your-dragon-age-playstyle-reveals-about-you/">
+    <meta property="og:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-8.JPG">
+    <meta property="article:published_time" content="2025-12-18T19:43:32.000Z">
+    <meta property="article:modified_time" content="2025-12-18T19:43:32.000Z">
+    <meta property="article:tag" content="Dragon Age">
+    <meta property="article:tag" content="Dragon Age Inquisition">
+    <meta property="article:tag" content="Dragon Age Origins">
+    <meta property="article:tag" content="Dragon Age 2">
+    <meta property="article:tag" content="Attachment">
+    <meta property="article:tag" content="Attachment Styles">
+    <meta property="article:tag" content="People-Pleasing">
+    <meta property="article:tag" content="Games as Therapy">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Approval System as Attachment Mirror: What Your Dragon Age Playstyle Reveals About You">
+    <meta name="twitter:description" content="How you respond to companion disapproval might say more about you than your actual choices do.
+
+
+The Notification
+
+You know the moment. You have just made a decision—sided with the mages, challenged someone&#x27;s worldview, or simply said the honest thing instead of the diplomatic one. The screen displays">
+    <meta name="twitter:url" content="https://game-world-therapy.ghost.io/the-approval-system-as-attachment-mirror-what-your-dragon-age-playstyle-reveals-about-you/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-8.JPG">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Cort">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Dragon Age, Dragon Age Inquisition, Dragon Age Origins, Dragon Age 2, Attachment, Attachment Styles, People-Pleasing, Games as Therapy">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Game World Therapy",
+        "url": "https://game-world-therapy.ghost.io/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Cort",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/08/Profile--1-.png",
+            "width": 1200,
+            "height": 1203
+        },
+        "url": "https://game-world-therapy.ghost.io/author/cort/",
+        "sameAs": []
+    },
+    "headline": "The Approval System as Attachment Mirror: What Your Dragon Age Playstyle Reveals About You",
+    "url": "https://game-world-therapy.ghost.io/the-approval-system-as-attachment-mirror-what-your-dragon-age-playstyle-reveals-about-you/",
+    "datePublished": "2025-12-18T19:43:32.000Z",
+    "dateModified": "2025-12-18T19:43:32.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/12/Dragon-Age-8.JPG",
+        "width": 1200,
+        "height": 675
+    },
+    "keywords": "Dragon Age, Dragon Age Inquisition, Dragon Age Origins, Dragon Age 2, Attachment, Attachment Styles, People-Pleasing, Games as Therapy",
+    "description": "How you respond to companion disapproval might say more about you than your actual choices do.\n\n\nThe Notification\n\nYou know the moment. You have just made a decision—sided with the mages, challenged someone's worldview, or simply said the honest thing instead of the diplomatic one. The screen displays the notification you were dreading.\n\nCassandra greatly disapproves.\n\nAnd then something happens in your body. A flicker of anxiety. A reflexive reach for the quicksave. A small, irrational sense th",
+    "mainEntityOfPage": "https://game-world-therapy.ghost.io/the-approval-system-as-attachment-mirror-what-your-dragon-age-playstyle-reveals-about-you/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.82">
+    <link rel="alternate" type="application/rss+xml" title="Game World Therapy" href="https://game-world-therapy.ghost.io/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://game-world-therapy.ghost.io/" data-key="a766da71d7e947c9f1de45944d" data-api="https://game-world-therapy.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="a766da71d7e947c9f1de45944d" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://game-world-therapy.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://game-world-therapy.ghost.io/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#ff19a0;}</style>
+    <link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=fira-sans:400,500,600"><style>:root {--gh-font-heading: Fira Sans;--gh-font-body: Fira Sans;}</style>
+
+</head>
+<body class="post-template tag-dragon-age tag-dragon-age-inquisition tag-dragon-age-origins tag-dragon-age-2 tag-attachment tag-attachment-styles tag-people-pleasing tag-games-as-therapy gh-font-heading-fira-sans gh-font-body-fira-sans has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-stacked gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://game-world-therapy.ghost.io">
+                    Game World Therapy
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-home"><a href="https://game-world-therapy.ghost.io/">Home</a></li>
+    <li class="nav-about"><a href="https://game-world-therapy.ghost.io/about/">About</a></li>
+    <li class="nav-games"><a href="https://game-world-therapy.ghost.io/game-series/">Games</a></li>
+    <li class="nav-game-guides-for-therapists"><a href="https://game-world-therapy.ghost.io/game-guides/">Game Guides for Therapists</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>                <div class="gh-navigation-members">
+                            <a href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                </div>
+        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-dragon-age tag-dragon-age-inquisition tag-dragon-age-origins tag-dragon-age-2 tag-attachment tag-attachment-styles tag-people-pleasing tag-games-as-therapy">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://game-world-therapy.ghost.io/tag/dragon-age/">Dragon Age</a>
+            <h1 class="gh-article-title is-title">The Approval System as Attachment Mirror: What Your Dragon Age Playstyle Reveals About You</h1>
+
+                <div class="gh-meta-share">
+                    <div class="gh-article-meta">
+                        <div class="gh-article-author-image instapaper_ignore">
+                                    <a href="/author/cort/">
+                                        <img class="author-profile-image" src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/08/Profile--1-.png" alt="Cort">
+                                    </a>
+                        </div>
+                        <div class="gh-article-meta-wrapper">
+                            <h4 class="gh-article-author-name"><a href="/author/cort/">Cort</a></h4>
+                            <div class="gh-article-meta-content">
+                                <time class="gh-article-meta-date" datetime="2025-12-18">18 Dec 2025</time>
+                                    <span class="gh-article-meta-length"><span class="bull">—</span> 12 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#/share" class="gh-button gh-button-share">
+                        Share
+                    </a>
+                </div>
+
+                <figure class="gh-article-image">
+        <img
+            class="gh-feature-image"
+            fetchpriority="high"
+            srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2025/12/Dragon-Age-8.JPG 320w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2025/12/Dragon-Age-8.JPG 600w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2025/12/Dragon-Age-8.JPG 960w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2025/12/Dragon-Age-8.JPG 1200w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2025/12/Dragon-Age-8.JPG 2000w"
+            sizes="(max-width: 1200px) 100vw, 1120px"
+            src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2025/12/Dragon-Age-8.JPG"
+            alt="The Approval System as Attachment Mirror: What Your Dragon Age Playstyle Reveals About You"
+        >
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body drop-cap">
+            <blockquote><em>How you respond to companion disapproval might say more about you than your actual choices do.</em></blockquote><h2 id="the-notification">The Notification</h2><p>You know the moment. You have just made a decision—sided with the mages, challenged someone's worldview, or simply said the honest thing instead of the diplomatic one. The screen displays the notification you were dreading.</p><p><em>Cassandra greatly disapproves.</em></p><p>And then something happens in your body. A flicker of anxiety. A reflexive reach for the quicksave. A small, irrational sense that you have done something wrong. Not wrong in the game's moral framework, but wrong relationally. Someone is upset with you now. Someone you like. Someone whose approval you had been carefully accumulating.</p><p>What you do next reveals something.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-1.JPG" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/Dragon-Age-1.JPG 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/Dragon-Age-1.JPG 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/Dragon-Age-1.JPG 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-1.JPG 1920w" sizes="(min-width: 720px) 720px"></figure><h2 id="the-mirror">The Mirror</h2><p>Dragon Age's approval system is elegant in its simplicity. Companions watch what you do. They react. Numbers move up or down. Relationships unlock or foreclose based on accumulated weight.</p><p>BioWare didn't invent this to teach you about yourself. They invented it to create stakes, to make companions feel real, to reward attentiveness. But the system does something else, almost by accident. It creates a relational simulation with just enough fidelity to activate your actual attachment patterns.</p><p>The game asks, over and over again: <em>What will you do when someone disapproves of you?</em></p><p>And you answer. Hundreds of times across a single playthrough. Often without noticing that you are answering the same question each time.</p><h2 id="a-brief-word-on-attachment">A Brief Word on Attachment</h2><p>Attachment theory began with John Bowlby's observation that human infants are hardwired to seek proximity to caregivers. Survival depends on it. We don't enter the world capable of meeting our own needs, so we develop strategies, patterns of behavior designed to keep our attachment figures close and responsive.</p><p>Mary Ainsworth's research gave us the categories that have since become cultural shorthand: secure, anxious, avoidant, disorganized. These are not personality types, they're adaptations. Strategies that made sense in the relational environment where they developed.</p><p>A child whose caregiver responds consistently learns that relationships are safe. Distress can be expressed because comfort will follow. This child develops secure attachment, not because they are lucky or good, but because their environment allowed it.</p><p>A child whose caregiver responds inconsistently—sometimes attuned, sometimes absent, sometimes overwhelmed—learns to amplify distress signals. Anxiety becomes a strategy. If you cry louder, maybe this time they will come. This is anxious-preoccupied attachment.</p><p>A child whose caregiver is reliably unavailable or dismissive learns to suppress attachment needs altogether. Self-reliance becomes the safest option. This is dismissive-avoidant attachment.</p><p>And a child whose caregiver is frightening—or frightened—faces an unresolvable paradox. The source of safety is also the source of threat. These children develop disorganized or fearful-avoidant attachment, cycling between approach and withdrawal without a coherent strategy.</p><p>These patterns don't stay in childhood. They follow us into adult relationships, shaping how we respond to intimacy, conflict, and the threat of disconnection. They operate largely outside conscious awareness, encoded in the body and nervous system long before we had language to describe them.</p><p>They also, it turns out, follow us into Dragon Age.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-6.JPG" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/Dragon-Age-6.JPG 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/Dragon-Age-6.JPG 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/Dragon-Age-6.JPG 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-6.JPG 1920w" sizes="(min-width: 720px) 720px"></figure><h2 id="internal-working-models-and-the-approval-bar">Internal Working Models and the Approval Bar</h2><p>Bowlby introduced the concept of internal working models—mental templates that shape how we interpret relational information. These models contain beliefs about the self (Am I worthy of love?) and beliefs about others (Are people reliable? Safe? Likely to leave?).</p><p>Internal working models act as filters. Two people can experience the same relational event and interpret it completely differently based on the template they are running.</p><p>Dragon Age's approval system is remarkably good at activating these templates. The notification that a companion disapproves is, objectively, a small piece of information. A number decreased. A fictional character's algorithm shifted.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-4.JPG" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/Dragon-Age-4.JPG 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/Dragon-Age-4.JPG 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/Dragon-Age-4.JPG 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-4.JPG 1920w" sizes="(min-width: 720px) 720px"></figure><p>But the nervous system doesn't always know the difference between real and simulated social threat. The same internal working model that tells you <em>disapproval means danger</em> in your lived relationships can fire when Cassandra frowns at your choice to conscript the mages.</p><p>This isn't a flaw in your reasoning. It's the pattern doing what patterns do; running automatically, beneath conscious thought, trying to keep you safe based on what it learned long ago.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-7.JPG" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/Dragon-Age-7.JPG 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/Dragon-Age-7.JPG 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/Dragon-Age-7.JPG 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-7.JPG 1920w" sizes="(min-width: 720px) 720px"></figure><h2 id="the-archetypes">The Archetypes</h2><p>These are not clinical categories. They're patterns, ways of engaging the system that echo how we engage relationships when approval is on the line.</p><h3 id="the-optimizer">The Optimizer</h3><p>You look up approval guides. You know which gifts each companion wants. You reload when a conversation goes wrong, not because you failed a quest but because Cassandra's disapproval felt like a bee sting you could not tolerate.</p><p>The Optimizer wants harmony. Everyone at high approval. No one upset. The cost of this is self-erasure. You stop making choices based on your values or your character's arc and start making choices based on what will keep the emotional temperature stable.</p><p>In attachment terms, this pattern often aligns with anxious-preoccupied attachment. The vigilance is familiar: scan for signs of displeasure, adjust behavior to maintain closeness, treat any dip in approval as a crisis requiring immediate intervention.</p><p>The underlying belief is something like: <em>If someone is unhappy with me, the relationship is at risk. I must fix this now.</em> The Optimizer has learned, somewhere along the way, that disapproval is a precursor to abandonment. The approval bar becomes something to monitor the way a child monitors a caregiver's mood—constantly, anxiously, looking for early warning signs.</p><p>In life, this pattern has another name: people-pleasing. It is exhausting and effective, at least in the short term. The cost accumulates slowly. You become skilled at reading others and unskilled at knowing yourself.</p><h3 id="the-loyalist">The Loyalist</h3><p>You pick your people—Dorian and Iron Bull, every play through. Alistair since 2009. You make choices that reflect your Warden, your Hawke, your Inquisitor, and you let the approval fall where it may.</p><p>If Vivienne disapproves, fine. She is not your person. You are not contorting yourself to win everyone. You can tolerate tension with companions who are not in your inner circle.</p><p>The Loyalist has capacity for differentiation, a concept from Murray Bowen's family systems theory that describes the ability to maintain a clear sense of self while remaining emotionally connected to others. Differentiated people can hold their positions without becoming defensive or reactive. They do not need everyone to agree with them to feel secure.</p><p>This maps onto secure attachment, though it can also appear in people who have earned security through later relationships or therapeutic work. The Loyalist operates from an internal working model that says: <em>I can be myself and still be loved. Disagreement is not disconnection. Some relationships will be closer than others, and that is acceptable.</em></p><p>Not everyone has to approve. The relationship can hold tension. There's security here, or at least something like it. An ability to stay anchored in your own values while remaining in connection with those who matter most.</p><h3 id="the-avoidant">The Avoidant</h3><p>You skip the camp conversations. You don't pursue the romances. Companions are party members, useful for their skills, but you do not need to know about Blackwall's past or Merrill's mirror.</p><p>The Avoidant preempts intimacy by declining to engage the system. If you don't invest, disapproval cannot touch you. If you don't learn their stories, you cannot be moved by them.</p><p>This pattern resonates with dismissive-avoidant attachment. The strategy is self-reliance, independence, a muted need for closeness. The internal working model often sounds like: <em>I don't need others. Depending on people leads to disappointment. I'm fine on my own.</em></p><p>Dismissive avoidance is a deactivating strategy. It turns down the volume on attachment needs rather than amplifying them. In Dragon Age, this looks like efficiency. Clear the quests, optimize the combat, skip the cutscenes where people talk about their feelings.</p><p>This works, in the game. It also works in life, for a while. The cost is the same in both places: you're protected but not connected. And the protection is less complete than it appears. Avoidant attachment is not the absence of attachment needs, it is the suppression of them. The needs remain, unexpressed, often unacknowledged even to oneself.</p><h3 id="the-rebel">The Rebel</h3><p>You pick the hostile dialogue options. You enjoy watching approval drop. You romance someone just to break their heart, or you push every ideological argument to its limit because you are curious what happens when you refuse to be liked.</p><p>The Rebel might be counter-dependent—a term for the defensive assertion of autonomy that masks underlying attachment needs. Counter-dependence says: <em>I do not need you. I will prove it by pushing you away before you can leave.</em></p><p>Or the Rebel might be testing something. Attachment theorists call this behavior protest behavior when it appears in anxious attachment--actions designed to provoke a response, to test whether the relationship can survive conflict. <em>Will you still be here if I'm not agreeable? Is this relationship conditional? How bad can I be before you abandon me?</em></p><p>Some of the cruelest choices in Dragon Age function as attachment tests, even if the player does not name them that way. Hardening Alistair. Rival-romancing Anders. Telling Solas that his culture is dead. These choices push against connection to see what the connection is made of.</p><p>In life, this pattern often emerges from early environments where love felt conditional or unpredictable. Testing becomes a way of gaining information: <em>Better to find out now if you are going to leave, before I invest more.</em></p><h3 id="the-completionist">The Completionist</h3><p>You want everyone at max approval. Not just your inner circle—everyone. You are willing to make contradictory choices, to optimize gift-giving, to game the system until every bar is full.</p><p>The Completionist cannot tolerate the reality that some relational goods are mutually exclusive. You cannot make Fenris and Anders both happy in the same playthrough without performing emotional acrobatics that have no coherent through-line. The Completionist tries anyway.</p><p>This pattern suggests difficulty with what therapists call dialectical tensions—the reality that two opposing truths can coexist, and that choosing one thing often means not choosing another. Life requires these choices constantly. You cannot be everywhere at once. You cannot please everyone. Resources—including emotional resources—are finite.</p><p>In life, this looks like enmeshment, codependency, or what some clinicians call the fawn response—a trauma adaptation characterized by merging with others' needs and preferences to maintain safety. The boundaries between self and other blur. Pleasing everyone becomes more important than being anyone.</p><p>The Completionist may also be running from a specific fear: that any disapproval, from anyone, confirms an internal belief about being unworthy. If the goal is to silence that belief, then one disappointed companion is one too many.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-2.JPG" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/Dragon-Age-2.JPG 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/Dragon-Age-2.JPG 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/Dragon-Age-2.JPG 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-2.JPG 1920w" sizes="(min-width: 720px) 720px"></figure><h2 id="the-nervous-system-in-the-room">The Nervous System in the Room</h2><p>When a disapproval notification appears on screen, many players feel their bodies respond—a small spike of anxiety, a flash of irritation, an urge to fix something. </p><p>Stephen Porges' polyvagal theory describes how the autonomic nervous system scans constantly for safety and threat, a process he calls neuroception. This scanning happens below conscious awareness. It is fast, automatic, and shaped by past experience.</p><p>Social cues are among the most potent triggers for neuroception. A facial expression, a tone of voice, a shift in body language, these register as information about safety before the conscious mind has time to evaluate them. The notification that a companion disapproves is a social cue, even though the companion is made of pixels and code.</p><p>For players whose early environments taught them that disapproval precedes danger—punishment, withdrawal of love, unpredictable anger—the nervous system may respond to Fenris's disapproval the same way it responds to a real relational threat. Heart rate increases. Muscles tense. The thinking brain yields to the survival brain.</p><p>This isn't weakness or irrationality. It's the body doing exactly what it learned to do. The pattern is trying to protect you.</p><p>But the protection may no longer match the situation. Dragon Age is not your childhood home. Cassandra cannot actually hurt you. The approval bar is not your safety. Recognizing the gap between the felt response and the actual stakes is the first step toward something different.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-3.JPG" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/Dragon-Age-3.JPG 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/Dragon-Age-3.JPG 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/Dragon-Age-3.JPG 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-3.JPG 1920w" sizes="(min-width: 720px) 720px"></figure><h2 id="the-moments-that-expose-you">The Moments That Expose You</h2><p>Dragon Age is full of decisions that force a choice between competing approvals. These are the moments where your pattern becomes visible.</p><p>In Origins, the Landsmeet asks you to balance pragmatism against justice. Alistair's feelings hang in the balance. So does the fate of Ferelden. Some players discover, in this moment, that they would rather lose the optimal political outcome than see Alistair's approval drop. Others discover they can tolerate his pain if they believe the choice is right. Both discoveries contain information.</p><p>In DA2, the Arishok confrontation can end in a duel if you have enough approval or rivalry with Isabela for her to return. But getting there requires tolerating her disapproval earlier in the act. Players who reloaded every time she was upset may find she is not present when it matters. The game quietly models a truth about relationships: avoiding all conflict does not guarantee good outcomes.</p><p>In Inquisition, Solas disapproves of nearly everything that ties the Inquisitor to institutional power or Dalish tradition. Romancing him requires tolerating his judgment, choosing him anyway, letting disapproval coexist with intimacy. Players who cannot bear his frown often abandon the romance for someone easier to please.</p><p>Sera presents a different challenge. Her approval logic can feel arbitrary, her disapproval sudden and intense. Players with anxious attachment may find her particularly activating because she doesn't play by predictable rules, and her rejection can feel personal even when it is ideological. Learning to stay in a relationship with Sera, or choosing not to, teaches something about the difference between boundaries and avoidance.</p><p>These moments aren't tests of right and wrong. They are tests of relational tolerance. Can you stay in connection while someone is displeased with you? Can you make a choice that reflects your values when the social cost is visible?</p><h2 id="rupture-and-repair">Rupture and Repair</h2><p>Attachment research consistently shows that secure attachment is not built through perfect attunement. It is built through rupture and repair.</p><p>Ed Tronick's still-face experiments demonstrated this decades ago. When a caregiver suddenly becomes unresponsive, infants show distress, but when the caregiver returns and re-engages, the relationship recovers. It is the recovery that builds security. The implicit message is: <em>Disconnection happens, and we can come back from it.</em></p><p>Dragon Age models this, imperfectly but recognizably. Approval can drop and climb again. A single disapproval does not end a relationship. DA2's rivalry system makes this explicit—you can build a relationship on disagreement, and the resulting bond is no less real than friendship. It is simply honest about its tensions.</p><p>Players who reload at every disapproval never experience the repair. They stay in a simulation of perfect attunement that does not exist in real relationships. The game offers the possibility of rupture and recovery, and the Optimizer refuses it, over and over, without knowing what they are refusing.</p><p>The chance to practice repair is part of what makes Dragon Age useful as a relational laboratory. You can let the rupture happen. You can sit with the discomfort. And then you can keep playing, keep talking to the companion, and watch the relationship metabolize the conflict.</p><p>This doesn't mean disapproval is meaningless. Some choices do lock you out of content—romances have thresholds, certain quests require certain approval levels. The game has real consequences. But it also has more flexibility than the anxious brain tends to assume.</p><figure class="kg-card kg-image-card"><img src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-5.JPG" class="kg-image" alt="" loading="lazy" width="1920" height="1080" srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2025/12/Dragon-Age-5.JPG 600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1000/2025/12/Dragon-Age-5.JPG 1000w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1600/2025/12/Dragon-Age-5.JPG 1600w, https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2025/12/Dragon-Age-5.JPG 1920w" sizes="(min-width: 720px) 720px"></figure><h2 id="the-practice-space">The Practice Space</h2><p>Here is the reframe: Dragon Age is a laboratory.</p><p>The stakes are not real. No one is actually mad at you. Fenris does not exist outside the code that renders his brooding expressions. You can experiment with something you might never try in life.</p><p>Let someone disapprove. Don't reload. Notice what happens in your body, the urge to fix it, the anxiety, the pull toward accommodation. And then notice what happens next.</p><p>The relationship probably survives. Dragon Age is generous that way. Approval can drop and climb again. Rivalries can become their own form of intimacy in DA2. The game models something true: relationships can hold tension. Disagreement is not abandonment.</p><p>If you're a person who reloads at every disapproval notification, try a playthrough where you do not. Make choices based on what your character would do, or what you actually believe, and let companions react. See if you can tolerate the discomfort. Notice whether the feared catastrophe—rejection, loss, the end of the relationship—actually materializes.</p><p>If you're a person who never engages the system, try investing. Talk to them at camp. Give the gift. See what it feels like to let a fictional relationship matter. You might discover that intimacy is less dangerous than your internal working model predicted.</p><p>If you're a person who tests relationships by pushing them away, try something different. Make the kind choice, even if it feels vulnerable. See if the relationship can hold softness as well as conflict.</p><p>The game cannot heal your attachment wounds. But it can make them visible. And visibility is where change begins.</p><h2 id="what-your-pattern-is-telling-you">What Your Pattern Is Telling You</h2><p>This isn't about judgment. Every pattern here is adaptive. You learned it because, at some point, it worked, or it was the best option available.</p><p>People-pleasing keeps relationships stable when stability feels like survival. Avoidance protects against rejection when rejection has been devastating. Rebellion asserts autonomy when autonomy has been threatened. The Completionist's enmeshment may have been the only way to stay connected in a family where conditional love was the norm. These strategies make sense in context.</p><p>But contexts change. The relationships you are in now may be able to hold more than you think. The approval you are optimizing for may be costing you something you value more. The distance you maintain may be protecting you from a threat that no longer exists.</p><p>Dragon Age will not tell you this. The approval system is morally neutral. It simply tracks the numbers and lets you play however you want.</p><p>But you can use the mirror it offers. Notice your patterns. Get curious about them. Ask what they are protecting, and whether you still need that protection.</p><p>And if you want to try something different, the camp is right there, waiting.</p><p></p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid gh-outer" data-nosnippet>
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png"
+                    alt="Grand Theft Auto VI: Therapist&#x27;s Companion Guide"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/grand-theft-auto-vi-therapists-companion-guide/">Grand Theft Auto VI: Therapist&#x27;s Companion Guide</a></h3>
+                    <p class="gh-card-excerpt is-body">How to use GTA VI&#39;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png"
+                    alt="Rockstar Accidentally Wrote a Therapy Homework Assignment"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/gta-vi-therapy-homework/">Rockstar Accidentally Wrote a Therapy Homework Assignment</a></h3>
+                    <p class="gh-card-excerpt is-body">GTA VI asks players to shower, breathe, and pick up groceries for someone they love. The community meltdown over it says a lot about how hard maintenance gets when nobody shows you the payoff.
+
+
+The Self-Own of the Year
+
+Grand Theft Auto VI came out on November 19. Within</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/1a1d14f947785-screenshotUrl.jpeg"
+                    alt="You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/you-cant-save-everyone/">You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions</a></h3>
+                    <p class="gh-card-excerpt is-body">The designer&#39;s trap
+
+Eight friends go up a mountain for a winter weekend. In Until Dawn, every one of them can make it to sunrise, and every one of them can die. Supermassive Games put the perfect night in the code and then made it nearly impossible to</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-12">12 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/mmi9v5kwlfi81.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/mmi9v5kwlfi81.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/mmi9v5kwlfi81.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/mmi9v5kwlfi81.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/mmi9v5kwlfi81.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/mmi9v5kwlfi81.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/mmi9v5kwlfi81.png"
+                    alt="What the Save File Knows: Reading Strength in the Games Clients Choose"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/what-the-save-file-knows/">What the Save File Knows: Reading Strength in the Games Clients Choose</a></h3>
+                    <p class="gh-card-excerpt is-body">Somewhere on your caseload there&#39;s a client who has died to the same boss four hundred times, with the same sword at the same fog gate, under a YOU DIED screen in letters the size of their hope. Every time, they picked the controller back up and walked</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-06">06 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+                <section class="gh-footer-signup">
+                    <h2 class="gh-footer-signup-header is-title">
+                        Subscribe to Game World Therapy
+                    </h2>
+                    <p class="gh-footer-signup-subhead is-body">
+                        Game World Therapy explores how video games can support mental health, grounding, and self-understanding. 
+                    </p>
+                    <form class="gh-form" data-members-form>
+    <input class="gh-form-input" id="footer-email" name="email" type="email" placeholder="jamie@example.com" required data-members-email>
+    <button class="gh-button" type="submit" aria-label="Subscribe">
+        <span><span>Subscribe</span> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg></span>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24">
+    <g stroke-linecap="round" stroke-width="2" fill="currentColor" stroke="none" stroke-linejoin="round" class="nc-icon-wrapper">
+        <g class="nc-loop-dots-4-24-icon-o">
+            <circle cx="4" cy="12" r="3"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <circle cx="20" cy="12" r="3"></circle>
+        </g>
+        <style data-cap="butt">
+            .nc-loop-dots-4-24-icon-o{--animation-duration:0.8s}
+            .nc-loop-dots-4-24-icon-o *{opacity:.4;transform:scale(.75);animation:nc-loop-dots-4-anim var(--animation-duration) infinite}
+            .nc-loop-dots-4-24-icon-o :nth-child(1){transform-origin:4px 12px;animation-delay:-.3s;animation-delay:calc(var(--animation-duration)/-2.666)}
+            .nc-loop-dots-4-24-icon-o :nth-child(2){transform-origin:12px 12px;animation-delay:-.15s;animation-delay:calc(var(--animation-duration)/-5.333)}
+            .nc-loop-dots-4-24-icon-o :nth-child(3){transform-origin:20px 12px}
+            @keyframes nc-loop-dots-4-anim{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+        </style>
+    </g>
+</svg>        <span>Email sent</span>
+    </button>
+    <p data-members-error></p>
+</form>
+                </section>
+
+        <div class="gh-social-links">
+        </div>
+
+        <div class="gh-footer-bar">
+            <span class="gh-footer-logo is-title">
+                    Game World Therapy
+            </span>
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-sign-up"><a href="#/portal/">Sign up</a></li>
+</ul>
+
+            </nav>
+            <div class="gh-footer-copyright">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=33sa4-qy5thAFPQH"></script>
+
+
+
+</body>
+</html>

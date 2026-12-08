@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Grand Theft Auto VI: Therapist&#x27;s Companion Guide</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preload" as="style" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+    <link rel="preload" as="script" href="/assets/built/source.js?v=33sa4-qy5thAFPQH">
+    
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn" crossorigin="anonymous">
+<style>
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic-ext.woff2?v=_MypGP6kAInaytxw) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-cyrillic.woff2?v=rr8qtKTOaBDXPBrH) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek-ext.woff2?v=ouLHg8pvnCBIboHn) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-greek.woff2?v=Rt1M3KWMJq6HzGkn) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-vietnamese.woff2?v=jbAP9Gxnsizai-2G) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman-latin-ext.woff2?v=oo6208y1NK4MlMqZ) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-roman.woff2?v=yUB2RZPQ_l1Za-Mn) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic-ext.woff2?v=D5IgOjWLRmJpIiXf) format("woff2");
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-cyrillic.woff2?v=1ZfaGXn6ARdpNAHf) format("woff2");
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek-ext.woff2?v=JiW-NaIRnSZh5fhU) format("woff2");
+        unicode-range: U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-greek.woff2?v=nx7U-5wjzi7dQU5X) format("woff2");
+        unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-vietnamese.woff2?v=Q8jOtMvDhTB3Zz2Q) format("woff2");
+        unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic-latin-ext.woff2?v=4_lKbEshd2Q1E79e) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+        font-family: "Inter";
+        font-style: italic;
+        font-weight: 100 900;
+        font-display: optional;
+        src: url(/assets/fonts/inter-italic.woff2?v=fd2WWKV9fFgRtPaq) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+</style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/built/screen.css?v=TVtc8VdJPv5ZrllG">
+
+    <style>
+        :root {
+            --background-color: #55ced0
+        }
+
+        @media (scripting: none) {
+            :root {
+                --background-color: #fff;
+            }
+        }
+    </style>
+
+    <script>
+        /* The script for calculating the color contrast has been taken from
+        https://gomakethings.com/dynamically-changing-the-text-color-based-on-background-color-contrast-with-vanilla-js/ */
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--background-color');
+        accentColor = accentColor.trim().slice(1);
+
+        if (accentColor.length === 3) {
+            accentColor = accentColor[0] + accentColor[0] + accentColor[1] + accentColor[1] + accentColor[2] + accentColor[2];
+        }
+
+        var r = parseInt(accentColor.substr(0, 2), 16);
+        var g = parseInt(accentColor.substr(2, 2), 16);
+        var b = parseInt(accentColor.substr(4, 2), 16);
+        var yiq = ((r * 299) + (g * 587) + (b * 114)) / 1000;
+        var textColor = (yiq >= 128) ? 'dark' : 'light';
+
+        document.documentElement.className = `has-${textColor}-text`;
+    </script>
+
+    <link rel="icon" href="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png" type="image/png">
+    <link rel="canonical" href="https://game-world-therapy.ghost.io/grand-theft-auto-vi-therapists-companion-guide/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Game World Therapy">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Grand Theft Auto VI: Therapist&#x27;s Companion Guide">
+    <meta property="og:description" content="How to use GTA VI&#x27;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when they">
+    <meta property="og:url" content="https://game-world-therapy.ghost.io/grand-theft-auto-vi-therapists-companion-guide/">
+    <meta property="og:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png">
+    <meta property="article:published_time" content="2026-11-29T14:01:16.000Z">
+    <meta property="article:modified_time" content="2026-11-29T14:01:16.000Z">
+    <meta property="article:tag" content="Game Guide">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grand Theft Auto VI: Therapist&#x27;s Companion Guide">
+    <meta name="twitter:description" content="How to use GTA VI&#x27;s self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.
+
+
+Why GTA VI?
+
+For twenty-five years, Grand Theft Auto has been the series people name when they">
+    <meta name="twitter:url" content="https://game-world-therapy.ghost.io/grand-theft-auto-vi-therapists-companion-guide/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Cort">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Game Guide">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="671">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Game World Therapy",
+        "url": "https://game-world-therapy.ghost.io/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w256h256/2025/10/Game-World-Therapy-Logo.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Cort",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/08/Profile--1-.png",
+            "width": 1200,
+            "height": 1203
+        },
+        "url": "https://game-world-therapy.ghost.io/author/cort/",
+        "sameAs": []
+    },
+    "headline": "Grand Theft Auto VI: Therapist's Companion Guide",
+    "url": "https://game-world-therapy.ghost.io/grand-theft-auto-vi-therapists-companion-guide/",
+    "datePublished": "2026-11-29T14:01:16.000Z",
+    "dateModified": "2026-11-29T14:01:16.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png",
+        "width": 1200,
+        "height": 671
+    },
+    "keywords": "Game Guide",
+    "description": "How to use GTA VI's self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.\n\n\nWhy GTA VI?\n\nFor twenty-five years, Grand Theft Auto has been the series people name when they want an example of a game without consequences. Then Rockstar released one where the protagonists need sleep.\n\nGrand Theft Auto VI follows Jason Duval and Lucia Caminos, two small-time crimina",
+    "mainEntityOfPage": "https://game-world-therapy.ghost.io/grand-theft-auto-vi-therapists-companion-guide/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.82">
+    <link rel="alternate" type="application/rss+xml" title="Game World Therapy" href="https://game-world-therapy.ghost.io/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://game-world-therapy.ghost.io/" data-key="a766da71d7e947c9f1de45944d" data-api="https://game-world-therapy.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="a766da71d7e947c9f1de45944d" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://game-world-therapy.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://game-world-therapy.ghost.io/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script><style>:root {--ghost-accent-color:#ff19a0;}</style>
+    <link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=fira-sans:400,500,600"><style>:root {--gh-font-heading: Fira Sans;--gh-font-body: Fira Sans;}</style>
+
+</head>
+<body class="post-template tag-game-guide gh-font-heading-fira-sans gh-font-body-fira-sans has-sans-title has-sans-body">
+
+<div class="gh-viewport">
+    
+    <header id="gh-navigation" class="gh-navigation is-stacked gh-outer">
+    <div class="gh-navigation-inner gh-inner">
+
+        <div class="gh-navigation-brand">
+            <a class="gh-navigation-logo is-title" href="https://game-world-therapy.ghost.io">
+                    Game World Therapy
+            </a>
+            <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>            <button class="gh-burger gh-icon-button" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>            </button>
+        </div>
+
+        <nav class="gh-navigation-menu">
+            <ul class="nav">
+    <li class="nav-home"><a href="https://game-world-therapy.ghost.io/">Home</a></li>
+    <li class="nav-about"><a href="https://game-world-therapy.ghost.io/about/">About</a></li>
+    <li class="nav-games"><a href="https://game-world-therapy.ghost.io/game-series/">Games</a></li>
+    <li class="nav-game-guides-for-therapists"><a href="https://game-world-therapy.ghost.io/game-guides/">Game Guides for Therapists</a></li>
+</ul>
+
+        </nav>
+
+        <div class="gh-navigation-actions">
+                <button class="gh-search gh-icon-button" aria-label="Search this site" data-ghost-search>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></button>                <div class="gh-navigation-members">
+                            <a href="#/portal/signin" data-portal="signin">Sign in</a>
+                                <a class="gh-button" href="#/portal/signup" data-portal="signup">Subscribe</a>
+                </div>
+        </div>
+
+    </div>
+</header>
+
+    
+
+<main class="gh-main">
+
+    <article class="gh-article post tag-game-guide">
+
+        <header class="gh-article-header gh-canvas">
+
+                <a class="gh-article-tag" href="https://game-world-therapy.ghost.io/tag/game-guide/">Game Guide</a>
+            <h1 class="gh-article-title is-title">Grand Theft Auto VI: Therapist&#x27;s Companion Guide</h1>
+
+                <div class="gh-meta-share">
+                    <div class="gh-article-meta">
+                        <div class="gh-article-author-image instapaper_ignore">
+                                    <a href="/author/cort/">
+                                        <img class="author-profile-image" src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/08/Profile--1-.png" alt="Cort">
+                                    </a>
+                        </div>
+                        <div class="gh-article-meta-wrapper">
+                            <h4 class="gh-article-author-name"><a href="/author/cort/">Cort</a></h4>
+                            <div class="gh-article-meta-content">
+                                <time class="gh-article-meta-date" datetime="2026-11-29">29 Nov 2026</time>
+                                    <span class="gh-article-meta-length"><span class="bull">—</span> 18 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#/share" class="gh-button gh-button-share">
+                        Share
+                    </a>
+                </div>
+
+                <figure class="gh-article-image">
+        <img
+            class="gh-feature-image"
+            fetchpriority="high"
+            srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 320w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 600w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 960w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 1200w,
+                    https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png 2000w"
+            sizes="(max-width: 1200px) 100vw, 1120px"
+            src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/2026/11/Screenshot-2026-11-29-at-8.56.31---AM.png"
+            alt="Grand Theft Auto VI: Therapist&#x27;s Companion Guide"
+        >
+    </figure>
+
+        </header>
+
+        <section class="gh-content gh-canvas is-body drop-cap">
+            <p><em>How to use GTA VI's self-maintenance systems (the shower, sleep, meditation, the gym, and the relationship between its two leads) for behavioral activation, regulation, and relational repair with adult clients.</em></p><h2 id="why-gta-vi">Why GTA VI?</h2><p>For twenty-five years, Grand Theft Auto has been the series people name when they want an example of a game without consequences. Then Rockstar released one where the protagonists need sleep.</p><p>Grand Theft Auto VI follows Jason Duval and Lucia Caminos, two small-time criminals in the fictional state of Leonida. A job goes wrong, and they end up depending on each other. The heists, police chases, and satire are all still there. So is a second layer of systems that tracks whether the characters are rested, fed, exercised, and getting along. A shower raises Focus for the day, and meditation builds it over time. Skip sleep and the characters recover more slowly. Ignore your partner's texts and the relationship cools.</p><p>That second layer is why I wrote this guide. Millions of adults who would roll their eyes at a self-care worksheet will spend an evening making sure their character gets enough sleep. The game shows them what each small action gives back, and it never lectures. My clients already have the skill; the work in therapy is helping them use it on themselves.</p><p>The game is rated M, and the rating is accurate. Read the clinical considerations below before you bring it into the room.</p><h1 id="part-i-game-foundations">Part I: Game Foundations</h1><h2 id="clinical-considerations-before-you-begin">Clinical Considerations Before You Begin</h2><p>GTA VI carries more risk than any other game I've covered in these guides. The ESRB lists blood and gore, intense violence, nudity, strong sexual content, strong language, and drug and alcohol use. Most of the interventions below draw only on the maintenance systems, which a player can use without starting a mission. A client who plays at home will still see everything else.</p><p>Before you suggest or discuss the game, ask about the following.</p><ul><li>Violence and trauma exposure. Gunfire, assault, and death run through the main story, which can activate clients with combat trauma, community violence exposure, or a history of assault.</li><li>Police contact and incarceration. Police pursuit is a core mechanic, and Lucia's story starts with prison. For a client whose own life or family has been shaped by policing or incarceration, the material may be painful, or it may be meaningful. Ask which.</li><li>Military service. Jason is an Army veteran who left on bad terms. Veteran clients may identify with him, or his backstory may touch on moral injury.</li><li>Substance use. Characters drink and use drugs, and partying shows on their faces. Ask clients in recovery whether depicted use is a trigger.</li><li>Body image and eating. What the characters eat changes their weight, and exercise changes their build. With clients who have eating disorder histories or body image distress, skip these systems or leave the game out.</li><li>Controlling relationships. The relationship system rewards answering texts and penalizes absence. A client leaving a coercive relationship may experience that as surveillance, so talk it through before you use it.</li><li>Sexual content. The game includes sex scenes and nudity. Know where your client's comfort and your own boundaries sit before those scenes come up.</li></ul><p>Pay attention to what the play is doing for the client. An evening of fishing and meditation spots serves a different purpose than twelve hours of mayhem after a bad day, and either one is worth getting curious about.</p><p>This guide supports clinical work; it does not replace assessment. If a client's interest in the game's violence includes intrusive thoughts about hurting someone, or their substance use mirrors the characters', address it directly and refer out as needed.</p><h2 id="the-world-of-leonida">The World of Leonida</h2><p>Leonida is Rockstar's Florida: the neon and nightlife of Vice City, the swamps and back roads inland, the Keys running south. It is loud, satirical, and full of people performing for their phones. The in-game social feeds parody doomscrolling, and Lucia can scroll them from the passenger seat.</p><p>The game also builds small private spaces into that noise. Jason's house in the Keys has a balcony with workout equipment, where Lucia meditates in the morning. Ten meditation spots are spread across the state, one of them on a wooden dock in Buckskin Swamp. The safehouse has a shower, a bed, and a fridge. For all its spectacle, the game keeps sending the player home.</p><p>Many clients live in their own version of Leonida, overstimulated and online and moving from one demand to the next. The game shows them a life where rest has to be chosen in the middle of that noise, since the noise won't stop on its own.</p><h2 id="core-gameplay-loop">Core Gameplay Loop</h2><p><strong>Wake. Restore. Connect. Work. Come home.</strong></p><p>A typical in-game day mixes restoration (showering, sleeping, eating, and drinking consumables that refill Focus), training (gym sessions, running, swimming, cycling, and kayaking for Strength and Cardio), practice (meditation spots, basketball, fishing, golf, and pool for Focus), connection (texts, dates, and errands for your partner, such as flowers, groceries, and repairs around the house), and work (missions, heists, and the criminal economy).</p><p>Only the work is required. A player can finish the story and ignore everything else. Plenty of players do all of it anyway, because the game shows exactly what each action gives back.</p><h2 id="character-study-jason-and-lucia">Character Study: Jason and Lucia</h2><p>The player controls both protagonists and can switch between them, even in the middle of a chase. Clinically, that means the player lives in both halves of the relationship and keeps it going from each side.</p><p>Jason Duval grew up around grifters and joined the Army to leave a rough adolescence behind. The service didn't give him the clean break he wanted. He admits he got into trouble and left on bad terms, and afterward he went back to the work he knew, running for drug smugglers in the Keys. He lives in a house his boss lets him use in exchange for help with shakedowns. He wants an easy life and keeps watching it slip away. He comes across as controlled, avoidant, and tired.</p><p>Lucia Caminos starts the game fresh out of Leonida Penitentiary, where she landed after fighting to protect her family. Her father taught her to fight, and she wants the comfortable life her mother wanted for her. She is impulsive and direct, and she's the one who suggests meditation.</p><p>They are two people with records and few options who decide to rely on each other anyway. That makes them useful projection points for clients who feel defined by their worst chapter, clients rebuilding after time in an institution, and clients learning that both people in a relationship have to keep showing up.</p><h2 id="game-systems-as-metaphor">Game Systems as Metaphor</h2><h3 id="1-focus">1. Focus</h3><p>Focus is the special ability Jason and Lucia share. It slows time and highlights targets and points of interest while a meter drains. Practice raises its maximum, and rest and consumables refill it.</p><p><em>Therapeutic Parallel:</em> Attention runs down and has to be restored. Focus gives clients a concrete, shame-free way to talk about capacity. "My Focus bar was empty" leads to a different conversation than "I'm lazy."</p><h3 id="2-the-shower">2. The Shower</h3><p>A shower at the safehouse raises maximum Focus for the rest of the in-game day. Skipping it costs nothing except the bonus.</p><p><em>Therapeutic Parallel:</em> Behavioral activation with an immediate, visible reward. When someone is depressed, a real shower pays off slowly and without any signal. The game makes the payoff obvious and never punishes a skipped day.</p><h3 id="3-meditation-spots">3. Meditation Spots</h3><p>The first meditation session comes in Chapter 1, when Lucia invites Jason to join her on the balcony, and it is easy to miss. Nine more spots are scattered across Leonida, and each character's sessions count separately. The session walks the player through the practice: hold the triggers to breathe in, release to breathe out, follow a cue to settle attention, and let a thought go when prompted. Completed sessions improve Focus.</p><p><em>Therapeutic Parallel:</em> Paced breathing and thought defusion, taught to beginners through a controller. The first session also models the social side of practice, since it starts with an invitation from someone who cares about you.</p><h3 id="4-the-health-app-and-sleep">4. The Health App and Sleep</h3><p>An in-game health app reports whether the characters are well rested, and poor sleep slows the regeneration of certain attributes. Benders and multi-day police chases leave the characters looking haggard.</p><p><em>Therapeutic Parallel:</em> Sleep hygiene, plus the way depletion shows on the body. The app turns rest into something the player can check, and the characters' faces show other people when they're running on empty.</p><h3 id="5-the-body-gym-and-food">5. The Body: Gym and Food</h3><p>Players buy a gym membership, finish workouts of three exercises each, and watch the characters build muscle, which fades if they stop. What the characters eat affects their weight.</p><p><em>Therapeutic Parallel:</em> Exercise only works with repetition and fades without it. <em>Use with caution:</em> see the screening notes on body image and eating.</p><h3 id="6-the-relationship-level">6. The Relationship Level</h3><p>Jason and Lucia's relationship improves with time together, answered texts, dates, and errands. Neglect sours it, and small intimacies such as holding hands and kissing can drop away. They can't fully break up; whatever happens, they stay partners in crime. A strong relationship gives no combat bonus. The player can check its status in the character menu.</p><p><em>Therapeutic Parallel:</em> Gottman's bids for connection, with a visible score. Care builds or erodes through behavior. Since the relationship earns the player nothing in combat, keeping it up shows how much a player wants to.</p><h3 id="7-character-switching">7. Character Switching</h3><p>The player can move between Jason and Lucia at will, and the relationship goes better when both of them put in effort.</p><p><em>Therapeutic Parallel:</em> Perspective-taking and mutuality. A client can step into the partner's position and see how the relationship looks from there.</p><h2 id="why-gta-vi-in-therapy">Why GTA VI in Therapy</h2><p>GTA VI reaches adult players, many of them men, who tend to resist anything labeled self-care. It shows the payoff of small restorative actions right away, and it teaches a beginner-level breathing and attention practice in a format those players already trust. Its relationship system treats care as repeated small actions with feedback. It describes what actions do without moralizing, which suits demand-avoidant and shame-sensitive clients. And its two protagonists have records and are trying to build a life anyway.</p><h2 id="therapist-note">Therapist Note</h2><p>You don't need to play GTA VI in session. Most of its value comes from asking clients what they already do in the game and why. Start with the maintenance systems, which carry little risk and plenty of clinical material, and bring in the story only with clients it suits. Notice how the game talks to players: it explains what an action does and leaves the choice to them. That tone works in session too.</p><h1 id="part-ii-therapy-applications">Part II: Therapy Applications</h1><h2 id="depression-and-the-visible-reward">Depression and the Visible Reward</h2><p>Depression shrinks a person's world to tasks that take effort now and pay back later, if ever, in ways the depressed mind discounts. Showering, eating, and getting outside all fit that description. Behavioral activation breaks the cycle, but clients often have trouble noticing the improvement that follows an action.</p><p>GTA VI takes care of the noticing. Every shower pays out on the spot. A player who wouldn't shower for themselves on a bad day will shower for Jason because the Focus bar goes up. The gap between what a client does for a character and what they do for themselves is the clinical opening: they can act, and what they lack is feedback.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Buff mapping:</strong> Ask the client to list what restores Focus in the game, then what restores it in their own life. Most fill in the second list quickly. Point out that they already know what helps.</li><li><strong>Rendering the reward:</strong> Help the client keep a visible log of real-life restorative actions, written as buffs ("Showered, +2 Focus"). The format matters less than being able to see it.</li><li><strong>No-penalty framing:</strong> The game doesn't punish a skipped shower. Use that to recast a missed day as a missed bonus.</li></ol><p><strong>Practice Prompt</strong></p><p><em>"What do you do for your character that you've stopped doing for yourself? What does the game show you that real life doesn't?"</em></p><h2 id="breath-focus-and-distress-tolerance">Breath, Focus, and Distress Tolerance</h2><p>Plenty of clients have been told to "just breathe" by people who never showed them how. The meditation sessions teach the mechanics directly: breathe in on a held input, breathe out on release, follow the cue, let a thought go. The practice has a clear beginning and end, and it runs through the body.</p><p>The game also treats meditation as a performance skill, since Focus is what lets Jason slow time in a firefight. That framing helps with clients who dismiss mindfulness as soft or spiritual. For them, regulation becomes an edge.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Controller-to-body transfer:</strong> Ask clients who have done meditation spots to describe the rhythm, then practice the same breathing in session without the controller. Some clients like to hold their hands as if they were holding one.</li><li><strong>Focus as capacity:</strong> Use the Focus meter as a check-in. "Where's your Focus bar right now, empty to full?" gives you a quick read on capacity with little shame attached.</li><li><strong>Pre-mission breathing:</strong> Before a stressful real-world task, rehearse a short breathing sequence framed as filling the Focus bar before the mission.</li></ol><p><strong>Practice Prompt</strong></p><p><em>"When you meditated in the game, what did your body do? Could you do thirty seconds of that right now?"</em></p><h2 id="executive-function-and-the-daily-loop">Executive Function and the Daily Loop</h2><p>For clients with ADHD, burnout, or depression, the hardest part of self-maintenance is often sequencing: knowing what comes next and starting it. GTA VI supplies the structure that executive dysfunction takes away. The shower, bed, and fridge are all in the safehouse. The health app tells you whether you're rested, and the phone tells you what your partner needs.</p><p>Players learn a daily routine without anyone calling it a routine, and that routine can become a template for the client's own.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Safehouse design:</strong> Ask the client to describe their character's morning, then design a real-world "safehouse loop" with the same structure: one place, a short sequence, and a way to check it off.</li><li><strong>External health app:</strong> Help the client pick one real-world tracker for sleep, meals, or movement, and call it their health app. They check it once a day.</li><li><strong>Errand batching:</strong> Players often bundle Lucia's errands into one trip. Use that habit to practice bundling real tasks.</li></ol><p><strong>Practice Prompt</strong></p><p><em>"Your character never forgets to sleep because the game reminds them. What would have to remind you?"</em></p><h2 id="relationship-maintenance-and-bids-for-connection">Relationship Maintenance and Bids for Connection</h2><p>Gottman's research found that small, repeated responses to a partner's bids for attention predict whether a relationship lasts. Clients often understand this and lose track of it in practice, because real relationships don't keep a running score. Partners usually find out the relationship has cooled when someone finally says so.</p><p>GTA VI runs the same model with a visible score. Answer texts and run errands and the relationship improves; disappear for days and it sours. Keeping the relationship up earns nothing in combat, so the players who do it care about the characters.</p><p>The online backlash against these errands is useful clinically too. When a client says the relationship errands annoy them, get curious about that. The reaction may say something about how maintenance feels in their real relationships, whether that's a tax, being managed, or losing.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Bid tracking:</strong> For one week, have the client track bids from a partner, friend, or family member and note whether they turned toward, away, or against. Compare that with how they handle Lucia's texts.</li><li><strong>Errand reflection:</strong> Ask which errands the client runs for Lucia and why. Then ask which errands would mean something to the people in their life.</li><li><strong>Exploring the chore reaction:</strong> If a client is irritated by the relationship system, explore the irritation without correcting it. What does maintenance cost them? What did it cost in the family they grew up in?</li></ol><p><strong>Practice Prompt</strong></p><p><em>"You can check Lucia's relationship level any time. If you could check one real relationship today, which would it be, and what do you think it would say?"</em></p><h2 id="relational-trauma-and-the-pace-of-trust">Relational Trauma and the Pace of Trust</h2><p>For clients rebuilding trust after relational harm, especially harm from men, GTA VI offers a contained place to watch reliable care in action. Jason answers, shows up, brings what she asked for, and keeps doing it. The relationship improves gradually and slips with neglect, which is how trust tends to work.</p><p>The same system can activate clients who have been monitored or controlled, since a partner who gets upset when you don't text back is a familiar warning sign. The clinical task is helping the client tell reciprocal care apart from coercion, and the game gives them a low-stakes example to sort through.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Reliability mapping:</strong> Ask what makes Jason or Lucia a reliable partner in the game. Turn those behaviors into a list of green flags for real relationships.</li><li><strong>Care or control:</strong> Explore which parts of the relationship system feel like care and which feel like surveillance, and use that distinction to talk about relationships past and present.</li><li><strong>Paced trust:</strong> The relationship builds over many small interactions. Use that pace to normalize slow trust-building and to push back on pressure to trust someone fully before they've earned it.</li></ol><p><strong>Practice Prompt</strong></p><p><em>"What would a partner need to do, over and over, for you to start believing them?"</em></p><h2 id="demand-avoidance-and-information-over-instruction">Demand Avoidance and Information over Instruction</h2><p>GTA VI never tells the player to shower, sleep, meditate, or text Lucia back. It says what each action does and leaves the decision to the player. For clients with a demand-avoidant profile, including many autistic adults with PDA, that framing can decide whether they engage or shut down.</p><p>Clinicians can use the same approach: describe the effect and leave the choice with the client. In place of "You should try going for a walk," say "When people walk for ten minutes, here's what tends to happen to their mood."</p><p><strong>Therapy Use</strong></p><ol><li><strong>The information card:</strong> Rewrite a common recommendation as a neutral statement of its effect, styled like a game tooltip, and let the client decide whether to use it.</li><li><strong>Optional quests:</strong> Present all homework as optional side content, with the effect described and no penalty for skipping.</li><li><strong>Autonomy check:</strong> When a client resists an intervention, ask whether they're resisting the action itself or being told to do it. Change the framing before you drop the intervention.</li></ol><p><strong>Practice Prompt</strong></p><p><em>"The game never tells you to shower. It tells you what showering does. How does that land compared with being told?"</em></p><h2 id="second-chances-and-the-worst-chapter">Second Chances and the Worst Chapter</h2><p>Lucia starts the game just out of prison. Jason carries a bad discharge and a life he drifted into. On paper, both are defined by their records, and both are trying to build something anyway. For clients with criminal legal histories, military discharges, institutional stays, or any chapter that feels like it has swallowed their whole story, these characters give you a way in.</p><p>Narrative therapy asks clients to separate themselves from problem-saturated stories. GTA VI gives them two protagonists whose records leave a lot out, and asks the player to look after both.</p><p><strong>Therapy Use</strong></p><ol><li><strong>Thickening the story:</strong> Ask what the client knows about Jason or Lucia beyond their records. Then ask the same question about the client.</li><li><strong>Externalizing the record:</strong> Use the gap between a character's history and their choices to practice externalizing language, such as "the record" in place of "who I am."</li><li><strong>Small evidence:</strong> Lucia's relationship and stats grow through small daily actions. Help the client find small daily evidence of the person they're becoming.</li></ol><p><strong>Practice Prompt</strong></p><p><em>"If someone only knew Lucia from her prison file, what would they miss? What would they miss about you?"</em></p><h2 id="therapist-note-1">Therapist Note</h2><p>In all of these applications, the game works best as a mirror. You don't have to defend its violence or endorse its satire. Ask what the client does in the calmer parts of the game and why. The answers usually point to skills, values, and capacities the client already has, and your job is to name them and help the client use them outside the game.</p><h1 id="part-iii-practical-tools">Part III: Practical Tools</h1><h2 id="session-outlines-use-cases">Session Outlines &amp; Use Cases</h2><h3 id="1-the-morning-routine">1. The Morning Routine</h3><p><strong>Objective:</strong> Introduce behavioral activation through the client's existing play.</p><p><strong>Setup:</strong> Ask the client to describe a typical in-game morning for Jason or Lucia.</p><p><strong>In-Game Task:</strong> Between sessions, the client notices which restorative actions they take for their character and what each one gives back.</p><p><strong>Reflection:</strong></p><ul><li>Which actions do you never skip in the game?</li><li>Which of those do you skip in your own life?</li><li>What does the game show you that you don't see at home?</li></ul><h3 id="2-the-dock">2. The Dock</h3><p><strong>Objective:</strong> Teach paced breathing through the meditation mechanic.</p><p><strong>Setup:</strong> Ask whether the client has found any meditation spots. If not, describe the Chapter 1 balcony scene.</p><p><strong>In-Game Task:</strong> Complete one meditation session and pay attention to how the body responds.</p><p><strong>Reflection:</strong></p><ul><li>What did your breathing feel like by the end?</li><li>What did you notice when the game asked you to let a thought go?</li><li>Where could you practice this for a minute outside the game?</li></ul><h3 id="3-the-character-sheet">3. The Character Sheet</h3><p><strong>Objective:</strong> Build a real-life stat model of the client's capacities.</p><p><strong>Setup:</strong> Introduce a personal character sheet with Focus, Strength, and Cardio, plus any stats the client wants to add.</p><p><strong>In-Game Task:</strong> Compare the character's stats with the client's ratings of themselves.</p><p><strong>Reflection:</strong></p><ul><li>Which of your stats are strongest right now?</li><li>Which ones regenerate slowly, and why?</li><li>What one action would raise one stat this week?</li></ul><h3 id="4-the-unanswered-text">4. The Unanswered Text</h3><p><strong>Objective:</strong> Explore bids for connection and avoidance.</p><p><strong>Setup:</strong> Ask how the client handles Lucia's texts and calls.</p><p><strong>In-Game Task:</strong> Notice what happens to the relationship when texts go unanswered for a day.</p><p><strong>Reflection:</strong></p><ul><li>What made you answer her, or ignore her?</li><li>Who in your life is waiting on a reply right now?</li><li>What makes answering hard?</li></ul><h3 id="5-the-errand-list">5. The Errand List</h3><p><strong>Objective:</strong> Look at care as behavior and at the client's reaction to maintenance.</p><p><strong>Setup:</strong> Review the errands the relationship system offers, such as flowers, groceries, and home repairs.</p><p><strong>In-Game Task:</strong> Complete one errand and notice how it feels to do it.</p><p><strong>Reflection:</strong></p><ul><li>Did the errand feel like care, a chore, or something else?</li><li>Where did you learn how maintenance feels?</li><li>What errand would mean something to someone you love?</li></ul><h3 id="6-the-health-app">6. The Health App</h3><p><strong>Objective:</strong> Introduce sleep hygiene through the game's rest tracking.</p><p><strong>Setup:</strong> Talk about what the health app shows about rest and recovery.</p><p><strong>In-Game Task:</strong> For one week, keep the character well rested and track how play changes.</p><p><strong>Reflection:</strong></p><ul><li>How does the game respond when your character is tired?</li><li>How do you respond when you're tired?</li><li>What would your own health app say about this week?</li></ul><h3 id="7-the-switch">7. The Switch</h3><p><strong>Objective:</strong> Practice perspective-taking within a relationship.</p><p><strong>Setup:</strong> Point out that the relationship goes better when both characters contribute.</p><p><strong>In-Game Task:</strong> Spend a session playing mostly as the character the client uses less, starting interactions from that side.</p><p><strong>Reflection:</strong></p><ul><li>What did the relationship look like from the other side?</li><li>What did you notice about the character you usually play?</li><li>In your own relationships, whose side do you usually play?</li></ul><h3 id="8-the-day-off">8. The Day Off</h3><p><strong>Objective:</strong> Practice low-stimulation, regulating play and notice its effect.</p><p><strong>Setup:</strong> Discuss the difference between play that regulates and play that avoids.</p><p><strong>In-Game Task:</strong> Play one session using only restorative activities, such as meditation, fishing, the gym, and the shower, with no missions.</p><p><strong>Reflection:</strong></p><ul><li>How did your body feel compared with a session full of missions?</li><li>What did you miss, and what didn't you miss?</li><li>What would a real day off look like for you?</li></ul><h3 id="9-the-record">9. The Record</h3><p><strong>Objective:</strong> Use narrative therapy to separate identity from history.</p><p><strong>Setup:</strong> Discuss Jason's discharge and Lucia's prison time. Screen for personal relevance first.</p><p><strong>In-Game Task:</strong> Notice moments when the characters act in ways their records wouldn't predict.</p><p><strong>Reflection:</strong></p><ul><li>What do the characters' records leave out?</li><li>What does your own record, formal or informal, leave out?</li><li>What small action this week fits the person you're becoming?</li></ul><h3 id="session-focus-summary">Session Focus Summary</h3>
+<!--kg-card-begin: html-->
+<table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Core Skill</th>
+<th>Applicable Themes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Morning Routine</td>
+<td>Behavioral activation</td>
+<td>Depression, low motivation</td>
+</tr>
+<tr>
+<td>The Balcony</td>
+<td>Paced breathing</td>
+<td>Anxiety, distress tolerance</td>
+</tr>
+<tr>
+<td>The Character Sheet</td>
+<td>Self-assessment</td>
+<td>Burnout, self-awareness</td>
+</tr>
+<tr>
+<td>The Unanswered Text</td>
+<td>Responding to bids</td>
+<td>Avoidance, relationships</td>
+</tr>
+<tr>
+<td>The Errand List</td>
+<td>Care as behavior</td>
+<td>Relationship maintenance</td>
+</tr>
+<tr>
+<td>The Health App</td>
+<td>Sleep hygiene</td>
+<td>Fatigue, burnout</td>
+</tr>
+<tr>
+<td>The Switch</td>
+<td>Perspective-taking</td>
+<td>Couples, empathy</td>
+</tr>
+<tr>
+<td>The Day Off</td>
+<td>Regulating play</td>
+<td>Overstimulation, avoidance</td>
+</tr>
+<tr>
+<td>The Record</td>
+<td>Externalizing</td>
+<td>Shame, identity, second chances</td>
+</tr>
+</tbody>
+</table>
+<!--kg-card-end: html-->
+<h2 id="prompts-worksheets">Prompts &amp; Worksheets</h2><h3 id="1-the-buff-log">1. The Buff Log</h3><p><strong>Prompt:</strong> "What raises your Focus in real life?"</p><p><strong>Task:</strong> For one week, log each restorative action as a buff and give it a number for how much it helped.</p><p><strong>Reflection Questions:</strong></p><ul><li>Which buffs gave you the most?</li><li>Which were easiest to skip?</li><li>Did logging change what you did?</li></ul><h3 id="2-the-focus-inventory">2. The Focus Inventory</h3><p><strong>Prompt:</strong> "Where is your Focus bar right now?"</p><p><strong>Task:</strong> Rate your Focus from zero to ten three times a day and note what happened before each rating.</p><p><strong>Reflection Questions:</strong></p><ul><li>What drains your Focus fastest?</li><li>What refills it?</li><li>When is your Focus usually highest?</li></ul><h3 id="3-the-breath-count">3. The Breath Count</h3><p><strong>Prompt:</strong> "Breathe in on the hold. Breathe out on the release."</p><p><strong>Task:</strong> Practice the game's breathing rhythm for one minute a day. Hold your hands as if on a controller if that helps.</p><p><strong>Reflection Questions:</strong></p><ul><li>What changed in your body after a minute?</li><li>What thoughts showed up, and could you let one go?</li><li>When would this be most useful?</li></ul><h3 id="4-the-bid-tracker">4. The Bid Tracker</h3><p><strong>Prompt:</strong> "Who reached out to you today, and how did you respond?"</p><p><strong>Task:</strong> Track bids for connection for one week and mark each response as toward, away, or against.</p><p><strong>Reflection Questions:</strong></p><ul><li>Which relationships got the most responses?</li><li>What made it hard to turn toward a bid?</li><li>Which bid could you answer today?</li></ul><h3 id="5-the-relationship-check-in">5. The Relationship Check-In</h3><p><strong>Prompt:</strong> "If you could check a relationship level, what would it say?"</p><p><strong>Task:</strong> Pick three important relationships, rate each one, and list one small action that would raise each rating.</p><p><strong>Reflection Questions:</strong></p><ul><li>Which rating surprised you?</li><li>Which relationship has been neglected?</li><li>What would maintenance look like there?</li></ul><h3 id="6-the-rest-report">6. The Rest Report</h3><p><strong>Prompt:</strong> "Are you well rested?"</p><p><strong>Task:</strong> Track your sleep and your energy the next day for one week, written up as a health app report.</p><p><strong>Reflection Questions:</strong></p><ul><li>How did sleep affect your recovery the next day?</li><li>What got in the way of rest?</li><li>What would your character need from you to rest well?</li></ul><h3 id="7-the-chore-reaction-map">7. The Chore Reaction Map</h3><p><strong>Prompt:</strong> "How does maintenance feel to you?"</p><p><strong>Task:</strong> List five recurring tasks in your life and write the first feeling each one brings up.</p><p><strong>Reflection Questions:</strong></p><ul><li>Which tasks feel like care, and which feel like a tax?</li><li>Where did those feelings come from?</li><li>Could any of these tasks be reframed as a buff?</li></ul><h3 id="8-the-information-card">8. The Information Card</h3><p><strong>Prompt:</strong> "What does this action do?"</p><p><strong>Task:</strong> Write one helpful action as a game tooltip that only describes its effect, then decide whether to use it.</p><p><strong>Reflection Questions:</strong></p><ul><li>How did reading the effect feel compared with being told?</li><li>Did you choose to do it?</li><li>What other advice could you rewrite this way?</li></ul><h3 id="9-the-switch-sheet">9. The Switch Sheet</h3><p><strong>Prompt:</strong> "What does this look like from their side?"</p><p><strong>Task:</strong> Pick a recent conflict and describe it from the other person's position, as if you had switched characters.</p><p><strong>Reflection Questions:</strong></p><ul><li>What did you notice from their side?</li><li>What did they need that you missed?</li><li>What would you do differently now?</li></ul><h3 id="10-the-second-chapter">10. The Second Chapter</h3><p><strong>Prompt:</strong> "What does your record leave out?"</p><p><strong>Task:</strong> Write down what others might know about your worst chapter, then write what those facts leave out.</p><p><strong>Reflection Questions:</strong></p><ul><li>Which list feels more true?</li><li>What evidence of your second chapter already exists?</li><li>What small action could add to it this week?</li></ul><h3 id="worksheet-overview">Worksheet Overview</h3>
+<!--kg-card-begin: html-->
+<table>
+<thead>
+<tr>
+<th>Worksheet</th>
+<th>Theme</th>
+<th>Therapeutic Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Buff Log</td>
+<td>Visible reward</td>
+<td>Behavioral activation</td>
+</tr>
+<tr>
+<td>The Focus Inventory</td>
+<td>Capacity</td>
+<td>Self-monitoring</td>
+</tr>
+<tr>
+<td>The Breath Count</td>
+<td>Breath</td>
+<td>Regulation</td>
+</tr>
+<tr>
+<td>The Bid Tracker</td>
+<td>Connection</td>
+<td>Relationship skills</td>
+</tr>
+<tr>
+<td>The Relationship Check-In</td>
+<td>Maintenance</td>
+<td>Relational awareness</td>
+</tr>
+<tr>
+<td>The Rest Report</td>
+<td>Sleep</td>
+<td>Sleep hygiene</td>
+</tr>
+<tr>
+<td>The Chore Reaction Map</td>
+<td>Maintenance</td>
+<td>Emotional exploration</td>
+</tr>
+<tr>
+<td>The Information Card</td>
+<td>Autonomy</td>
+<td>Demand avoidance</td>
+</tr>
+<tr>
+<td>The Switch Sheet</td>
+<td>Perspective</td>
+<td>Empathy, conflict repair</td>
+</tr>
+<tr>
+<td>The Second Chapter</td>
+<td>Identity</td>
+<td>Narrative therapy</td>
+</tr>
+</tbody>
+</table>
+<!--kg-card-end: html-->
+<h2 id="therapist-note-2">Therapist Note</h2><p>Let clients fill these out in their own game language. If a client calls a walk a "Cardio session" or a nap "regen," use their words. The point is for skills practiced on Jason and Lucia to carry over, in the client's own terms, into the client's life.</p><h1 id="closing-summary-the-life-you-keep-up">Closing Summary: The Life You Keep Up</h1><p>Grand Theft Auto VI is loud, violent, and satirical, and it was built for spectacle. It also asks players to shower, sleep, breathe, answer the text, bring home the groceries, and keep doing all of it.</p><p>And players do. They look after two people with records and few options because the game shows them, in numbers, what that care gives back. Players clearly can take care of a person; the game just made the results visible.</p><p>Therapy can make the results visible too, by helping clients watch their own bar fill.</p>
+        </section>
+
+    </article>
+
+
+</main>
+
+
+            <section class="gh-container is-grid gh-outer" data-nosnippet>
+                <div class="gh-container-inner gh-inner">
+                    <h2 class="gh-container-title">Read more</h2>
+                    <div class="gh-feed">
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/e1beb933-1151-472f-a151-83f3db0bbd63.png"
+                    alt="Rockstar Accidentally Wrote a Therapy Homework Assignment"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/gta-vi-therapy-homework/">Rockstar Accidentally Wrote a Therapy Homework Assignment</a></h3>
+                    <p class="gh-card-excerpt is-body">GTA VI asks players to shower, breathe, and pick up groceries for someone they love. The community meltdown over it says a lot about how hard maintenance gets when nobody shows you the payoff.
+
+
+The Self-Own of the Year
+
+Grand Theft Auto VI came out on November 19. Within</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-29">29 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/1a1d14f947785-screenshotUrl.jpeg 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/1a1d14f947785-screenshotUrl.jpeg"
+                    alt="You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/you-cant-save-everyone/">You Can&#x27;t Save Everyone: What Choice-Based Horror Teaches About Imperfect Decisions</a></h3>
+                    <p class="gh-card-excerpt is-body">The designer&#39;s trap
+
+Eight friends go up a mountain for a winter weekend. In Until Dawn, every one of them can make it to sunrise, and every one of them can die. Supermassive Games put the perfect night in the code and then made it nearly impossible to</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-12">12 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/11/mmi9v5kwlfi81.png 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/11/mmi9v5kwlfi81.png 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/11/mmi9v5kwlfi81.png 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/11/mmi9v5kwlfi81.png 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/11/mmi9v5kwlfi81.png 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/11/mmi9v5kwlfi81.png 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/11/mmi9v5kwlfi81.png"
+                    alt="What the Save File Knows: Reading Strength in the Games Clients Choose"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/what-the-save-file-knows/">What the Save File Knows: Reading Strength in the Games Clients Choose</a></h3>
+                    <p class="gh-card-excerpt is-body">Somewhere on your caseload there&#39;s a client who has died to the same boss four hundred times, with the same sword at the same fog gate, under a YOU DIED screen in letters the size of their hope. Every time, they picked the controller back up and walked</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-11-06">06 Nov 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                            <article class="gh-card post">
+    <div class="gh-card-link">
+            <figure class="gh-card-image">
+                <img
+                    srcset="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w160/format/webp/2026/09/ar6fap.webp 160w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w320/format/webp/2026/09/ar6fap.webp 320w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/format/webp/2026/09/ar6fap.webp 600w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w960/format/webp/2026/09/ar6fap.webp 960w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w1200/format/webp/2026/09/ar6fap.webp 1200w,
+                            https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w2000/format/webp/2026/09/ar6fap.webp 2000w"
+                    sizes="auto, (max-width: 1199px) 100vw, 980px"
+                    src="https://storage.ghost.io/c/48/58/48581394-8158-4a63-8da4-b7fb9faa5ea4/content/images/size/w600/2026/09/ar6fap.webp"
+                    alt="The Clock Doesn&#x27;t Care If You&#x27;re Nice: Blood of the Dawnwalker and the Practice of Disappointing People"
+                    loading="lazy"
+                >
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title"><a class="gh-card-title-link" href="/blood-of-the-dawnwalker-disappointing-people/">The Clock Doesn&#x27;t Care If You&#x27;re Nice: Blood of the Dawnwalker and the Practice of Disappointing People</a></h3>
+                    <p class="gh-card-excerpt is-body">The Approval We Perform
+
+I have never completed a Renegade playthrough of the Mass Effect Trilogy. I have tried, more times than I can recall, and every time I abandoned the run somewhere in the first hours of gameplay, overwhelmed by the weight of being disliked, of being &quot;mean.</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Cort</span>
+                    <time class="gh-card-date" datetime="2026-09-03">03 Sep 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </div>
+</article>
+                    </div>
+                </div>
+            </section>
+
+    
+    <footer class="gh-footer gh-outer">
+    <div class="gh-footer-inner gh-inner">
+
+                <section class="gh-footer-signup">
+                    <h2 class="gh-footer-signup-header is-title">
+                        Subscribe to Game World Therapy
+                    </h2>
+                    <p class="gh-footer-signup-subhead is-body">
+                        Game World Therapy explores how video games can support mental health, grounding, and self-understanding. 
+                    </p>
+                    <form class="gh-form" data-members-form>
+    <input class="gh-form-input" id="footer-email" name="email" type="email" placeholder="jamie@example.com" required data-members-email>
+    <button class="gh-button" type="submit" aria-label="Subscribe">
+        <span><span>Subscribe</span> <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg></span>
+        <svg xmlns="http://www.w3.org/2000/svg" height="24" width="24" viewBox="0 0 24 24">
+    <g stroke-linecap="round" stroke-width="2" fill="currentColor" stroke="none" stroke-linejoin="round" class="nc-icon-wrapper">
+        <g class="nc-loop-dots-4-24-icon-o">
+            <circle cx="4" cy="12" r="3"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <circle cx="20" cy="12" r="3"></circle>
+        </g>
+        <style data-cap="butt">
+            .nc-loop-dots-4-24-icon-o{--animation-duration:0.8s}
+            .nc-loop-dots-4-24-icon-o *{opacity:.4;transform:scale(.75);animation:nc-loop-dots-4-anim var(--animation-duration) infinite}
+            .nc-loop-dots-4-24-icon-o :nth-child(1){transform-origin:4px 12px;animation-delay:-.3s;animation-delay:calc(var(--animation-duration)/-2.666)}
+            .nc-loop-dots-4-24-icon-o :nth-child(2){transform-origin:12px 12px;animation-delay:-.15s;animation-delay:calc(var(--animation-duration)/-5.333)}
+            .nc-loop-dots-4-24-icon-o :nth-child(3){transform-origin:20px 12px}
+            @keyframes nc-loop-dots-4-anim{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1)}}
+        </style>
+    </g>
+</svg>        <span>Email sent</span>
+    </button>
+    <p data-members-error></p>
+</form>
+                </section>
+
+        <div class="gh-social-links">
+        </div>
+
+        <div class="gh-footer-bar">
+            <span class="gh-footer-logo is-title">
+                    Game World Therapy
+            </span>
+            <nav class="gh-footer-menu">
+                <ul class="nav">
+    <li class="nav-sign-up"><a href="#/portal/">Sign up</a></li>
+</ul>
+
+            </nav>
+            <div class="gh-footer-copyright">
+                Powered by <a href="https://ghost.org/" target="_blank" rel="noopener">Ghost</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+    
+</div>
+
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+
+    <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/assets/built/source.js?v=33sa4-qy5thAFPQH"></script>
+
+
+
+</body>
+</html>
