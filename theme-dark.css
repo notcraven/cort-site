@@ -136,3 +136,5 @@ html[data-theme="dark"] .gwt-filter button { background: var(--dk-card); color: 
 html[data-theme="dark"] .gwt-filter button[aria-pressed="true"] { background: #FFD83B; color: #141414; }
 html[data-theme="dark"] .gwt-filter button:focus-visible,
 html[data-theme="dark"] .table-wrap:focus-visible { outline-color: var(--dk-lav); }
+html[data-theme="dark"] .gwt-about summary::after { border-color: var(--edge); }
+html[data-theme="dark"] .gwt-about summary:focus-visible { outline-color: var(--dk-lav); }

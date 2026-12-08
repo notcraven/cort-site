@@ -183,6 +183,12 @@ GWT_CSS = """
 .gwt-filter button{min-height:48px;padding:0 20px;background:#FFFFFF;color:#141414;border:3px solid #141414;box-shadow:4px 4px 0 #141414;font:900 16px 'Nunito',system-ui,sans-serif;letter-spacing:.5px;text-transform:uppercase;cursor:pointer}
 .gwt-filter button[aria-pressed="true"]{background:#FFD83B}
 .gwt-filter button:focus-visible,.table-wrap:focus-visible{outline:4px solid #7B4AE2;outline-offset:3px}
+.gwt-about summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 30px;cursor:pointer;list-style:none;min-height:48px}
+.gwt-about summary::-webkit-details-marker{display:none}
+.gwt-about summary::after{content:"";flex:none;width:36px;height:36px;border:3px solid #141414;background:linear-gradient(currentColor,currentColor) center/16px 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 16px no-repeat}
+.gwt-about[open] summary::after{background:linear-gradient(currentColor,currentColor) center/16px 3px no-repeat}
+.gwt-about summary:focus-visible{outline:4px solid #7B4AE2;outline-offset:3px}
+.gwt-about-body{padding:0 30px 28px}
 .gwt-intro p{margin:0 0 16px;font-size:18px;line-height:1.7}
 .gwt-intro p:last-child{margin:0}
 .gwt-intro hr{border:0;border-top:3px dashed #141414;margin:22px 0}
@@ -274,8 +280,9 @@ def build_gwt(head, tail):
             f'<h1 style="margin: 0; background: #FFD83B; border: 5px solid #141414; box-shadow: 10px 10px 0 #141414; padding: 14px 32px; font-family: {B}; font-weight: 400; font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: 2px; transform: rotate(-2deg)">{GWT_NAME.upper()}</h1>\n'
             f'<p style="margin: 0; background: #FFF8E7; border: 3px solid #141414; padding: 14px 20px; font-size: 19px; line-height: 1.6; max-width: 720px; font-weight: 600">{GWT_TAGLINE}</p>\n'
             f'</div>\n</section>')
-    about_box = (f'<div class="gwt-intro" style="background: #FFFFFF; border: 4px solid #141414; box-shadow: 8px 8px 0 #141414; padding: 28px 30px">'
-                 f'<h2 style="margin: 0 0 14px; font-family: {B}; font-weight: 400; font-size: 34px; letter-spacing: 1px; line-height: 1.05">ABOUT THIS BLOG</h2>\n{about}</div>') if about else ""
+    about_box = (f'<details class="gwt-intro gwt-about" style="background: #FFFFFF; border: 4px solid #141414; box-shadow: 8px 8px 0 #141414">'
+                 f'<summary><h2 style="margin: 0; font-family: {B}; font-weight: 400; font-size: 34px; letter-spacing: 1px; line-height: 1.05">ABOUT THIS BLOG</h2></summary>\n'
+                 f'<div class="gwt-about-body">\n{about}</div></details>') if about else ""
     filt = (f'<div style="display: flex; flex-direction: column; gap: 14px">'
             f'<div id="gwt-filter" class="gwt-filter" role="group" aria-label="Show posts" hidden>'
             f'<button type="button" data-show="all" aria-pressed="true">All posts ({len(posts)})</button>'
