@@ -46,7 +46,7 @@ Yes. If you usually see me in person, we can switch to telehealth when getting t
 
 ### What if I'm too sick for a session?
 
-I'm flexible about illness. Let me know as soon as you can, and we'll reschedule or switch to telehealth.
+If you see me in person, I always offer the option to switch to telehealth. Let me know as soon as you can.
 
 ### Will therapy focus only on my illness?
 
