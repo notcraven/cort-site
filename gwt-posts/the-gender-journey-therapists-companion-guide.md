@@ -19,7 +19,7 @@ Modern character creators allow players to experiment with appearance, pronouns,
 
 For therapists, this makes games a profoundly flexible medium for identity work. They transform abstract internal experiences such as self-concept, dysphoria, euphoria, and congruence into visual, interactive forms. What might feel too vulnerable to name aloud can be safely expressed through avatar creation, roleplay, and narrative experimentation.
 
-Where traditional therapy relies on talk, games provide touch. The client can sculpt, modify, and move through identity, not just describe it.
+Where traditional therapy relies on talk, games provide touch. The client can sculpt, modify, and move through identity as well as describe it.
 
 ### Part I: Game Foundations
 
@@ -67,7 +67,7 @@ Practice prompt:
 
 #### Section 4. Narrative Roleplay and Story Agency
 
-In single-player RPGs, choices define not only the outcome but the protagonist’s moral and social identity. For trans and gender-expansive players, this agency can mirror real-life processes of self-determination: deciding how to be seen and how to respond to others’ perceptions.
+In single-player RPGs, choices define the protagonist’s moral and social identity along with the outcome. For trans and gender-expansive players, this agency can mirror real-life processes of self-determination: deciding how to be seen and how to respond to others’ perceptions.
 
 Games that acknowledge the player’s identity in dialogue, such as *Baldur’s Gate 3* or *The Veilguard*, can help clients process experiences of social recognition or misgendering. Even when games fail to affirm, those absences can be therapeutically valuable, providing a contained setting to process invalidation safely.
 
@@ -104,7 +104,7 @@ Guiding prompt:
 
 #### The Body as Safe Territory
 
-For clients exploring gender identity, embodiment can carry both longing and distress. Video games offer a contained world where the body can become familiar again. Creating and controlling an avatar provides structure, predictability, and agency. The sensory qualities of play—music, motion, rhythm, and environment—can regulate arousal and support grounding during moments of dysphoria or anxiety.
+For clients exploring gender identity, embodiment can carry both longing and distress. Video games offer a contained world where the body can become familiar again. Creating and controlling an avatar provides structure, predictability, and agency. The sensory qualities of play (music, motion, rhythm, and environment), can regulate arousal and support grounding during moments of dysphoria or anxiety.
 
 Games with open exploration, gentle soundscapes, or rhythmic mechanics allow clients to reconnect with their bodies through safe engagement. When the player moves their avatar with intention, the act of digital embodiment mirrors mindful presence.
 
@@ -222,7 +222,7 @@ Games can also surface grief, frustration, or shame about past invalidation. Unl
 
 #### Integration and Future Vision
 
-The ultimate goal of using games for gender exploration is not to escape but to integrate. When clients begin to carry the sense of authenticity they feel in-game into their daily life, the digital self becomes a rehearsal for the real one.
+The ultimate goal of using games for gender exploration is integration. When clients begin to carry the sense of authenticity they feel in-game into their daily life, the digital self becomes a rehearsal for the real one.
 
 **Therapy Use:**
 
@@ -240,14 +240,14 @@ The ultimate goal of using games for gender exploration is not to escape but to 
 
 ### Section 9. Session Outlines and Use Cases
 
-The following outlines are designed to help therapists integrate video games into sessions focused on gender identity exploration, embodiment, and affirmation. Each can be adapted for in-person or telehealth sessions and used for in-session play, reflective discussion, or between-session journaling. The goal is not simply to play but to translate in-game experiences into meaningful self-understanding.
+The following outlines are designed to help therapists integrate video games into sessions focused on gender identity exploration, embodiment, and affirmation. Each can be adapted for in-person or telehealth sessions and used for in-session play, reflective discussion, or between-session journaling. The goal is to translate in-game experiences into meaningful self-understanding, with play as the way in.
 
 Each outline includes:
 
-- **Objective** – the therapeutic goal or theme
-- **Setup** – how to prepare the session
-- **In-Game Task** – what the client does during play
-- **Reflection** – processing questions for debrief
+- **Objective**: the therapeutic goal or theme
+- **Setup**: how to prepare the session
+- **In-Game Task**: what the client does during play
+- **Reflection**: processing questions for debrief
 
 #### 1. The Mirror of Self
 
@@ -429,7 +429,7 @@ The following worksheets translate in-game exploration into tangible reflection 
 
 ### Closing Summary
 
-The therapeutic potential of video games lies not in escape but in embodiment. Games allow clients to see and feel versions of themselves that may not yet be visible in the real world. By creating, moving, and being recognized within digital spaces, players learn that authenticity can be practiced.
+The therapeutic potential of video games lies in embodiment more than escape. Games allow clients to see and feel versions of themselves that may not yet be visible in the real world. By creating, moving, and being recognized within digital spaces, players learn that authenticity can be practiced.
 
 For trans and gender-expansive clients, this practice is powerful. Each character created, each world explored, becomes a small act of reclamation. Through play, clients rehearse agency, safety, and joy until those experiences become real enough to carry into daily life.
 

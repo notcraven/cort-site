@@ -51,7 +51,7 @@ Many clients live in their own version of Leonida, overstimulated and online and
 
 ### Core Gameplay Loop
 
-**Wake. Restore. Connect. Work. Come home.**
+#### Wake. Restore. Connect. Work. Come home.
 
 A typical in-game day mixes restoration (showering, sleeping, eating, and drinking consumables that refill Focus), training (gym sessions, running, swimming, cycling, and kayaking for Strength and Cardio), practice (meditation spots, basketball, fishing, golf, and pool for Focus), connection (texts, dates, and errands for your partner, such as flowers, groceries, and repairs around the house), and work (missions, heists, and the criminal economy).
 
@@ -127,13 +127,13 @@ Depression shrinks a person's world to tasks that take effort now and pay back l
 
 GTA VI takes care of the noticing. Every shower pays out on the spot. A player who wouldn't shower for themselves on a bad day will shower for Jason because the Focus bar goes up. The gap between what a client does for a character and what they do for themselves is the clinical opening: they can act, and what they lack is feedback.
 
-**Therapy Use**
+#### Therapy Use
 
 1. **Buff mapping:** Ask the client to list what restores Focus in the game, then what restores it in their own life. Most fill in the second list quickly. Point out that they already know what helps.
 2. **Rendering the reward:** Help the client keep a visible log of real-life restorative actions, written as buffs ("Showered, +2 Focus"). The format matters less than being able to see it.
 3. **No-penalty framing:** The game doesn't punish a skipped shower. Use that to recast a missed day as a missed bonus.
 
-**Practice Prompt**
+#### Practice Prompt
 
 *"What do you do for your character that you've stopped doing for yourself? What does the game show you that real life doesn't?"*
 
@@ -143,13 +143,13 @@ Plenty of clients have been told to "just breathe" by people who never showed th
 
 The game also treats meditation as a performance skill, since Focus is what lets Jason slow time in a firefight. That framing helps with clients who dismiss mindfulness as soft or spiritual. For them, regulation becomes an edge.
 
-**Therapy Use**
+#### Therapy Use
 
 1. **Controller-to-body transfer:** Ask clients who have done meditation spots to describe the rhythm, then practice the same breathing in session without the controller. Some clients like to hold their hands as if they were holding one.
 2. **Focus as capacity:** Use the Focus meter as a check-in. "Where's your Focus bar right now, empty to full?" gives you a quick read on capacity with little shame attached.
 3. **Pre-mission breathing:** Before a stressful real-world task, rehearse a short breathing sequence framed as filling the Focus bar before the mission.
 
-**Practice Prompt**
+#### Practice Prompt
 
 *"When you meditated in the game, what did your body do? Could you do thirty seconds of that right now?"*
 
@@ -159,13 +159,13 @@ For clients with ADHD, burnout, or depression, the hardest part of self-maintena
 
 Players learn a daily routine without anyone calling it a routine, and that routine can become a template for the client's own.
 
-**Therapy Use**
+#### Therapy Use
 
 1. **Safehouse design:** Ask the client to describe their character's morning, then design a real-world "safehouse loop" with the same structure: one place, a short sequence, and a way to check it off.
 2. **External health app:** Help the client pick one real-world tracker for sleep, meals, or movement, and call it their health app. They check it once a day.
 3. **Errand batching:** Players often bundle Lucia's errands into one trip. Use that habit to practice bundling real tasks.
 
-**Practice Prompt**
+#### Practice Prompt
 
 *"Your character never forgets to sleep because the game reminds them. What would have to remind you?"*
 
@@ -177,13 +177,13 @@ GTA VI runs the same model with a visible score. Answer texts and run errands an
 
 The online backlash against these errands is useful clinically too. When a client says the relationship errands annoy them, get curious about that. The reaction may say something about how maintenance feels in their real relationships, whether that's a tax, being managed, or losing.
 
-**Therapy Use**
+#### Therapy Use
 
 1. **Bid tracking:** For one week, have the client track bids from a partner, friend, or family member and note whether they turned toward, away, or against. Compare that with how they handle Lucia's texts.
 2. **Errand reflection:** Ask which errands the client runs for Lucia and why. Then ask which errands would mean something to the people in their life.
 3. **Exploring the chore reaction:** If a client is irritated by the relationship system, explore the irritation without correcting it. What does maintenance cost them? What did it cost in the family they grew up in?
 
-**Practice Prompt**
+#### Practice Prompt
 
 *"You can check Lucia's relationship level any time. If you could check one real relationship today, which would it be, and what do you think it would say?"*
 
@@ -193,13 +193,13 @@ For clients rebuilding trust after relational harm, especially harm from men, GT
 
 The same system can activate clients who have been monitored or controlled, since a partner who gets upset when you don't text back is a familiar warning sign. The clinical task is helping the client tell reciprocal care apart from coercion, and the game gives them a low-stakes example to sort through.
 
-**Therapy Use**
+#### Therapy Use
 
 1. **Reliability mapping:** Ask what makes Jason or Lucia a reliable partner in the game. Turn those behaviors into a list of green flags for real relationships.
 2. **Care or control:** Explore which parts of the relationship system feel like care and which feel like surveillance, and use that distinction to talk about relationships past and present.
 3. **Paced trust:** The relationship builds over many small interactions. Use that pace to normalize slow trust-building and to push back on pressure to trust someone fully before they've earned it.
 
-**Practice Prompt**
+#### Practice Prompt
 
 *"What would a partner need to do, over and over, for you to start believing them?"*
 
@@ -209,13 +209,13 @@ GTA VI never tells the player to shower, sleep, meditate, or text Lucia back. It
 
 Clinicians can use the same approach: describe the effect and leave the choice with the client. In place of "You should try going for a walk," say "When people walk for ten minutes, here's what tends to happen to their mood."
 
-**Therapy Use**
+#### Therapy Use
 
 1. **The information card:** Rewrite a common recommendation as a neutral statement of its effect, styled like a game tooltip, and let the client decide whether to use it.
 2. **Optional quests:** Present all homework as optional side content, with the effect described and no penalty for skipping.
 3. **Autonomy check:** When a client resists an intervention, ask whether they're resisting the action itself or being told to do it. Change the framing before you drop the intervention.
 
-**Practice Prompt**
+#### Practice Prompt
 
 *"The game never tells you to shower. It tells you what showering does. How does that land compared with being told?"*
 
@@ -225,13 +225,13 @@ Lucia starts the game just out of prison. Jason carries a bad discharge and a li
 
 Narrative therapy asks clients to separate themselves from problem-saturated stories. GTA VI gives them two protagonists whose records leave a lot out, and asks the player to look after both.
 
-**Therapy Use**
+#### Therapy Use
 
 1. **Thickening the story:** Ask what the client knows about Jason or Lucia beyond their records. Then ask the same question about the client.
 2. **Externalizing the record:** Use the gap between a character's history and their choices to practice externalizing language, such as "the record" in place of "who I am."
 3. **Small evidence:** Lucia's relationship and stats grow through small daily actions. Help the client find small daily evidence of the person they're becoming.
 
-**Practice Prompt**
+#### Practice Prompt
 
 *"If someone only knew Lucia from her prison file, what would they miss? What would they miss about you?"*
 
