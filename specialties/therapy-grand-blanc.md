@@ -20,7 +20,7 @@ In-person sessions and insurance, including Michigan Medicaid, go through Cresce
 ## [aside] When I'm available
 
 - **In person:** Tuesdays and Thursdays, 9 AM to 2 PM
-- **Telehealth:** Mondays and Fridays, 9 AM to 5 PM, plus Tuesdays and Thursdays, 3 PM to 6 PM
+- **Telehealth:** Mondays and Fridays, 9 AM to 5 PM
 - Times are session start times. Adults 18 and older.
 
 ## [checks] Who I work with
