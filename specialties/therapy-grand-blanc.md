@@ -13,7 +13,7 @@ cta: Ready to start?
 
 I see clients in person on Tuesdays and Thursdays at Crescent Counseling in Grand Blanc. It's an easy drive from Flint, Fenton, Davison, Holly, Swartz Creek, Goodrich, and Clarkston. On other days, and for anyone farther away, I see clients by telehealth anywhere in Michigan.
 
-In-person sessions and insurance, including Michigan Medicaid, go through Crescent Counseling. Just tell me you'd like to meet in person, and I'll handle the scheduling.
+I take several insurance plans, including Michigan Medicaid, billed through Crescent Counseling. Just tell me you'd like to meet in person, and I'll handle the scheduling.
 
 > Not sure whether in person or telehealth fits you better? We can talk it through during your free consult.
 
@@ -38,7 +38,7 @@ In-person sessions are at Crescent Counseling in Grand Blanc. I'll send you the 
 
 ### Do you take insurance for in-person sessions?
 
-Yes. Insurance, including Michigan Medicaid, is available for in-person sessions through Crescent Counseling. Coverage depends on your plan, so it's a good idea to check with your insurer.
+Yes. I take several plans, including Michigan Medicaid, billed through Crescent Counseling. [See the full list and self-pay fees](services.html). Coverage depends on your plan, so it's a good idea to check with your insurer.
 
 ### Can I do telehealth instead?
 
