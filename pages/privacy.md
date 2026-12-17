@@ -6,7 +6,7 @@ eyebrow: Effective [EFFECTIVE DATE]
 ---
 **This notice describes how medical information about you may be used and disclosed and how you can get access to this information. Please review it carefully.**
 
-This notice applies to services provided through Creative Mode Counseling, the independent telehealth practice of Cort Craven, LLPC. Services you receive through Crescent Counseling are covered by Crescent Counseling's own notice.
+This notice applies to services I provide through Creative Mode Counseling, such as letters of support for gender-affirming surgery. Therapy sessions are provided through Crescent Counseling and are covered by Crescent Counseling's own notice.
 
 ## My responsibilities
 

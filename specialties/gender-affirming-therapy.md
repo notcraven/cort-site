@@ -42,7 +42,7 @@ I'm a trans man, so I know a lot of this from the inside. I also know my experie
 
 ### Do you write letters for gender-affirming surgery?
 
-For self-pay telehealth clients, I write letters of support after we've worked together for at least six months. If you need a letter sooner, I keep a list of trusted therapists who write them after a single session, and I'm glad to connect you. [Read the full answer](services.html#surgery-letters).
+I write letters of support after we've worked together for at least six months. If you need a letter sooner, I keep a list of trusted therapists who write them after a single session, and I'm glad to connect you. [Read the full answer](services.html#surgery-letters).
 
 ### Will you diagnose me with gender dysphoria?
 
