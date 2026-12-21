@@ -8,7 +8,7 @@ My therapist sent me a list of grief journal prompts to work on between sessions
 
 I sat with that list for hours.
 
-An embarrassing amount of that time went to one word. People talk about celebrating someone's memory constantly: at funerals, in sympathy cards, on nearly every grief worksheet. What does that even mean? Celebrate how? With what? Someone died. What, exactly, was I supposed to be throwing a party for?
+An embarrassing amount of that time went to one word. People talk about celebrating someone's memory constantly: at funerals, in sympathy cards, on nearly every grief worksheet. I knew what the word meant. What I couldn't get past was why. They're dead. How is celebrating them supposed to help me? Nobody ever says what it's for, and I can't make myself do something when I don't know what it's for.
 
 The rest went to trying to do it right. How long was an answer supposed to be? If I couldn't find grief anywhere in my body, had I failed the prompt, or was I failing at grief? If a memory prompt assumed a warm relationship and the honest answer was a blank, was a blank allowed? What, specifically, did a finished prompt look like?
 
