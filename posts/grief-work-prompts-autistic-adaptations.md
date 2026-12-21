@@ -39,7 +39,7 @@ That question is what finally let me start. Once I knew there was no move that p
 - Every original prompt in a table with why it might fail and an adapted version, across seven sections: daily check-ins, body and mind, memory, forgiveness, continuing bonds, support systems, and the mantra
 - General adaptations you can apply to any grief worksheet
 
-[Download Grief Work Prompts: Autistic Client Adaptations (PDF, 7 pages, 910 KB)](downloads/grief-work-prompts-autistic-adaptations.pdf)
+[Download Grief Work Prompts: Autistic Client Adaptations (PDF, 7 pages, 913 KB)](downloads/grief-work-prompts-autistic-adaptations.pdf)
 
 The original prompts are from Asma Rehman, LPC, "32 Journal Prompts for Grieving and Loss" (Grief Recovery Center, 2021). The adaptations are mine.
 
