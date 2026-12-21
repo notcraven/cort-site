@@ -41,11 +41,15 @@ That question is what finally let me start. Once I knew there was no move that p
 
 [Download Grief Work Prompts: Autistic Client Adaptations (PDF, 7 pages, 913 KB)](downloads/grief-work-prompts-autistic-adaptations.pdf)
 
+There is also a client version to hand out. It has the same rewritten prompts, addressed to the client, with the ground rules up front, one line on what each prompt is for, and space to write. It leaves out the clinical notes and the original wording.
+
+[Download Grief Work Prompts: A Worksheet You Can Finish (client version, PDF, 6 pages, 440 KB)](downloads/grief-work-prompts-client-worksheet.pdf)
+
 The original prompts are from Asma Rehman, LPC, "32 Journal Prompts for Grieving and Loss" (Grief Recovery Center, 2021). The adaptations are mine.
 
 ## Using it with clients
 
-Give clients the ground rules page along with the prompts. The rules do most of the work; the rewritten prompts only hold up because the standard is stated.
+Make sure clients get the ground rules along with the prompts; the client version opens with them. The rules do most of the work, and the rewritten prompts only hold up because the standard is stated.
 
 Treat blanks and flat answers as information. "Nowhere I can detect" on a body scan prompt is a finding about interoception, and it is useful in session. A thin answer during a low-capacity week tells you about capacity.
 
