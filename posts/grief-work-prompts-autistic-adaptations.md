@@ -41,9 +41,9 @@ That question is what finally let me start. Once I knew there was no move that p
 
 [Download Grief Work Prompts: Autistic Client Adaptations (PDF, 7 pages, 913 KB)](downloads/grief-work-prompts-autistic-adaptations.pdf)
 
-There is also a client version to hand out. It has the same rewritten prompts, addressed to the client, with the ground rules up front, one line on what each prompt is for, and space to write. It leaves out the clinical notes and the original wording.
+There is also a client version to hand out. It has the same rewritten prompts, addressed to the client, with the ground rules up front and a line on what most prompts are for. It leaves out the clinical notes and the original wording. It is a fillable PDF, so clients can type their answers and check boxes on a computer, or print it and write by hand.
 
-[Download Grief Work Prompts: A Worksheet You Can Finish (client version, PDF, 6 pages, 440 KB)](downloads/grief-work-prompts-client-worksheet.pdf)
+[Download Grief Work Prompts: A Worksheet You Can Finish (fillable client version, PDF, 6 pages, 446 KB)](downloads/grief-work-prompts-client-worksheet.pdf)
 
 The original prompts are from Asma Rehman, LPC, "32 Journal Prompts for Grieving and Loss" (Grief Recovery Center, 2021). The adaptations are mine.
 
