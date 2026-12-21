@@ -12,7 +12,7 @@ An embarrassing amount of that time went to one word. People talk about celebrat
 
 The rest went to trying to do it right. How long was an answer supposed to be? If I couldn't find grief anywhere in my body, had I failed the prompt, or was I failing at grief? If a memory prompt assumed a warm relationship and the honest answer was a blank, was a blank allowed? What, specifically, did a finished prompt look like?
 
-Nobody had told me the rules, and I couldn't start until I knew them. Every prompt asked me to guess what the writer meant, then guess what kind of answer counted, then worry about whether I had guessed well. The worrying used up the same energy the answers needed.
+The prompts came with no rules, and I couldn't start the work until I knew the rules. Every prompt asked me to guess what the writer meant, then guess what kind of answer counted, then worry about whether I had guessed well. The worrying used up the same energy the answers needed.
 
 Eventually I saw that the prompts were written for a brain that reads "celebrate" as shorthand, that has feelings arriving already labeled, and that can live with an open question that has no finish line. Mine works differently. So I stopped trying to answer the list as written and rebuilt it into something I could complete.
 
