@@ -46,7 +46,7 @@ I don't provide autism or ADHD assessments. I work with you whether you're forma
 
 ### What's Decoding Emotion?
 
-It's my book, a pattern-based guide to understanding emotions written for autistic people. Some clients use it alongside therapy, but you don't need to read it to work with me. It's available in [paperback](https://www.amazon.com/Decoding-Emotion-Pattern-Based-Autistic-People/dp/B0DS95QVDZ) and [Kindle](https://www.amazon.com/Decoding-Emotion-Pattern-Based-Autistic-People-ebook/dp/B0DS95QMBR).
+It's my book, a pattern-based guide to understanding emotions written for autistic people. Some clients use it alongside therapy, but you don't need to read it to work with me. It's available in [paperback](https://www.amazon.com/Decoding-Emotion-Pattern-Based-Autistic-People/dp/B0DS95QVDZ) and [Kindle](https://www.amazon.com/Decoding-Emotion-Pattern-Based-Autistic-People-ebook/dp/B0DS95QMBR). There's also a [self-paced course based on the book](https://emotions.creativemodecounseling.com/).
 
 ### What if I'm not sure I'm neurodivergent?
 
