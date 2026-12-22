@@ -12,7 +12,7 @@ cta: Let's talk
 
 Neurodivergent-affirming therapy starts from the view that autistic and ADHD brains work differently and deserve support on their own terms. The goal is a life that fits how you're wired. We won't spend sessions training you to look more neurotypical.
 
-I'm autistic, and I wrote *Decoding Emotion: A Pattern-Based Guide for Autistic People*. I communicate directly, say what I mean, and won't make you guess what I'm thinking. You're welcome to stim, fidget, skip eye contact, take breaks, or info-dump about your special interest.
+I'm autistic, and I made [Decoding Emotion](https://emotions.creativemodecounseling.com/), a self-paced course that helps autistic adults recognize what they feel. I communicate directly, say what I mean, and won't make you guess what I'm thinking. You're welcome to stim, fidget, skip eye contact, take breaks, or info-dump about your special interest.
 
 > Self-identified is valid. You don't need a formal diagnosis to work with me.
 
@@ -46,7 +46,7 @@ I don't provide autism or ADHD assessments. I work with you whether you're forma
 
 ### What's Decoding Emotion?
 
-It's my book, a pattern-based guide to understanding emotions written for autistic people. Some clients use it alongside therapy, but you don't need to read it to work with me. It's available in [paperback](https://www.amazon.com/Decoding-Emotion-Pattern-Based-Autistic-People/dp/B0DS95QVDZ) and [Kindle](https://www.amazon.com/Decoding-Emotion-Pattern-Based-Autistic-People-ebook/dp/B0DS95QMBR). There's also a [self-paced course based on the book](https://emotions.creativemodecounseling.com/).
+It's my [self-paced course](https://emotions.creativemodecounseling.com/) on recognizing emotions as patterns, made for autistic adults. You can use it alongside therapy or on its own, and you don't need to take it to work with me. The course is education and doesn't replace therapy.
 
 ### What if I'm not sure I'm neurodivergent?
 
