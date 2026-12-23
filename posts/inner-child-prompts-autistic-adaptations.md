@@ -8,7 +8,7 @@ A few days ago I wrote about [a list of grief journal prompts](blog-grief-work-p
 
 When I reread that post, I recognized an older file with the same problem.
 
-Here is the part that makes this worth writing: I know I need to do this work. I understand, logically, how it would help me. I understand the point of it from the professional side, because I have written the explainer. None of that transfers when I'm in the client chair. Every time I try to do inner child work in therapy, it fails, because the prompts miss my brain.
+Here is the part that makes this worth writing: I know I need to do this work. I understand, logically, how it would help me. I understand the point of it from the professional side, because I wrote the explainer last year. None of that transfers when I'm in the client chair. Every time I try to do inner child work in therapy, it fails, because the prompts miss my brain.
 
 In December 2025 I solved the concept, in a Game World Therapy post called [Making Sense of Inner Child Work](gwt-making-sense-of-inner-child-work.html). I rebuilt it into something mechanical: early emotional learning stored in the nervous system, old code that still runs under stress, updates installed through repeated experiences of safety. That rebuild got me past the vocabulary, and it is why I can sit down and try in good faith now. It did not fix the exercises. The concept makes sense and the prompts still miss, which tells you the vocabulary was only ever the first wall.
 
