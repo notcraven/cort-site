@@ -39,7 +39,7 @@ That question is what finally let me start. Once I knew there was no move that p
 - Every original prompt in a table with why it might fail and an adapted version, across seven sections: daily check-ins, body and mind, memory, forgiveness, continuing bonds, support systems, and the mantra
 - General adaptations you can apply to any grief worksheet
 
-[Download Grief Work Prompts: Autistic Client Adaptations (PDF, 7 pages, 913 KB)](downloads/grief-work-prompts-autistic-adaptations.pdf)
+[Download Grief Work Prompts: Autistic Client Adaptations (PDF, 6 pages, 426 KB)](downloads/grief-work-prompts-autistic-adaptations.pdf)
 
 There is also a client version to hand out. It has the same rewritten prompts, addressed to the client, with the ground rules up front and a line on what most prompts are for. It leaves out the clinical notes and the original wording. It is a fillable PDF, so clients can type their answers and check boxes on a computer, or print it and write by hand.
 
