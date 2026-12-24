@@ -63,10 +63,10 @@ html[data-theme="dark"] :is([style*="background: #FFF8E7"], [style*="background:
 }
 html[data-theme="dark"] :is([style*="background: #FFF8E7"], [style*="background: #FFFFFF"], [style*="background: #141414"]) > * { --edge: #FFF8E7; }
 /* Bright areas: same as light mode, black text and black outlines inside */
-html[data-theme="dark"] :is([style*="background: #19B8C9"], [style*="background: #7B4AE2"], [style*="background: #FFD83B"], [style*="background: #FF4FA3"], [style*="background: #FD7201"], [style*="background: #5BCEFA"], [style*="background: #F5A9B8"], .ht-teal, .ht-purple, .ht-yellow, .ht-pink, .ht-orange, .burst) {
+html[data-theme="dark"] :is([style*="background: #19B8C9"], [style*="background: #7B4AE2"], [style*="background: #FFD83B"], [style*="background: #FF4FA3"], [style*="background: #FD7201"], [style*="background: #3CCB8E"], [style*="background: #5BCEFA"], [style*="background: #F5A9B8"], .ht-teal, .ht-purple, .ht-yellow, .ht-pink, .ht-orange, .ht-green, .burst) {
   --ink: #141414; --p5: #5B2FC2; --p7: #7B4AE2; --muted: #4A4A4A; color: #141414;
 }
-html[data-theme="dark"] :is([style*="background: #19B8C9"], [style*="background: #7B4AE2"], [style*="background: #FFD83B"], [style*="background: #FF4FA3"], [style*="background: #FD7201"], [style*="background: #5BCEFA"], [style*="background: #F5A9B8"], .ht-teal, .ht-purple, .ht-yellow, .ht-pink, .ht-orange, .hero-burst) > * { --edge: #141414; }
+html[data-theme="dark"] :is([style*="background: #19B8C9"], [style*="background: #7B4AE2"], [style*="background: #FFD83B"], [style*="background: #FF4FA3"], [style*="background: #FD7201"], [style*="background: #3CCB8E"], [style*="background: #5BCEFA"], [style*="background: #F5A9B8"], .ht-teal, .ht-purple, .ht-yellow, .ht-pink, .ht-orange, .ht-green, .hero-burst) > * { --edge: #141414; }
 /* The white flag stripe keeps its black context */
 html[data-theme="dark"] [style*="background: #F5A9B8"] + [style*="background: #FFFFFF"] { --ink: #141414; }
 
