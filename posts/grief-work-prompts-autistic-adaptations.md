@@ -34,7 +34,7 @@ That question is what finally let me start. Once I knew there was no move that p
 
 ## What's in the PDF
 
-- Four reasons generic grief worksheets fall short with autistic clients, plus a fifth that runs through all of them: demand framing
+- Four reasons generic grief worksheets can fall short with autistic clients, plus a fifth that runs through all of them: demand framing
 - Ground rules for the whole list, and why explicit rules help
 - Every original prompt in a table with why it might fail and an adapted version, across seven sections: daily check-ins, body and mind, memory, forgiveness, continuing bonds, support systems, and the mantra
 - General adaptations you can apply to any grief worksheet
@@ -48,6 +48,8 @@ There is also a client version to hand out. It has the same rewritten prompts, a
 The original prompts are from Asma Rehman, LPC, "32 Journal Prompts for Grieving and Loss" (Grief Recovery Center, 2021). The adaptations are mine.
 
 ## Using it with clients
+
+These adaptations come from where the list stopped me. Another autistic client may get stuck somewhere else, or not at all. Ask which parts cost them something, and use the adaptations that help.
 
 Make sure clients get the ground rules along with the prompts; the client version opens with them. The rules do most of the work, and the rewritten prompts only hold up because the standard is stated.
 
